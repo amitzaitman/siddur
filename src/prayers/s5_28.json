@@ -1,0 +1,300 @@
+{
+  "id": "s5_28",
+  "title": "הללו אל בקדשו",
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside>מכלי הנגינה עוברים בסיום אל ״כל הנשמה״.</aside>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לוּיָהּ הַֽלְ֒לוּ־אֵל בְּקָדְשׁוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בִּרְקִֽיעַ עֻזּוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בִּגְבוּרֹתָיו",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ כְּרֹב גֻּדְלוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּתֵֽקַע שׁוֹפָר",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּנֵֽבֶל וְכִנּוֹר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּתֹף וּמָחוֹל הַלְ֒לֽוּהוּ בְּמִנִּים וְעֻגָב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְצִלְצְלֵי־שָֽׁמַע",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּצִלְצְלֵי תְרוּעָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לוּיָהּ הַֽלְ֒לוּ־אֵל בְּקָדְשׁוֹ הַלְ֒לֽוּהוּ בִּרְקִֽיעַ עֻזּוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בִּגְבוּרֹתָיו הַלְ֒לֽוּהוּ כְּרֹב גֻּדְלוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּתֵֽקַע שׁוֹפָר הַלְ֒לֽוּהוּ בְּנֵֽבֶל וְכִנּוֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּתֹף וּמָחוֹל הַלְ֒לֽוּהוּ בְּמִנִּים וְעֻגָב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְצִלְצְלֵי־שָֽׁמַע הַלְ֒לֽוּהוּ בְּצִלְצְלֵי תְרוּעָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "קבעו פסוקים אלו אחר כל הנשמה משום שאלו הכתובים מצינו אותם כתובים בסוף ספרי תהלים. לכן תקנו לאמרם בהשלמת פסוקי דזמרה (א\"ר סי' נ\"א)"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אָמֵן וְאָמֵן:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> מִצִּיּוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֹׁכֵן יְרוּשָׁלָֽםִ הַלְ֒לוּיָהּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> אֱלֹהִים <em>אֱלֹהֵי</em> יִשְׂרָאֵל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וּבָרוּךְ שֵׁם כְּבוֹדוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<em>לְעוֹלָם</em>",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְיִמָּלֵא כְבוֹדוֹ אֶת־כָּל־הָאָֽרֶץ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "אָמֵן וְאָמֵן:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> אָמֵן וְאָמֵן:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> מִצִּיּוֹן שֹׁכֵן יְרוּשָׁלָֽםִ הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ <span class=\"name\">יְהֹוָה</span> אֱלֹהִים <em>אֱלֹהֵי</em> יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וּבָרוּךְ שֵׁם כְּבוֹדוֹ <em>לְעוֹלָם</em> וְיִמָּלֵא כְבוֹדוֹ אֶת־כָּל־הָאָֽרֶץ אָמֵן וְאָמֵן:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div><details class=\"explain\"><summary>הטעם שנהגו לומר ויברך דוד ושירת…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "הטעם שנהגו לומר ויברך דוד ושירת הים לפי שכל אותם חמשה עשר לשונות של שבח הסדורין בברכת ישתבח דורש במכלתין מתוך שירת הים ומתוך פסוקים של ויברך דוד (אבודרהם). כשמגיע לואתה מושל בכל יתן ג' פרוטות לצדקה הב׳ בבת אחת ואח״כ השלישית וסודם נשגב (צפורן שמיר)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    },
+    {
+      "type": "note",
+      "text": "בויברך דויד יעמוד עד שיאמר אתה הוא ה' האלהים ועד בכלל"
+    }
+  ]
+}

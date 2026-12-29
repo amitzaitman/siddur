@@ -30,7 +30,22 @@ def embed(match):
     data = (root / match[0]).read_bytes()
     return 'data:font/ttf;base64,' + base64.b64encode(data).decode()
 
-sections = json.loads(read('prayers.json'))
+def load_sections():
+    """Load src/prayers/<id>.json in the order given by index.json."""
+    index = json.loads(read('prayers/index.json'))
+    listed = {entry['id'] for entry in index}
+    found = {p.stem for p in (root / 'src' / 'prayers').glob('*.json')} - {'index'}
+    if listed != found:
+        raise ValueError('index.json does not match files: '+', '.join(sorted(listed ^ found)))
+    result = []
+    for entry in index:
+        section = json.loads(read('prayers/'+entry['id']+'.json'))
+        if (section['id'], section['title']) != (entry['id'], entry['title']):
+            raise ValueError('id or title differs from index.json: '+entry['id'])
+        result.append(section)
+    return result
+
+sections = load_sections()
 seen = set()
 content = []
 for section in sections:

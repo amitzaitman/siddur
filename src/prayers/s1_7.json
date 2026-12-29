@@ -1,0 +1,1096 @@
+{
+  "id": "s1_7",
+  "title": "ברכות השחר · המשך",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַּנוֹתֵן לַשֶּֽׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָֽיְלָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַּנוֹתֵן לַשֶּֽׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָֽיְלָה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁלֹּא עָשַֽׂנִי גּוֹי:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי גּוֹי:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁלֹּא עָשַֽׂנִי עָֽבֶד:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי עָֽבֶד:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁלֹּא עָשַֽׂנִי אִשָּׁה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי אִשָּׁה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "נשים אומרות:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "פּוֹקֵֽחַ עִוְרִים:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם פּוֹקֵֽחַ עִוְרִים:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מַלְבִּישׁ עֲרֻמִּים:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם מַלְבִּישׁ עֲרֻמִּים:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מַתִּיר אֲסוּרִים:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם מַתִּיר אֲסוּרִים:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "זוֹקֵף כְּפוּפִים:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם זוֹקֵף כְּפוּפִים:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "רוֹקַע הָאָֽרֶץ עַל הַמָּֽיִם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם רוֹקַע הָאָֽרֶץ עַל הַמָּֽיִם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַמֵּכִין מִצְעֲדֵי גָֽבֶר:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַמֵּכִין מִצְעֲדֵי גָֽבֶר:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "בט' אב ויוה\"כ אין אומרים ברכה זו:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁעָשָׂה לִי כָּל צָרְכִּי:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁעָשָׂה לִי כָּל צָרְכִּי:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַנּוֹתֵן לַיָּעֵף כֹּֽחַ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַנּוֹתֵן לַיָּעֵף כֹּֽחַ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וִיהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ <em>וֵאלֹהֵי</em> אֲבוֹתֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁתַּרְגִּילֵֽנוּ בְּתוֹרָתֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְדַבְּ֒קֵֽנוּ בְּמִצְוֹתֶֽיךָ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תְּבִיאֵֽנוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לֹא לִידֵי חֵטְא",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא לִידֵי עֲבֵרָה וְעָוֹן",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא לִידֵי נִסָּיוֹן",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא לִידֵי בִזָּיוֹן",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְאַל יִשְׁלֹט בָּֽנוּ יֵֽצֶר הָרָע",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְהַרְחִיקֵֽנוּ מֵאָדָם רָע וּמֵחָבֵר רָע",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְדַבְּ֒קֵֽנוּ בְּיֵֽצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְכוֹף אֶת יִצְרֵֽנוּ לְהִשְׁתַּעְבֶּד־לָךְ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּתְנֵֽנוּ הַיּוֹם וּבְכָל יוֹם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּעֵינֶֽיךָ וּבְעֵינֵי כָל רוֹאֵֽינוּ",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְתִגְמְ֒לֵֽנוּ <em>חֲסָדִים</em> טוֹבִים:",
+      "indent": 2
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "הַגּוֹמֵל <em>חֲסָדִים</em> טוֹבִים לְעַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וִיהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ <em>וֵאלֹהֵי</em> אֲבוֹתֵֽינוּ שֶׁתַּרְגִּילֵֽנוּ בְּתוֹרָתֶֽךָ וְדַבְּ֒קֵֽנוּ בְּמִצְוֹתֶֽיךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תְּבִיאֵֽנוּ לֹא לִידֵי חֵטְא וְלֹא לִידֵי עֲבֵרָה וְעָוֹן וְלֹא לִידֵי נִסָּיוֹן וְלֹא לִידֵי בִזָּיוֹן וְאַל יִשְׁלֹט בָּֽנוּ יֵֽצֶר הָרָע וְהַרְחִיקֵֽנוּ מֵאָדָם רָע וּמֵחָבֵר רָע וְדַבְּ֒קֵֽנוּ בְּיֵֽצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים וְכוֹף אֶת יִצְרֵֽנוּ לְהִשְׁתַּעְבֶּד־לָךְ וּתְנֵֽנוּ הַיּוֹם וּבְכָל יוֹם לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים בְּעֵינֶֽיךָ וּבְעֵינֵי כָל רוֹאֵֽינוּ וְתִגְמְ֒לֵֽנוּ <em>חֲסָדִים</em> טוֹבִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "הַגּוֹמֵל <em>חֲסָדִים</em> טוֹבִים לְעַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> <em>אֱלֹהַי</em> <em>וֵאלֹהֵי</em> אֲבוֹתַי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שֶׁתַּצִּילֵֽנִי הַיּוֹם וּבְכָל יוֹם מֵעַזֵּי פָנִים וּמֵעַזּוּת פָּנִים מֵאָדָם רָע וּמֵחָבֵר רָע וּמִשָּׁכֵן רָע וּמִפֶּֽגַע רָע מֵעַֽיִן הָרָע,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִלָּשׁוֹן הָרָע,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מִמַּלְשִׁינוּת.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מֵעֵדוּת שֶֽׁקֶר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִשִּׂנְאַת הַבְּ֒רִיּוֹת,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵעֲלִילָה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מִמִּיתָה מְשׁוּנָה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵחֳלָיִם רָעִים,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמִמִּקְרִים רָעִים וּמִשָּׂטָן הַמַּשְׁחִית מִדִּין קָשֶׁה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמִבַּֽעַל דִּין קָשֶׁה,",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "בֵּין שֶׁהוּא בֶן בְּרִית וּבֵין שֶׁאֵינוֹ בֶן בְּרִית,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמִדִּינָהּ שֶׁל גֵּיהִנֺּם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> <em>אֱלֹהַי</em> <em>וֵאלֹהֵי</em> אֲבוֹתַי שֶׁתַּצִּילֵֽנִי הַיּוֹם וּבְכָל יוֹם מֵעַזֵּי פָנִים וּמֵעַזּוּת פָּנִים מֵאָדָם רָע וּמֵחָבֵר רָע וּמִשָּׁכֵן רָע וּמִפֶּֽגַע רָע מֵעַֽיִן הָרָע,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִלָּשׁוֹן הָרָע,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מִמַּלְשִׁינוּת.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מֵעֵדוּת שֶֽׁקֶר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִשִּׂנְאַת הַבְּ֒רִיּוֹת,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵעֲלִילָה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מִמִּיתָה מְשׁוּנָה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵחֳלָיִם רָעִים,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמִמִּקְרִים רָעִים וּמִשָּׂטָן הַמַּשְׁחִית מִדִּין קָשֶׁה וּמִבַּֽעַל דִּין קָשֶׁה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בֵּין שֶׁהוּא בֶן בְּרִית וּבֵין שֶׁאֵינוֹ בֶן בְּרִית,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמִדִּינָהּ שֶׁל גֵּיהִנֺּם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

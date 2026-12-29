@@ -1,0 +1,144 @@
+{
+  "id": "s5_14",
+  "title": "מזמור לתודה",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִזְמוֹר לְתוֹדָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הָרִֽיעוּ לַיהוָֹה כָּל־הָאָֽרֶץ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עִבְדוּ אֶת <span class=\"name\">יְהֹוָה</span> בְּשִׂמְחָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בֹּֽאוּ לְפָנָיו בִּרְנָנָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "דְּעוּ כִּי־<span class=\"name\">יְהֹוָה</span> הוּא אֱלֹהִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הוּא עָשָֽׂנוּ וְלוֹ (וְלֹא) אֲנַֽחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בֹּֽאוּ שְׁעָרָיו בְּתוֹדָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "חֲצֵרֹתָיו בִּתְהִלָּה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "הֽוֹדוּ לוֹ בָּרְ֒כוּ שְׁמוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי־טוֹב <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> חַסְדּוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִזְמוֹר לְתוֹדָה הָרִֽיעוּ לַיהוָֹה כָּל־הָאָֽרֶץ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עִבְדוּ אֶת <span class=\"name\">יְהֹוָה</span> בְּשִׂמְחָה בֹּֽאוּ לְפָנָיו בִּרְנָנָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "דְּעוּ כִּי־<span class=\"name\">יְהֹוָה</span> הוּא אֱלֹהִים הוּא עָשָֽׂנוּ וְלוֹ (וְלֹא) אֲנַֽחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בֹּֽאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הֽוֹדוּ לוֹ בָּרְ֒כוּ שְׁמוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי־טוֹב <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> חַסְדּוֹ וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "שמונה עשר פסוקי יהי כבוד כנגד שמונה עשרה ברכות דשמונה עשרה. ולפיכך הכניסום בתוך פסוקי דזמרה. (ערוך השולחן, אורח חיים נ, ד)"
+    }
+  ]
+}

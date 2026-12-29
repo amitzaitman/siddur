@@ -1,0 +1,218 @@
+{
+  "id": "s6_5",
+  "title": "חצי קדיש",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּעָלְ֒מָא דִּי בְרָא כִרְעוּתֵהּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיַמְלִיךְ מַלְכוּתֵהּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְיַצְמַח פּוּרְקָנֵהּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וִיקָרֵב (קֵץ) מְשִׁיחֵהּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְ֒מָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב (קֵץ) מְשִׁיחֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שְׁמֵהּ דְקוּדְשָׁא,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּרִיךְ הוּא",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּרִיךְ הוּא",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div><article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לְעֵֽלָּא (בעשי\"ת וּלְ֒עֵֽלָּא מִכָּל) מִן כָּל בִּרְכָתָא וְשִׁירָתָא,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "תֻּשְׁבְּחָתָא וְנֶחֱמָתָא,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "דַּאֲמִירָן בְּעָלְ֒מָא,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאִמְרוּ אָמֵן,",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    }
+  ]
+}

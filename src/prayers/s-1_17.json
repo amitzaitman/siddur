@@ -1,0 +1,361 @@
+{
+  "id": "s-1_17",
+  "title": "יגדל",
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִגְדַּל אֱלֹהִים חַי וְיִשְׁתַּבַּח,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "נִמְצָא וְאֵין עֵת אֶל מְצִיאוּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "אחדות השם"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֶחָד וְאֵין יָחִיד כְּיִחוּדוֹ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "נֶעְלָם וְגַם אֵין סוֹף לְאַחְדּוּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "שאינו גוף"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵין לוֹ דְמוּת הַגּוּף וְאֵינוֹ גוּף,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לֹא נַעֲרֹךְ אֵלָיו קְדֻשָּׁתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "קדמות השם"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קַדְמוֹן לְכָל דָּבָר אֲשֶׁר נִבְרָא,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "רִאשׁוֹן וְאֵין רֵאשִׁית לְרֵאשִׁיתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "שרק אותו ראוי לעבוד"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִנּוֹ אֲדוֹן עוֹלָם לְכָל נוֹצָר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יוֹרֶה גְדֻלָּתוֹ וּמַלְכוּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "נבואה"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שֶֽׁפַע נְבוּאָתוֹ נְתָנוֹ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֶל אַנְשֵׁי סְגֻלָּתוֹ וְתִפְאַרְתּוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "נבואת משה אמיתית"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לֹא קָם בְּיִשְׂרָאֵל כְּמשֶׁה עוֹד,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "נָבִיא וּמַבִּיט אֶת תְּמוּנָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "תורה מן השמים"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תּוֹרַת אֱמֶת נָתַן לְעַמּוֹ אֵל,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עַל יַד נְבִיאוֹ נֶאֱמַן בֵּיתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "נצחיות התורה"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לֹא יַחֲלִיף הָאֵל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא יָמִיר דָּתוֹ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לְעוֹלָמִים לְזוּלָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לֹא יַחֲלִיף הָאֵל וְלֹא יָמִיר דָּתוֹ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְעוֹלָמִים לְזוּלָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "השגחה"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "צוֹפֶה וְיוֹדֵֽעַ סְתָרֵֽינוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מַבִּיט לְסוֹף דָּבָר בְּקַדְמָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "שכר ועונש"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "גּוֹמֵל לְאִישׁ חֶֽסֶד כְּמִפְעָלוֹ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "נוֹתֵן לְרָשָׁע רָע כְּרִשְׁעָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "ביאת המשיח"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִשְׁלַח לְקֵץ הַיָּמִין מְשִׁיחֵֽנוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לִפְדּוֹת מְחַכֵּי קֵץ יְשׁוּעָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "תחיית המתים"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מֵתִים יְחַיֶּה אֵל בְּרֹב חַסְדּוֹ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ עֲדֵי עַד שֵׁם תְּהִלָּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    }
+  ]
+}

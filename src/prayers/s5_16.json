@@ -1,0 +1,416 @@
+{
+  "id": "s5_16",
+  "title": "יהי כבוד",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי כְבוֹד <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יִשְׂמַח <span class=\"name\">יְהֹוָה</span> בְּמַעֲשָׂיו:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִמִּזְרַח־שֶֽׁמֶשׁ עַד־מְבוֹאוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְהֻלָּל שֵׁם <span class=\"name\">יְהֹוָה</span>:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רָם עַל־כָּל־גּוֹיִם <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עַל הַשָּׁמַֽיִם כְּבוֹדוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> שִׁמְךָ <em>לְעוֹלָם</em>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> זִכְרְ֒ךָ לְדֹר־וָדֹר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> בַּשָּׁמַֽיִם הֵכִין כִּסְאוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמַלְכוּתוֹ בַּכֹּל מָשָֽׁלָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיֹאמְ֒רוּ בַגּוֹיִם <span class=\"name\">יְהֹוָה</span> מָלָךְ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ <span class=\"name\">יְהֹוָה</span> מָלָךְ <span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם <em>וָעֶד:</em>",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ עוֹלָם וָעֶד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אָבְ֒דוּ גוֹיִם מֵאַרְצוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הֵפִיר עֲצַת־גּוֹיִם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הֵנִיא מַחְשְׁבוֹת עַמִּים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת <span class=\"name\">יְהֹוָה</span> הִיא תָקוּם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֲצַת <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> תַּעֲמֹד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הוּא אָמַר וַיֶּֽהִי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הוּא־צִוָּה וַיַּעֲמֹד:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי בָחַר <span class=\"name\">יְהֹוָה</span> בְּצִיּוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אִוָּהּ לְמוֹשָׁב לוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יִשְׂרָאֵל לִסְגֻלָּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי לֹא יִטּשׁ <span class=\"name\">יְהֹוָה</span> עַמּוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְנַחֲלָתוֹ לֹא יַעֲזֹב:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהוּא רַחוּם יְכַפֵּר עָוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא־יַשְׁחִית",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְהִרְבָּה לְהָשִׁיב אַפּוֹ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא־יָעִיר כָּל־חֲמָתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִׁיעָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי כְבוֹד <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> יִשְׂמַח <span class=\"name\">יְהֹוָה</span> בְּמַעֲשָׂיו:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִמִּזְרַח־שֶֽׁמֶשׁ עַד־מְבוֹאוֹ מְהֻלָּל שֵׁם <span class=\"name\">יְהֹוָה</span>:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רָם עַל־כָּל־גּוֹיִם <span class=\"name\">יְהֹוָה</span> עַל הַשָּׁמַֽיִם כְּבוֹדוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> שִׁמְךָ <em>לְעוֹלָם</em> <span class=\"name\">יְהֹוָה</span> זִכְרְ֒ךָ לְדֹר־וָדֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> בַּשָּׁמַֽיִם הֵכִין כִּסְאוֹ וּמַלְכוּתוֹ בַּכֹּל מָשָֽׁלָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ וְיֹאמְ֒רוּ בַגּוֹיִם <span class=\"name\">יְהֹוָה</span> מָלָךְ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ <span class=\"name\">יְהֹוָה</span> מָלָךְ <span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם <em>וָעֶד:</em>",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ עוֹלָם וָעֶד אָבְ֒דוּ גוֹיִם מֵאַרְצוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת <span class=\"name\">יְהֹוָה</span> הִיא תָקוּם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֲצַת <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי בָחַר <span class=\"name\">יְהֹוָה</span> בְּצִיּוֹן אִוָּהּ לְמוֹשָׁב לוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ יִשְׂרָאֵל לִסְגֻלָּתוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי לֹא יִטּשׁ <span class=\"name\">יְהֹוָה</span> עַמּוֹ וְנַחֲלָתוֹ לֹא יַעֲזֹב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהוּא רַחוּם יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div><details class=\"explain\"><summary>צריך לכוין בתהלה לדוד דא\"ר אלעזר…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "צריך לכוין בתהלה לדוד דא\"ר אלעזר כל האומר תהלה לדוד בכל יום ג\"פ מובטח לו שהוא בן העולם הבא. ויותר יכוין בפסוק פותח את ידך, שעיקר מה שקבעוהו לומר בכל יום הוא בשביל אותו פסוק, שמזכיר בו שבחו של הקב\"ה שמשגיח על בריותיו ומפרנסן. ונהגו לומר קודם לכן אשרי יושבי ביתך משום דילפינן מיניה שצריך אדם לישב שעה אחת קודם שיתפלל. ואחריו נהגו לומר ואנחנו נברך יה (טור, אורח חיים נ\"א)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ]
+}
