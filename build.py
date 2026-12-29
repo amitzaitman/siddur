@@ -15,6 +15,7 @@ def tagged(html, name, value):
         raise ValueError('a condition must be on a block that opens an element')
     return result
 
+HEBREW = '[\u0591-\u05bd\u05bf-\u05ea\u034f\u200d]+'
 PARTS = ('opening','praise','request','reason','thanks','summary','seal')
 
 def consonants(word):
@@ -69,13 +70,15 @@ def analyse(section):
                 raise ValueError('a parallel group needs two members')
             classes += ['par','par-'+place]+(['par-last'] if last else [])
         def mark(match):
-            level = forms.get(consonants(match[0]))
+            level = forms.get(consonants(re.sub('<[^>]*>','',match[0])))
             if not level:
                 return match[0]
-            found[container].add(consonants(match[0]))
+            found[container].add(consonants(re.sub('<[^>]*>','',match[0])))
             return f'<span class="lead lead{level}">{match[0]}</span>'
         if forms:
-            b['text'] = ''.join(piece if piece.startswith('<') else re.sub('[\u0591-\u05bd\u05bf-\u05ea\u034f\u200d]+',mark,piece)
+            # In an acrostic the first letter has its own emphasis: <em>X</em>YZ.
+            b['text'] = re.sub(f'<em>{HEBREW}</em>{HEBREW}',mark,b['text'])
+            b['text'] = ''.join(piece if piece.startswith('<') else re.sub(HEBREW,mark,piece)
                                 for piece in re.split('(<[^>]*>)',b['text']))
         b['classes'] = classes
     if found['deep'] | found[None] != set(forms) or found['old'] != found['deep']:

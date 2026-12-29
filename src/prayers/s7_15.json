@@ -1,6 +1,28 @@
 {
   "id": "s7_15",
   "title": "אהבת עולם",
+  "leadWords": [
+    {
+      "root": "א־ה־ב",
+      "forms": [
+        "אהבת",
+        "אהבתנו",
+        "באהבה",
+        "לאהבה",
+        "ולאהבה"
+      ]
+    },
+    {
+      "root": "ל־מ־ד",
+      "forms": [
+        "ותלמדם",
+        "ותלמדנו",
+        "ללמוד",
+        "וללמד",
+        "תלמוד"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,7 +42,8 @@
     {
       "type": "line",
       "text": "אַהֲבַת עוֹלָם אֲהַבְתָּֽנוּ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -38,17 +61,20 @@
     {
       "type": "line",
       "text": "אָבִֽינוּ מַלְכֵּֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
       "text": "בַּעֲבוּר שִׁמְךָ הַגָּדוֹל",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּבַעֲבוּר אֲבוֹתֵֽינוּ שֶׁבָּטְ֒חוּ בְךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -91,12 +117,14 @@
     {
       "type": "line",
       "text": "לִשְׁמֹֽעַ לִלְמוֹד וּלְ֒לַמֵּד",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "לִשְׁמֹר וְלַעֲשׂוֹת וּלְקַיֵּם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -109,17 +137,20 @@
     {
       "type": "line",
       "text": "<span class=\"request\">וְהָאֵר</span> עֵינֵֽינוּ בְּתוֹרָתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְדַבֵּק</span> לִבֵּֽנוּ בְּמִצְוֹתֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְיַחֵד</span> לְבָבֵֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -129,17 +160,20 @@
     {
       "type": "line",
       "text": "לְמַֽעַן לֹא נֵבוֹשׁ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֹא נִכָּלֵם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְלֹא נִכָּשֵׁל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -149,7 +183,8 @@
     {
       "type": "line",
       "text": "כִּי בְשֵׁם קָדְשְׁ֒ךָ",
-      "indent": 1
+      "indent": 1,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -167,7 +202,8 @@
     {
       "type": "line",
       "text": "וְרַחֲמֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֶלֹהֵֽינוּ וַחֲסָדֶֽיךָ הָרַבִּים",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -203,7 +239,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל פּוֹעֵל יְשׁוּעוֹת אָֽתָּה",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -223,12 +260,14 @@
     {
       "type": "line",
       "text": "לְהוֹדוֹת לְךָ וּלְיַחֶדְךָ בְּאַהֲבָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּלְאַהֲבָה אֶת שְׁמֶֽךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -237,7 +276,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

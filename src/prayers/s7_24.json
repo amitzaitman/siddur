@@ -1,6 +1,22 @@
 {
   "id": "s7_24",
   "title": "ויאמר",
+  "leadWords": [
+    {
+      "root": "ז־כ־ר",
+      "forms": [
+        "וזכרתם",
+        "תזכרו"
+      ]
+    },
+    {
+      "root": "ע־ש־ה",
+      "forms": [
+        "ועשו",
+        "ועשיתם"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -56,27 +72,32 @@
     {
       "type": "line",
       "text": "וּרְאִיתֶם֯ אֹ֯תוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ <span class=\"name\">יְ֯הֹוָה</span>",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וַעֲשִׂיתֶם֯ אֹ֯תָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאַחֲרֵי עֵינֵיכֶם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",

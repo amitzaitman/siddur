@@ -9,11 +9,12 @@ import build
 
 plain = lambda html: re.sub(r'<[^>]+>','',html)
 analysed = [s for s in build.load_sections() if s.get('leadWords')]
-assert len(analysed) == 19
+assert len(analysed) == 25
 for section in analysed:
     # The analysis only adds classes and spans: the words stay exactly as written.
     assert ''.join(map(plain,map(build.render,build.analyse(section)))) == ''.join(map(plain,map(build.render,section['blocks']))), section['id']
-    assert any(b.get('part') == 'seal' for b in section['blocks']), section['id']
+    parts = [b['part'] for b in section['blocks'] if 'part' in b]
+    assert not parts or 'seal' in parts, section['id']
 
 line = lambda text, **extra: {'type':'line','text':text,**extra}
 for bad in ({'blocks':[line('א',part='other')]}, {'blocks':[line('א',parallel='next')]},
@@ -28,7 +29,7 @@ for bad in ({'blocks':[line('א',part='other')]}, {'blocks':[line('א',parallel=
 
 LAYERS = ('structure','parallels','leads')
 STYLE = """()=>{const css=(s,p,e)=>getComputedStyle(document.querySelector(s),e)[p];return {
- seal:css('main .deep .part-seal','color'),reason:css('main .part-reason','color'),plain:css('main .deep .l:not([class*=part])','color'),
+ seal:css('main .deep .part-seal','color'),reason:css('main .deep .part-reason','color'),plain:css('main .deep .l:not([class*=part])','color'),
  bracket:css('main .par-first','content',':after'),lead:css('main .deep .lead1','backgroundColor')}}"""
 with sync_playwright() as api:
     browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))

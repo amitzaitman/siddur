@@ -1,6 +1,21 @@
 {
   "id": "s7_22",
   "title": "ואהבת",
+  "leadWords": [
+    {
+      "root": "ל־ב־ב",
+      "forms": [
+        "לבבך"
+      ]
+    },
+    {
+      "root": "ד־ב־ר",
+      "forms": [
+        "הדברים",
+        "ודברת"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -25,17 +40,20 @@
     {
       "type": "line",
       "text": "בְּכָל֯־לְ֯בָבְךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּבְכָל־נַפְשְׁךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּבְכָל־מְאֹדֶֽךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -56,27 +74,32 @@
     {
       "type": "line",
       "text": "וְשִׁנַּנְתָּם לְבָנֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְדִבַּרְתָּ בָּם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בְּשִׁבְתְּ֒ךָ בְּבֵיתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּבְלֶכְתְּ֒ךָ בַדֶּֽרֶךְ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּבְשָׁכְבְּ֒ךָ וּבְקוּמֶֽךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -84,12 +107,14 @@
     {
       "type": "line",
       "text": "וּקְשַׁרְתָּם לְאוֹת עַל֯־יָ֯דֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶֽיךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

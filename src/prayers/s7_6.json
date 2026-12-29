@@ -1,6 +1,35 @@
 {
   "id": "s7_6",
   "title": "יוצר אור",
+  "leadWords": [
+    {
+      "root": "א־ו־ר",
+      "forms": [
+        "אור",
+        "המאיר",
+        "מאורות",
+        "מאורי",
+        "אורים",
+        "תאיר",
+        "לאורו",
+        "המאורות"
+      ]
+    },
+    {
+      "root": "ק־ד־ש",
+      "forms": [
+        "קדושים",
+        "וקדשתו",
+        "בקדשה",
+        "ומקדישין",
+        "קדוש",
+        "להקדיש",
+        "קדשה",
+        "הקדש",
+        "וקדוש"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -13,7 +42,8 @@
     {
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "part": "opening"
     },
     {
       "type": "line",
@@ -27,22 +57,27 @@
     {
       "type": "line",
       "text": "יוֹצֵר אוֹר",
-      "indent": 1
+      "indent": 1,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> חֽשֶׁךְ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "עֹשֶׂה שָׁלוֹם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> אֶת הַכֹּל:",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -93,7 +128,8 @@
     {
       "type": "line",
       "text": "הַמֵּאִיר לָאָֽרֶץ וְלַדָּרִים עָלֶֽיהָ בְּרַחֲמִים,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -145,7 +181,8 @@
     {
       "type": "line",
       "text": "<em>אֱלֹהֵי</em> עוֹלָם",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -155,22 +192,26 @@
     {
       "type": "line",
       "text": "אֲדוֹן עֻזֵּֽנוּ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "צוּר מִשְׂגַּבֵּֽנוּ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>מָגֵן</em> יִשְׁעֵֽנוּ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מִשְׂגָּב בַּעֲדֵֽנוּ:",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -179,7 +220,8 @@
     {
       "type": "line",
       "text": "<em>אֵ</em>ל <em>בָּ</em>רוּךְ <em>גְּ</em>דוֹל <em>דֵּ</em>עָה,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -218,22 +260,26 @@
     {
       "type": "line",
       "text": "בַּשָּׁמַֽיִם מִמַּֽעַל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל הַאָֽרֶץ מִתָּֽחַת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "עַל כָּל שֶֽׁבַח מַעֲשֵׂה יָדֶֽיךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל מְאֽוֹרֵי אוֹר שֶׁעָשִֽׂיתָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -251,22 +297,27 @@
     {
       "type": "line",
       "text": "תִּתְבָּרֵךְ לָנֶצַח צוּרֵֽנוּ מַלְכֵּֽנוּ וְגוֹאֲלֵֽנוּ,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בּוֹרֵא קְדוֹשִׁים",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "יִשְׁתַּבַּח שִׁמְךָ לָעַד מַלְכֵּֽנוּ,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "יוֹצֵר מְשָׁרְ֒תִים,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -280,12 +331,14 @@
     {
       "type": "line",
       "text": "עוֹמְ֒דִים בְּרוּם עוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמַשְׁמִיעִים בְּיִרְאָה יַֽחַד בְּקוֹל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -299,37 +352,44 @@
     {
       "type": "line",
       "text": "<em>כֻּלָם</em> אֲהוּבִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<em>כֻּלָּם</em> בְּרוּרִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>כֻּלָּם</em> גִּבּוֹרִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>כֻּלָּם</em> קְדוֹשִׁים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>וְכֻלָּם</em> עֹשִׂים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בְּאֵימָה וּבְיִרְאָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "רְצוֹן קוֹנָם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -343,22 +403,26 @@
     {
       "type": "line",
       "text": "בִּקְדֻשָּׁה וּבְטָהֳרָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בְּשִׁירָה וּבְזִמְרָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּמְבָרְ֒כִין וּמְשַׁבְּ֒חִין וּמְפָאֲרִין",
-      "indent": 2
+      "indent": 2,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמַעֲרִיצִין וּמַקְדִּישִׁין וּמַמְלִיכִין:",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -482,7 +546,8 @@
     {
       "type": "line",
       "text": "אֶת שֵׁם הָאֵל הַמֶּֽלֶךְ",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -531,12 +596,14 @@
     {
       "type": "line",
       "text": "עוֹנִים בְּאֵימָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאוֹמְ֒רִים בְּיִרְאָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -586,22 +653,27 @@
     {
       "type": "line",
       "text": "לָאֵל בָּרוּךְ נְעִימוֹת יִתֵּֽנוּ,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "לַמֶּֽלֶךְ אֵל חַי וְקַיָּם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "זְמִירוֹת יֹאמֵֽרוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְתִשְׁבָּחוֹת יַשְׁמִֽיעוּ,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -615,42 +687,50 @@
     {
       "type": "line",
       "text": "פּוֹעֵל גְּבוּרוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "עֹשֶׂה חֲדָשׁוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בַּֽעַל מִלְחָמוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "זוֹרֵֽעַ צְדָקוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מַצְמִֽיחַ יְשׁוּעוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בּוֹרֵא רְפוּאוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "נוֹרָא תְהִלּוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אֲדוֹן הַנִּפְלָאוֹת:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -693,7 +773,8 @@
     {
       "type": "line",
       "text": "אוֹר חָדָשׁ עַל צִיּוֹן תָּאִיר",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -708,7 +789,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",
