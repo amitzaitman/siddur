@@ -1,0 +1,94 @@
+
+const portion=document.getElementById('portion'),weekly=document.getElementById('weekly');
+portion.onchange=()=>{const tpl=document.getElementById('reading'+portion.value);weekly.replaceChildren();if(tpl)weekly.append(tpl.content.cloneNode(true))};
+
+function toggleNotes(){
+const el=[...document.querySelectorAll('.l,h2,h3,small')].find(e=>e.getBoundingClientRect().bottom>110);
+const y=el?.getBoundingClientRect().top;
+const hidden=document.body.classList.toggle('quiet');
+document.getElementById('mode').setAttribute('aria-pressed',String(!hidden));
+if(el)scrollBy(0,el.getBoundingClientRect().top-y);
+}
+
+function displaySize(){
+ const n=parseFloat(getComputedStyle(document.body).getPropertyValue('--size'));
+ document.getElementById('fontValue').textContent=n;
+ const buttons=document.querySelectorAll('.stepper button');
+ buttons[0].disabled=n<=18;buttons[1].disabled=n>=39;return n;
+}
+function openDisplay(){displaySize();document.getElementById('options').showModal()}
+function size(d){
+ const el=[...document.querySelectorAll('main .l,main h2,main h3,main small')].find(e=>e.getBoundingClientRect().bottom>102);
+ const y=el?.getBoundingClientRect().top;
+ const n=Math.min(39,Math.max(18,displaySize()+d));
+ document.body.style.setProperty('--size',n+'px');displaySize();
+ try{localStorage.setItem('siddur-size',String(n))}catch{}
+ if(el)scrollBy(0,el.getBoundingClientRect().top-y)
+}
+try{const n=Number(localStorage.getItem('siddur-size'));if(n>=18&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
+document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
+function switchDepth(){
+let anchor=[...document.querySelectorAll('main .deep,main .old,main h2,main h3')].filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<165).pop();
+let y=anchor?.getBoundingClientRect().top,old=document.body.classList.toggle('classic');
+let btn=document.querySelector('#depth');btn.setAttribute('aria-pressed',String(!old));
+if(anchor){if(!anchor.offsetHeight)anchor=old?anchor.nextElementSibling:anchor.previousElementSibling;scrollBy(0,anchor.getBoundingClientRect().top-y)}
+}
+const tabs=[...document.querySelectorAll('header section a')];
+const heads=[...document.querySelectorAll('main>h2,main>#todayBox')];
+function active(){
+ const current=heads.filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<131).pop()?.id||'';
+ const id=/^s8_/.test(current)?'s8_0':/^s7_(16|22|23|24|26)$/.test(current)?'s7_16':/^s7_(6|15)$/.test(current)?'s7_6':current;
+ for(const tab of tabs){
+  const selected=tab.hash==='#'+id;
+  tab.classList.toggle('on',selected);
+  if(selected)tab.setAttribute('aria-current','location');else tab.removeAttribute('aria-current')
+ }
+}
+const stylesList={dawn:'טעמי דוד',olive:'טעמי פרנק',night:'נוטו סריף',original:'נוטו סריף'};
+function paintLook(key){
+ document.body.dataset.skin=key;
+ document.querySelectorAll('.looks button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skin===key)))
+}
+let initial='dawn';
+try{let saved=localStorage.getItem('siddur-layout');if(Object.hasOwn(stylesList,saved))initial=saved}catch{}
+paintLook(initial);
+async function changeLook(key){
+ const anchor=[...document.querySelectorAll('main h2,main h3,main .l,main small,main aside,main summary')].find(el=>el.getBoundingClientRect().bottom>115);
+ const y=anchor?.getBoundingClientRect().top;
+ document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+ paintLook(key);
+ try{localStorage.setItem('siddur-layout',key)}catch{}
+ if(!currentFace)defaultFace();
+ const adjust=()=>{if(anchor && document.body.dataset.skin===key)scrollBy(0,anchor.getBoundingClientRect().top-y)};
+ adjust();await document.fonts.ready;adjust();active()
+}
+const filePicker=document.querySelector('#fontFile'),resetFont=document.querySelector('#fontReset'),fontState=document.querySelector('#fontState');
+const storageKey='siddur-font-v1';
+let currentFace;
+async function defaultFace(){
+ let available=false;
+ try{available=(await document.fonts.load('24px LocalKoren','אָב')).length>0}catch{}
+ fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן העיצוב הוא '+stylesList[document.body.dataset.skin]+'. גופן אישי מקבל עדיפות.';
+}
+async function setFace(data,name){
+ const face=new FontFace('PersonalSiddur','url("'+data+'")');
+ await face.load();
+ if(currentFace)document.fonts.delete(currentFace);
+ document.fonts.add(face);currentFace=face;resetFont.hidden=false;
+ fontState.textContent='הגופן הפעיל הוא '+name;
+}
+async function initFace(){
+ try{const f=JSON.parse(localStorage.getItem(storageKey));if(f){await setFace(f.data,f.name);return}}catch{}
+ await defaultFace()
+}
+filePicker.onchange=async()=>{
+ const file=filePicker.files[0];if(!file)return;
+ filePicker.value='';
+ try{
+ const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(file)});
+ await setFace(data,file.name);
+ try{localStorage.setItem(storageKey,JSON.stringify({data,name:file.name}))}catch{fontState.textContent+=' · בחירה זו תקפה עד לרענון הדף.'}
+ }catch{fontState.textContent='לא ניתן לקרוא את הגופן. אפשר לנסות קובץ WOFF2, WOFF, TTF או OTF.'}
+};
+resetFont.onclick=async()=>{try{localStorage.removeItem(storageKey)}catch{}if(currentFace)document.fonts.delete(currentFace);currentFace=null;resetFont.hidden=true;await defaultFace()};
+setupToday();setupVisibility();initFace().then(()=>document.fonts.ready).then(()=>{let h=document.getElementById(location.hash.slice(1)||'todayBox');if(h)h.scrollIntoView();active()});onscroll=active;
