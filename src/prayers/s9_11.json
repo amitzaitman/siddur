@@ -1,6 +1,7 @@
 {
   "id": "s9_11",
   "title": "נפילת אפיים",
+  "when": "tachanun",
   "blocks": [
     {
       "type": "markup",
@@ -16,7 +17,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"

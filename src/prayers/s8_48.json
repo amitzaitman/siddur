@@ -1,0 +1,164 @@
+{
+  "id": "s8_48",
+  "title": "רפואה",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside>״רפאנו״ ו״הושיענו״ נענים ב״ונרפא״ ו״ונושעה״.</aside>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">רְפָאֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> וְנֵרָפֵא",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">הוֹשִׁיעֵֽנוּ</span> וְנִוָּשֵֽׁעָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי תְהִלָּתֵֽנוּ אָֽתָּה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהַעֲלֵה</span> אֲרוּכָה וּמַרְפֵּא",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לְכָל תַּחֲלוּאֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּלְכָל מַכְאוֹבֵֽינוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּלְכָל מַכּוֹתֵֽינוּ",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">רְפָאֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> וְנֵרָפֵא <span class=\"request\">הוֹשִׁיעֵֽנוּ</span> וְנִוָּשֵֽׁעָה כִּי תְהִלָּתֵֽנוּ אָֽתָּה <span class=\"request\">וְהַעֲלֵה</span> אֲרוּכָה וּמַרְפֵּא לְכָל תַּחֲלוּאֵֽינוּ וּלְכָל מַכְאוֹבֵֽינוּ וּלְכָל מַכּוֹתֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "מי שרוצה להתפלל על החולה יאמר כאן תחנה זו:"
+    },
+    {
+      "type": "note",
+      "text": "יְהִי רָצוֹן מִלְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁתִּשְׁלַח מְהֵרָה רְפוּאָה שְׁלֵמָה מִן הַשָּׁמַֽיִם, רְפוּאַת הַנֶּֽפֶשׁ וּרְפוּאַת הַגּוּף, לַחוֹלֶה (פלוני/פלונית) בֶּן/בַּת (פלונית) בְּתוֹךְ שְׁאָר חוֹלֵי יִשְׂרָאֵל:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל מֶֽלֶךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "רוֹפֵא נֶאֱמָן וְרַחֲמָן אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל מֶֽלֶךְ רוֹפֵא נֶאֱמָן וְרַחֲמָן אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

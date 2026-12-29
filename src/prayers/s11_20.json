@@ -1,6 +1,7 @@
 {
   "id": "s11_20",
   "title": "שומר ישראל",
+  "when": "tachanun",
   "blocks": [
     {
       "type": "markup",
@@ -476,10 +477,6 @@
     {
       "type": "markup",
       "html": "</article></div>"
-    },
-    {
-      "type": "note",
-      "text": "ש\"ץ אומר חצי קדיש:"
     }
   ]
 }

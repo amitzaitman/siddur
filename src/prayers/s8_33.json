@@ -1,0 +1,125 @@
+{
+  "id": "s8_33",
+  "title": "קדושת השם",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה קָדוֹשׁ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְשִׁמְךָ קָדוֹשׁ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּקְדוֹשִׁים בְּכָל יוֹם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יְהַלְ֒לֽוּךָ סֶּֽלָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ וּקְדוֹשִׁים בְּכָל יוֹם יְהַלְ֒לֽוּךָ סֶּֽלָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "when": "!tenDays",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "הָאֵל הַקָּדוֹשׁ:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "בעשי\"ת מסיים:"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:"
+    },
+    {
+      "type": "markup",
+      "when": "tenDays",
+      "html": "<details class=\"explain\"><summary>אם טעה וסיים האל הקדוש אם…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "אם טעה וסיים האל הקדוש אם נזכר בתוך כדי דיבור ואמר המלך הקדוש יצא ואם לאו צריך לחזור לראש התפלה וה\"ה אם מסופק אם אמר צריך לחזור לראש. ובימות השנה אם אמר המלך הקדוש אינו חוזר."
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ]
+}

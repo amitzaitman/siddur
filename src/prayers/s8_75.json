@@ -1,0 +1,96 @@
+{
+  "id": "s8_75",
+  "title": "מלכות בית דוד",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "אֶת־צֶֽמַח דָּוִד עַבְדְּ֒ךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְהֵרָה תַצְמִֽיחַ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי לִישׁוּעָתְ֒ךָ קִוִּינוּ כָּל הַיּוֹם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמְצַפִּים לִישׁוּעָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֶת־צֶֽמַח דָּוִד עַבְדְּ֒ךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי לִישׁוּעָתְ֒ךָ קִוִּינוּ כָּל הַיּוֹם וּמְצַפִּים לִישׁוּעָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

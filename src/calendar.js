@@ -38,65 +38,42 @@ function customs(cal){
   hallel:!!(f&(8|64|128))
  }
 }
+// Values for the names in src/conditions.json. A name that is left out is undecided,
+// and the text that depends on it stays visible.
+function dayContext(cal,choice=''){
+ if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true};
+ const f=cal.flags,rule=customs(cal);
+ const context={
+  fullSiddur:false,
+  tachanun:choice?choice==='yes':rule.tachanun!=='no',
+  lamnatzeach:rule.lamnatzeach,avinuMalkeinu:rule.avinu,mizmorLetodah:rule.todah,
+  mondayThursday:[2,5].includes(cal.day)
+ };
+ for(let i=1;i<=6;i++)context['day'+i]=i===cal.day;
+ // On these days the reader is told to check the rest of the order.
+ if(isSpecial(cal))return context;
+ return Object.assign(context,{
+  winter:!!(f&1),rain:!!(f&2),tenDays:!!(f&4),roshChodesh:!!(f&8),chanukah:!!(f&128),
+  cholHamoed:false,purim:false,torahReading:!!cal.portion
+ })
+}
+function isSpecial(cal){return !!(cal.flags&(64|256))||cal.event==='ט׳ באב'}
 function setupToday(){
- const el=id=>document.getElementById(id),date=el('morningDate'),mode=el('dayMode'),desc=el('todayDesc'),song=el('s15_0'),field=el('portion'),choice=el('tachanunChoice');
+ const el=id=>document.getElementById(id),date=el('morningDate'),mode=el('dayMode'),desc=el('todayDesc'),field=el('portion'),choice=el('tachanunChoice');
+ const conditional=conditionalNodes(document.querySelector('main'));
  let activeDate=israelMorning(),enabled=true;
  try{enabled=localStorage.getItem('shacharit-mode')!=='all'}catch{}
  date.value=activeDate;
- const before=(a,b)=>{let list=[];for(let n=el(a);n&&n!==el(b);n=n.nextElementSibling)list.push(n);return list};
- const slice=(id,start,end)=>{let n=el(id).nextElementSibling,q=[];for(let i=0;i<=end;i++,n=n.nextElementSibling)if(i>=start)q.push(n);return q};
- const sections={
-   dew:slice('s8_1',12,13),wind:slice('s8_1',14,15),dry:slice('s8_53',2,3),rain:slice('s8_53',4,5),
-   rosh:slice('s3_22',5,7),ten:[...slice('s6_0',4,6),...slice('s8_1',3,5),...slice('s8_91',17,19),...slice('s8_115',2,4)],
-   yaale:slice('s8_81',2,9),festival:slice('s8_81',6,7),miracles:slice('s8_91',6,14),purim:slice('s8_91',12,14),
-   avinu:before('s10_0','s11_0'),long:before('s11_0','s11_20'),reading:before('s12_0','s13_0'),returning:[el('s13_24').previousElementSibling,...before('s13_24','s14_0')],
-   psalm:before('s16_0','s17_0'),
-   todah:before('s5_14','s5_16').slice(0,3),
-   // The instruction to say half kaddish stays: it is said with or without tachanun.
-   tachanun:[...before('s9_0','s10_0'),...before('s11_20','s11_26').slice(0,-1)],
-   erech:slice('s12_0',1,2),lamnatzeach:[el('s13_3').previousElementSibling,...before('s13_3','s13_5').slice(0,-1)],
-   tefilah:slice('s14_0',1,2),yaakov:before('s14_0','s15_0'),
-   mournTachanun:slice('s17_0',5,8),mournNone:slice('s17_0',8,11)
- };
- // Avinu Malkeinu prints separate lines for the ten days and for fast days.
- let variant='';sections.avinuTen=[];sections.avinuFast=[];
- for(const n of sections.avinu){
-  if(n.tagName==='SMALL')variant=n.textContent.startsWith('בתענית')?'avinuFast':'avinuTen';
-  else if(!n.textContent.normalize('NFD').replace(/[^א-ת]/g,'').match(/^אבינומלכנו(חדשעלינו|ברךעלינו|כתבנו|זכרנול)/))variant='';
-  if(variant)sections[variant].push(n)
- }
- const g=el('s8_1');for(let x=g.nextElementSibling;x&&x.id!=='s8_20';x=x.nextElementSibling)if(x.textContent.startsWith('בעשי')&&x.nextElementSibling.textContent.startsWith('מִי'))sections.ten.push(x,x.nextElementSibling,x.nextElementSibling.nextElementSibling);
- for(let id of ['s8_33','s8_63'])sections.ten.push(...slice(id,3,5));
- for(let i=1;i<=6;i++){
-   const q=before('day'+i,i===6?'hoshienu':'day'+(i+1));
-   if(i<6)q.pop();
-   sections['day'+i]=[el('day'+i).previousElementSibling,...q];
- }
  function apply(){
   const cal=morning(date.value),d=cal?.day,f=cal?.flags||0,r=cal?.portion||0;
-  const work=cal&&d!==7&&!(f&32),auto=enabled&&work,normal=auto&&!(f&(64|256))&&cal.event!=='ט׳ באב';
-  const hide=new Set(),skip=(key,yes)=>{if(yes)sections[key].forEach(n=>hide.add(n))};
-  const rule=auto?customs(cal):null,said=rule&&(choice.value?choice.value==='yes':rule.tachanun!=='no');
+  const work=cal&&d!==7&&!(f&32),auto=enabled&&work,normal=auto&&!isSpecial(cal);
+  const context=dayContext(auto?cal:null,choice.value),rule=auto?customs(cal):null,said=context.tachanun;
+  const hide=hiddenNodes(conditional,context);
   choice.disabled=!auto;
-  if(auto){
-   skip('tachanun',!said);skip('long',!said||![2,5].includes(d));skip('tefilah',!said);
-   skip('mournTachanun',!said);skip('mournNone',said);
-   for(const key of ['erech','lamnatzeach','yaakov'])skip(key,!rule.lamnatzeach);
-   skip('avinu',!rule.avinu);skip('avinuTen',!(f&4));skip('avinuFast',f&4);skip('todah',!rule.todah);
-   for(let i=1;i<=6;i++)skip('day'+i,i!==d);
-   if(normal){
-    skip('dew',f&1);skip('wind',!(f&1));skip('dry',f&2);skip('rain',!(f&2));
-    skip('rosh',!(f&8));skip('psalm',!(f&8));skip('yaale',!(f&8));skip('festival',true);
-    skip('miracles',!(f&128));skip('purim',true);skip('ten',!(f&4));
-    skip('reading',!r);skip('returning',!r);
-    if(f&4)for(const id of ['s8_33','s8_63'])hide.add(slice(id,2,2)[0]);
-   }
-  }
   for(const n of document.querySelectorAll('.omitted'))n.classList.remove('omitted');
   hide.forEach(n=>n.classList.add('omitted'));
   el('songLink').href=auto?'#day'+d:'#s15_0';
   for(const a of document.querySelectorAll('a[href^="#"]'))a.classList.toggle('omitted',hide.has(el(a.hash.slice(1))));
-  song.nextElementSibling.classList.toggle('omitted',!!auto);
   field.value=auto&&r>0?String(r):'';field.onchange();
   const dayName=['','ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'][d];
   el('dateLine').textContent=cal?[(d===7?'שבת':'יום '+dayName),cal.date,f&8?'ראש חודש':'',cal.event].filter(Boolean).join(' · '):'בחירת תאריך';

@@ -186,10 +186,12 @@
     },
     {
       "type": "note",
+      "when": "tenDays",
       "text": "בעשרת ימי תשובה מוסיפין:"
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -311,6 +313,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {

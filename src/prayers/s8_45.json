@@ -1,0 +1,95 @@
+{
+  "id": "s8_45",
+  "title": "גאולה",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "רְאֵה נָא בְעָנְיֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְרִֽיבָה</span> רִיבֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּגְאָלֵֽנוּ</span> גְאוּלָה שְׁלֵמָה מְהֵרָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְמַֽעַן שְׁמֶֽךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "גּוֹאֵל יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רְאֵה נָא בְעָנְיֵֽנוּ <span class=\"request\">וְרִֽיבָה</span> רִיבֵֽנוּ <span class=\"request\">וּגְאָלֵֽנוּ</span> גְאוּלָה שְׁלֵמָה מְהֵרָה לְמַֽעַן שְׁמֶֽךָ כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "גּוֹאֵל יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "(בתענית ציבור אומר כאן הש\"ץ עֲנֵֽנוּ)"
+    }
+  ]
+}

@@ -2,12 +2,24 @@
 import base64, json, re
 from pathlib import Path
 from html import escape
+from html.parser import HTMLParser
 
 root = Path(__file__).resolve().parent
 def read(name):
     return (root / 'src' / name).read_text(encoding='utf8')
 
+def tagged(html, name, value):
+    """Add a data attribute to the first element of an HTML fragment."""
+    result, count = re.subn(r'^<(\w+)', lambda m: m[0]+' data-'+name+'="'+escape(value)+'"', html)
+    if not count:
+        raise ValueError('a condition must be on a block that opens an element')
+    return result
+
 def render(b):
+    html = render_plain(b)
+    return tagged(html,'when',b['when']) if 'when' in b else html
+
+def render_plain(b):
     kind = b['type']
     if kind == 'markup':
         return b['html']
@@ -30,6 +42,53 @@ def embed(match):
     data = (root / match[0]).read_bytes()
     return 'data:font/ttf;base64,' + base64.b64encode(data).decode()
 
+def check_condition(text, known):
+    """Accept names from conditions.json joined with !, &&, || and parentheses."""
+    tokens = re.findall(r'\w+|&&|\|\||[!()]|\S', text)
+    names = [t for t in tokens if re.fullmatch(r'\w+', t)]
+    unknown = sorted(set(names) - set(known))
+    if unknown:
+        raise ValueError('unknown condition: '+', '.join(unknown))
+    words = {'!':'not','&&':'and','||':'or','(':'(',')':')'}
+    try:
+        compile(' '.join('x' if t in names else words[t] for t in tokens), text, 'eval')
+    except (KeyError, SyntaxError):
+        raise ValueError('bad condition: '+text) from None
+
+class Balance(HTMLParser):
+    """Check that a prayer closes every element that it opens."""
+    def __init__(self):
+        super().__init__()
+        self.open = []
+    def handle_starttag(self, tag, attrs):
+        if tag not in ('hr','br'):
+            self.open.append(tag)
+    def handle_startendtag(self, tag, attrs):
+        pass
+    def handle_endtag(self, tag):
+        if not self.open or self.open.pop() != tag:
+            raise ValueError('unbalanced </'+tag+'>')
+
+def validate(section, known):
+    try:
+        blocks = section.get('intro',[])+section['blocks']
+        for holder in [section]+blocks:
+            if 'when' in holder:
+                check_condition(holder['when'], known)
+        # The two layouts hold the same text, so they need the same condition.
+        layouts = [b for b in blocks if b['type'] == 'layout']
+        for deep, old in zip(layouts[::2], layouts[1::2]):
+            if (deep['mode'], old['mode']) == ('deep','old') and deep.get('when') != old.get('when'):
+                raise ValueError('deep and old layouts have different conditions')
+        for part in ('intro','blocks'):
+            balance = Balance()
+            balance.feed(''.join(map(render,section.get(part,[]))))
+            balance.close()
+            if balance.open:
+                raise ValueError('unclosed <'+balance.open[-1]+'> in '+part)
+    except ValueError as error:
+        raise ValueError(section['id']+': '+str(error)) from None
+
 def load_sections():
     """Load src/prayers/<id>.json in the order given by index.json."""
     index = json.loads(read('prayers/index.json'))
@@ -37,27 +96,35 @@ def load_sections():
     found = {p.stem for p in (root / 'src' / 'prayers').glob('*.json')} - {'index'}
     if listed != found:
         raise ValueError('index.json does not match files: '+', '.join(sorted(listed ^ found)))
+    known = json.loads(read('conditions.json'))
     result = []
     for entry in index:
         section = json.loads(read('prayers/'+entry['id']+'.json'))
         if (section['id'], section['title']) != (entry['id'], entry['title']):
             raise ValueError('id or title differs from index.json: '+entry['id'])
+        validate(section, known)
         result.append(section)
     return result
 
-sections = load_sections()
-seen = set()
-content = []
-for section in sections:
-    key = section['id']
-    if key in seen:
-        raise ValueError(key)
-    seen.add(key)
-    content.append('<h2 id="'+escape(key)+'">'+section['title']+'</h2>')
-    content.extend(map(render,section['blocks']))
-css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
-scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
-                  ('luach','calendar','visibility','settings'))
-page = read('reader.html').replace('{{STYLE}}',css).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
-(root/'Shacharit.html').write_text(page,encoding='utf8')
-print('Shacharit.html',len(sections),'sections')
+def main():
+    sections = load_sections()
+    seen = set()
+    content = []
+    for section in sections:
+        key = section['id']
+        if key in seen:
+            raise ValueError(key)
+        seen.add(key)
+        tag = 'h'+str(section.get('level',2))
+        heading = '<'+tag+' id="'+escape(key)+'">'+section['title']+'</'+tag+'>'
+        html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,section['blocks']))
+        content.append(tagged(html,'scope',section.get('when','')))
+    css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
+    scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
+                      ('luach','conditions','calendar','visibility','settings'))
+    page = read('reader.html').replace('{{STYLE}}',css).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
+    (root/'Shacharit.html').write_text(page,encoding='utf8')
+    print('Shacharit.html',len(sections),'prayers')
+
+if __name__ == '__main__':
+    main()

@@ -364,10 +364,12 @@
     },
     {
       "type": "note",
+      "when": "roshChodesh",
       "text": "בראש חודש מוסיפים:"
     },
     {
       "type": "layout",
+      "when": "roshChodesh",
       "mode": "deep"
     },
     {
@@ -495,6 +497,7 @@
     },
     {
       "type": "layout",
+      "when": "roshChodesh",
       "mode": "old"
     },
     {
@@ -543,7 +546,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><details class=\"explain\"><summary>קבעו לשנות אחר פרשת התמיד פרק…</summary>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>קבעו לשנות אחר פרשת התמיד פרק…</summary>"
     },
     {
       "type": "note",

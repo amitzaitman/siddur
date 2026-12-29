@@ -1,0 +1,112 @@
+{
+  "id": "s8_69",
+  "title": "ברכת המינים",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְלַמַּלְשִׁינִים אַל תְּהִי תִקְוָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְכָל הָרִשְׁעָה כְּרֶגַע תֺּאבֵד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְכָל־אֹיְ֒בֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְהַזֵּדִים מְהֵרָה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּתְכַלֵם וְתַשְׁפִּילֵם",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וְתַכְנִיעֵם בִּמְהֵרָה בְיָמֵֽינוּ:",
+      "indent": 2
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹבֵר אֹיְ֒בִים וּמַכְנִֽיעַ זֵדִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְלַמַּלְשִׁינִים אַל תְּהִי תִקְוָה וְכָל הָרִשְׁעָה כְּרֶגַע תֺּאבֵד וְכָל־אֹיְ֒בֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְהַזֵּדִים מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר וּתְכַלֵם וְתַשְׁפִּילֵם וְתַכְנִיעֵם בִּמְהֵרָה בְיָמֵֽינוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹבֵר אֹיְ֒בִים וּמַכְנִֽיעַ זֵדִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

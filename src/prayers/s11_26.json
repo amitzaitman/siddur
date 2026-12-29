@@ -1,6 +1,12 @@
 {
   "id": "s11_26",
   "title": "חצי קדיש",
+  "intro": [
+    {
+      "type": "note",
+      "text": "ש\"ץ אומר חצי קדיש:"
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -185,7 +191,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"

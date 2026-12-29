@@ -1,0 +1,115 @@
+{
+  "id": "s8_20",
+  "title": "קדושה",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<nav class=\"jump\"><a href=\"#s8_33\">בתפילת לחש · לקדושת השם</a></nav>"
+    },
+    {
+      "type": "note",
+      "text": "קהל וחזן:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "נַקְדִישָׁךְ וְנַעֲרִיצָךְ כְּנֹֽעַם שִֽׂיחַ סוֹד שַׂרְפֵי קֽוֹדֶשׁ הַמְּ֒שַׁלְּ֒שִׁים לְךָ קְדֻשָּׁה כַּכָּתוּב עַל יַד נְבִיאֶֽךָ וְקָרָא זֶה אֶל זֶה וְאָמַר:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "קהל וחזן:"
+    },
+    {
+      "type": "markup",
+      "html": "<h3 class=\"verse\">קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</h3>"
+    },
+    {
+      "type": "note",
+      "text": "שליח ציבור:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לְעֻמָּתָם מְשַׁבְּ֒חִים וְאוֹמְ֒רִים:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "קהל וחזן:"
+    },
+    {
+      "type": "markup",
+      "html": "<h3 class=\"verse\">בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּ֒קוֹמוֹ:</h3>"
+    },
+    {
+      "type": "note",
+      "text": "שליח ציבור:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "קהל וחזן:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִמְלֹךְ <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לוּיָהּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    }
+  ]
+}

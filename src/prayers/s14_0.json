@@ -1,6 +1,7 @@
 {
   "id": "s14_0",
   "title": "בית יעקב",
+  "when": "lamnatzeach",
   "blocks": [
     {
       "type": "note",
@@ -8,6 +9,7 @@
     },
     {
       "type": "layout",
+      "when": "tachanun",
       "mode": "deep"
     },
     {
@@ -271,6 +273,7 @@
     },
     {
       "type": "layout",
+      "when": "tachanun",
       "mode": "old"
     },
     {

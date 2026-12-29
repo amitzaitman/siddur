@@ -1,0 +1,132 @@
+{
+  "id": "s8_71",
+  "title": "צדיקים",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל־הַצַּדִּיקִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעַל־הַחֲסִידִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעַל־זִקְנֵי עַמְּ֒ךָ בֵּית יִשְׂרָאֵל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעַל־פְּלֵיטַת (בֵּית) סוֹפְ֒רֵיהֶם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעַל־גֵּרֵי הַצֶּֽדֶק",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְעָלֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יֶהֱמוּ נָא רַחֲמֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְתֵן</span> שָׂכָר טוֹב",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לְכָל־הַבּוֹטְ֒חִים בְּשִׁמְךָ בֶּאֱמֶת",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּלְעוֹלָם לֹא נֵבוֹשׁ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי בְךָ בָטָֽחְנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל־הַצַּדִּיקִים וְעַל־הַחֲסִידִים וְעַל־זִקְנֵי עַמְּ֒ךָ בֵּית יִשְׂרָאֵל וְעַל־פְּלֵיטַת (בֵּית) סוֹפְ֒רֵיהֶם וְעַל־גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ יֶהֱמוּ נָא רַחֲמֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ <span class=\"request\">וְתֵן</span> שָׂכָר טוֹב לְכָל־הַבּוֹטְ֒חִים בְּשִׁמְךָ בֶּאֱמֶת וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם וּלְעוֹלָם לֹא נֵבוֹשׁ כִּי בְךָ בָטָֽחְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

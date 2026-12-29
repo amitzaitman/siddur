@@ -1,10 +1,15 @@
 {
   "id": "s10_0",
   "title": "אבינו מלכנו",
+  "when": "avinuMalkeinu",
   "blocks": [
     {
       "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s11_0\">לשני וחמישי</a><a href=\"#s11_20\">לשומר ישראל</a><a href=\"#s13_0\">לאשרי</a></nav><details class=\"explain\"><summary>בתענית ציבור ובעשי\"ת אומרים כאן אבינו…</summary>"
+      "html": "<nav class=\"jump\"><a href=\"#s11_0\">לשני וחמישי</a><a href=\"#s11_20\">לשומר ישראל</a><a href=\"#s13_0\">לאשרי</a></nav>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>בתענית ציבור ובעשי\"ת אומרים כאן אבינו…</summary>"
     },
     {
       "type": "note",
@@ -12,7 +17,11 @@
     },
     {
       "type": "markup",
-      "html": "</details><aside>הפנייה הכפולה ״אבינו מלכנו״ מחברת בין קרבה למלכות.</aside>"
+      "html": "</details>"
+    },
+    {
+      "type": "markup",
+      "html": "<aside>הפנייה הכפולה ״אבינו מלכנו״ מחברת בין קרבה למלכות.</aside>"
     },
     {
       "type": "layout",
@@ -151,10 +160,12 @@
     },
     {
       "type": "note",
+      "when": "tenDays",
       "text": "בעשי\"ת:"
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -180,6 +191,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -200,10 +212,12 @@
     },
     {
       "type": "note",
+      "when": "!tenDays",
       "text": "בתענית ציבור:"
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -229,6 +243,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {
@@ -879,10 +894,12 @@
     },
     {
       "type": "note",
+      "when": "tenDays",
       "text": "בעשרת ימי תשובה:"
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -908,6 +925,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -928,6 +946,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -953,6 +972,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -973,6 +993,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -998,6 +1019,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -1018,6 +1040,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -1043,6 +1066,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -1063,6 +1087,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "deep"
     },
     {
@@ -1088,6 +1113,7 @@
     },
     {
       "type": "layout",
+      "when": "tenDays",
       "mode": "old"
     },
     {
@@ -1108,10 +1134,12 @@
     },
     {
       "type": "note",
+      "when": "!tenDays",
       "text": "בתענית ציבור"
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -1137,6 +1165,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {
@@ -1157,6 +1186,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -1182,6 +1212,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {
@@ -1202,6 +1233,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -1227,6 +1259,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {
@@ -1247,6 +1280,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -1272,6 +1306,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {
@@ -1292,6 +1327,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "deep"
     },
     {
@@ -1317,6 +1353,7 @@
     },
     {
       "type": "layout",
+      "when": "!tenDays",
       "mode": "old"
     },
     {

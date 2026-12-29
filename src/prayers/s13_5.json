@@ -1,6 +1,20 @@
 {
   "id": "s13_5",
   "title": "ובא לציון",
+  "intro": [
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>מה שתקנו סדר קדושה בסוף התפלה…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "מה שתקנו סדר קדושה בסוף התפלה בעבור עמי הארץ המאחרים לבא לתפלה שלא יפסידו שמיעת הקדושה. דאמרינן בשלהי סוטה אמאי קאי עלמא אסדרא דקדושה ואיהא שמיה רבה דאגדתא. ולכך תקנו לתרגם סדר קדושה זה כדי שיבינו עמי הארץ שאין מכירים לדבר בלשון הקדש אלא בלשון תרגום שהיו רגילין לדבר בו באותו זמן. (אבודרהם)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -206,7 +220,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -263,7 +281,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -275,7 +297,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -801,7 +827,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><details class=\"explain\"><summary>כל ימות השנה כשאין מוסף אומר…</summary>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>כל ימות השנה כשאין מוסף אומר…</summary>"
     },
     {
       "type": "note",

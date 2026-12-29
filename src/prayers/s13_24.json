@@ -1,10 +1,21 @@
 {
   "id": "s13_24",
   "title": "החזרת ספר התורה",
+  "when": "torahReading",
+  "intro": [
+    {
+      "type": "note",
+      "text": "בשני ובחמישי ושאר ימים שמוציאין ספר תורה אומרים יהללו כשמחזירים הס\"ת למקומו. ואומר החזן:"
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s14_0\">המשך לבית יעקב</a></nav><article>"
+      "html": "<nav class=\"jump\"><a href=\"#s14_0\">המשך לבית יעקב</a></nav>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"

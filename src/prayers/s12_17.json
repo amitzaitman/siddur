@@ -1,6 +1,7 @@
 {
   "id": "s12_17",
   "title": "ברכות התורה לעולה",
+  "when": "torahReading",
   "blocks": [
     {
       "type": "markup",
@@ -120,7 +121,27 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><h3 id=\"readings\">קריאת היום</h3><small id=\"readHint\">לקריאה הרגילה בחרו את הפרשה של השבת הקרובה. בפרשות מחוברות בחרו את הראשונה. בימים עם קריאה מיוחדת יש לבדוק את סדר היום.</small><select id=\"portion\" aria-label=\"בחירת פרשה\"><option value=\"\">בחירת פרשה</option><option value=\"2\">פרשת בראשית</option><option value=\"4\">פרשת נח</option><option value=\"6\">פרשת לך לך</option><option value=\"8\">פרשת וירא</option><option value=\"10\">פרשת חיי שרה</option><option value=\"12\">פרשת תולדות</option><option value=\"14\">פרשת ויצא</option><option value=\"16\">פרשת וישלח</option><option value=\"18\">פרשת וישב</option><option value=\"20\">פרשת מקץ</option><option value=\"22\">פרשת ויגש</option><option value=\"24\">פרשת ויחי</option><option value=\"26\">פרשת שמות</option><option value=\"28\">פרשת וארא</option><option value=\"30\">פרשת בא</option><option value=\"32\">פרשת בשלח</option><option value=\"34\">פרשת יתרו</option><option value=\"36\">פרשת משפטים</option><option value=\"38\">פרשת תרומה</option><option value=\"40\">פרשת תצוה</option><option value=\"42\">פרשת כי תשא</option><option value=\"44\">פרשת ויקהל</option><option value=\"46\">פרשת פקודי</option><option value=\"48\">פרשת ויקרא</option><option value=\"50\">פרשת צו</option><option value=\"52\">פרשת שמיני</option><option value=\"54\">פרשת תזריע</option><option value=\"56\">פרשת מצורע</option><option value=\"58\">פרשת אחרי</option><option value=\"60\">פרשת קדושים</option><option value=\"62\">פרשת אמור</option><option value=\"64\">פרשת בהר</option><option value=\"66\">פרשת בחוקותי</option><option value=\"68\">פרשת במדבר</option><option value=\"70\">פרשת נשא</option><option value=\"72\">פרשת בהעלותך</option><option value=\"74\">פרשת שלח</option><option value=\"76\">פרשת קרח</option><option value=\"78\">פרשת חקת</option><option value=\"80\">פרשת בלק</option><option value=\"82\">פרשת פנחס</option><option value=\"84\">פרשת מטות</option><option value=\"86\">פרשת מסעי</option><option value=\"88\">פרשת דברים</option><option value=\"90\">פרשת ואתחנן</option><option value=\"92\">פרשת עקב</option><option value=\"94\">פרשת ראה</option><option value=\"96\">פרשת שופטים</option><option value=\"98\">פרשת כי תצא</option><option value=\"100\">פרשת כי תבא</option><option value=\"102\">פרשת נצבים</option><option value=\"104\">פרשת וילך</option><option value=\"106\">פרשת האזינו</option><option value=\"108\">פרשת וזאת הברכה</option><option value=\"1\">ראש חודש</option><option value=\"3\">תענית ציבור · ויחל</option></select><div id=\"weekly\"></div><template id=\"reading1\">"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<h3 id=\"readings\">קריאת היום</h3>"
+    },
+    {
+      "type": "markup",
+      "html": "<small id=\"readHint\">לקריאה הרגילה בחרו את הפרשה של השבת הקרובה. בפרשות מחוברות בחרו את הראשונה. בימים עם קריאה מיוחדת יש לבדוק את סדר היום.</small>"
+    },
+    {
+      "type": "markup",
+      "html": "<select id=\"portion\" aria-label=\"בחירת פרשה\"><option value=\"\">בחירת פרשה</option><option value=\"2\">פרשת בראשית</option><option value=\"4\">פרשת נח</option><option value=\"6\">פרשת לך לך</option><option value=\"8\">פרשת וירא</option><option value=\"10\">פרשת חיי שרה</option><option value=\"12\">פרשת תולדות</option><option value=\"14\">פרשת ויצא</option><option value=\"16\">פרשת וישלח</option><option value=\"18\">פרשת וישב</option><option value=\"20\">פרשת מקץ</option><option value=\"22\">פרשת ויגש</option><option value=\"24\">פרשת ויחי</option><option value=\"26\">פרשת שמות</option><option value=\"28\">פרשת וארא</option><option value=\"30\">פרשת בא</option><option value=\"32\">פרשת בשלח</option><option value=\"34\">פרשת יתרו</option><option value=\"36\">פרשת משפטים</option><option value=\"38\">פרשת תרומה</option><option value=\"40\">פרשת תצוה</option><option value=\"42\">פרשת כי תשא</option><option value=\"44\">פרשת ויקהל</option><option value=\"46\">פרשת פקודי</option><option value=\"48\">פרשת ויקרא</option><option value=\"50\">פרשת צו</option><option value=\"52\">פרשת שמיני</option><option value=\"54\">פרשת תזריע</option><option value=\"56\">פרשת מצורע</option><option value=\"58\">פרשת אחרי</option><option value=\"60\">פרשת קדושים</option><option value=\"62\">פרשת אמור</option><option value=\"64\">פרשת בהר</option><option value=\"66\">פרשת בחוקותי</option><option value=\"68\">פרשת במדבר</option><option value=\"70\">פרשת נשא</option><option value=\"72\">פרשת בהעלותך</option><option value=\"74\">פרשת שלח</option><option value=\"76\">פרשת קרח</option><option value=\"78\">פרשת חקת</option><option value=\"80\">פרשת בלק</option><option value=\"82\">פרשת פנחס</option><option value=\"84\">פרשת מטות</option><option value=\"86\">פרשת מסעי</option><option value=\"88\">פרשת דברים</option><option value=\"90\">פרשת ואתחנן</option><option value=\"92\">פרשת עקב</option><option value=\"94\">פרשת ראה</option><option value=\"96\">פרשת שופטים</option><option value=\"98\">פרשת כי תצא</option><option value=\"100\">פרשת כי תבא</option><option value=\"102\">פרשת נצבים</option><option value=\"104\">פרשת וילך</option><option value=\"106\">פרשת האזינו</option><option value=\"108\">פרשת וזאת הברכה</option><option value=\"1\">ראש חודש</option><option value=\"3\">תענית ציבור · ויחל</option></select>"
+    },
+    {
+      "type": "markup",
+      "html": "<div id=\"weekly\"></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading1\">"
     },
     {
       "type": "heading",
@@ -260,7 +281,11 @@
     },
     {
       "type": "markup",
-      "html": "</template><template id=\"reading3\">"
+      "html": "</template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading3\">"
     },
     {
       "type": "heading",
@@ -388,7 +413,11 @@
     },
     {
       "type": "markup",
-      "html": "</template><template id=\"reading2\">"
+      "html": "</template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading2\">"
     },
     {
       "type": "heading",
@@ -942,7 +971,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading4\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading4\">"
     },
     {
       "type": "heading",
@@ -1550,7 +1583,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading6\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading6\">"
     },
     {
       "type": "heading",
@@ -2098,7 +2135,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading8\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading8\">"
     },
     {
       "type": "heading",
@@ -2701,7 +2742,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading10\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading10\">"
     },
     {
       "type": "heading",
@@ -3387,7 +3432,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading12\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading12\">"
     },
     {
       "type": "heading",
@@ -4308,7 +4357,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading14\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading14\">"
     },
     {
       "type": "heading",
@@ -4897,7 +4950,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading16\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading16\">"
     },
     {
       "type": "heading",
@@ -5369,7 +5426,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading18\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading18\">"
     },
     {
       "type": "heading",
@@ -5870,7 +5931,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading20\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading20\">"
     },
     {
       "type": "heading",
@@ -6493,7 +6558,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading22\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading22\">"
     },
     {
       "type": "heading",
@@ -7062,7 +7131,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading24\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading24\">"
     },
     {
       "type": "heading",
@@ -7666,7 +7739,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading26\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading26\">"
     },
     {
       "type": "heading",
@@ -8247,7 +8324,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading28\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading28\">"
     },
     {
       "type": "heading",
@@ -8761,7 +8842,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading30\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading30\">"
     },
     {
       "type": "heading",
@@ -9287,7 +9372,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading32\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading32\">"
     },
     {
       "type": "heading",
@@ -9874,7 +9963,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading34\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading34\">"
     },
     {
       "type": "heading",
@@ -10419,7 +10512,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading36\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading36\">"
     },
     {
       "type": "heading",
@@ -11156,7 +11253,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading38\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading38\">"
     },
     {
       "type": "heading",
@@ -11736,7 +11837,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading40\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading40\">"
     },
     {
       "type": "heading",
@@ -12354,7 +12459,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading42\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading42\">"
     },
     {
       "type": "heading",
@@ -12783,7 +12892,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading44\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading44\">"
     },
     {
       "type": "heading",
@@ -13585,7 +13698,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading46\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading46\">"
     },
     {
       "type": "heading",
@@ -14145,7 +14262,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading48\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading48\">"
     },
     {
       "type": "heading",
@@ -14704,7 +14825,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading50\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading50\">"
     },
     {
       "type": "heading",
@@ -15169,7 +15294,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading52\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading52\">"
     },
     {
       "type": "heading",
@@ -15850,7 +15979,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading54\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading54\">"
     },
     {
       "type": "heading",
@@ -16387,7 +16520,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading56\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading56\">"
     },
     {
       "type": "heading",
@@ -16921,7 +17058,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading58\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading58\">"
     },
     {
       "type": "heading",
@@ -17716,7 +17857,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading60\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading60\">"
     },
     {
       "type": "heading",
@@ -18260,7 +18405,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading62\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading62\">"
     },
     {
       "type": "heading",
@@ -18866,7 +19015,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading64\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading64\">"
     },
     {
       "type": "heading",
@@ -19420,7 +19573,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading66\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading66\">"
     },
     {
       "type": "heading",
@@ -19822,7 +19979,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading68\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading68\">"
     },
     {
       "type": "heading",
@@ -20285,7 +20446,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading70\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading70\">"
     },
     {
       "type": "heading",
@@ -21009,7 +21174,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading72\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading72\">"
     },
     {
       "type": "heading",
@@ -21555,7 +21724,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading74\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading74\">"
     },
     {
       "type": "heading",
@@ -22275,7 +22448,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading76\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading76\">"
     },
     {
       "type": "heading",
@@ -22819,7 +22996,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading78\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading78\">"
     },
     {
       "type": "heading",
@@ -23573,7 +23754,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading80\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading80\">"
     },
     {
       "type": "heading",
@@ -24079,7 +24264,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading82\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading82\">"
     },
     {
       "type": "heading",
@@ -24566,7 +24755,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading84\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading84\">"
     },
     {
       "type": "heading",
@@ -25292,7 +25485,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading86\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading86\">"
     },
     {
       "type": "heading",
@@ -25714,7 +25911,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading88\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading88\">"
     },
     {
       "type": "heading",
@@ -26215,7 +26416,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading90\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading90\">"
     },
     {
       "type": "heading",
@@ -26907,7 +27112,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading92\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading92\">"
     },
     {
       "type": "heading",
@@ -28044,7 +28253,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading94\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading94\">"
     },
     {
       "type": "heading",
@@ -28834,7 +29047,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading96\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading96\">"
     },
     {
       "type": "heading",
@@ -29673,7 +29890,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading98\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading98\">"
     },
     {
       "type": "heading",
@@ -30228,7 +30449,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading100\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading100\">"
     },
     {
       "type": "heading",
@@ -30955,7 +31180,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading102\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading102\">"
     },
     {
       "type": "heading",
@@ -31897,7 +32126,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading104\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading104\">"
     },
     {
       "type": "heading",
@@ -32526,7 +32759,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading106\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading106\">"
     },
     {
       "type": "heading",
@@ -33021,7 +33258,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><template id=\"reading108\">"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<template id=\"reading108\">"
     },
     {
       "type": "heading",
@@ -33731,7 +33972,11 @@
     },
     {
       "type": "markup",
-      "html": "</div></template><small id=\"afterReading\">לאחר הקריאה מברך:</small>"
+      "html": "</div></template>"
+    },
+    {
+      "type": "markup",
+      "html": "<small id=\"afterReading\">לאחר הקריאה מברך:</small>"
     },
     {
       "type": "layout",
@@ -33811,7 +34056,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><details class=\"explain\"><summary>ארבעה צריכים להודות יורדי הים כשעלו…</summary>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>ארבעה צריכים להודות יורדי הים כשעלו…</summary>"
     },
     {
       "type": "note",
@@ -33918,7 +34167,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -33950,7 +34203,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><details class=\"explain\"><summary>בעת הגבהת ס\"ת לאחר הקריאה היה…</summary>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>בעת הגבהת ס\"ת לאחר הקריאה היה…</summary>"
     },
     {
       "type": "note",

@@ -1,0 +1,102 @@
+{
+  "id": "s8_39",
+  "title": "בינה",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside>החנינה שבפתיחה חוזרת בבקשה ״חננו״ ובחתימה ״חונן הדעת״.</aside>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה חוֹנֵן לְאָדָם דַּֽעַת",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "חָכְמָה בִּינָה וָדָּעַת:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "חוֹנֵן הַדָּֽעַת:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה חוֹנֵן לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ חָכְמָה בִּינָה וָדָּעַת:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "חוֹנֵן הַדָּֽעַת:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

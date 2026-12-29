@@ -424,10 +424,12 @@
     },
     {
       "type": "note",
+      "when": "tachanun",
       "text": "בבית האבל בבוקר אחר שיר של יום ואחר מנחה בימים שיש בהם תחנון אומרים זה:"
     },
     {
       "type": "layout",
+      "when": "tachanun",
       "mode": "deep"
     },
     {
@@ -713,6 +715,7 @@
     },
     {
       "type": "layout",
+      "when": "tachanun",
       "mode": "old"
     },
     {
@@ -893,14 +896,17 @@
     },
     {
       "type": "note",
+      "when": "fullSiddur",
       "text": "(קדיש יתום)"
     },
     {
       "type": "note",
+      "when": "!tachanun",
       "text": "ובימים שאין בהם תחנון אומרים זה:"
     },
     {
       "type": "layout",
+      "when": "!tachanun",
       "mode": "deep"
     },
     {
@@ -1056,6 +1062,7 @@
     },
     {
       "type": "layout",
+      "when": "!tachanun",
       "mode": "old"
     },
     {

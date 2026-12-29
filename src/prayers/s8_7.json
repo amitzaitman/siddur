@@ -1,0 +1,253 @@
+{
+  "id": "s8_7",
+  "title": "גבורות",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה גִבּוֹר <em>לְעוֹלָם</em> אֲדֹנָי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְחַיֶּה מֵתִים אַתָּה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "רַב לְהוֹשִֽׁיעַ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה גִבּוֹר <em>לְעוֹלָם</em> אֲדֹנָי מְחַיֶּה מֵתִים אַתָּה רַב לְהוֹשִֽׁיעַ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "when": "!winter",
+      "text": "בקיץ:"
+    },
+    {
+      "type": "markup",
+      "when": "!winter",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מוֹרִיד הַטָּל",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "when": "winter",
+      "text": "בחורף:"
+    },
+    {
+      "type": "markup",
+      "when": "winter",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>טעה ולא אמר בחורף משיב הרוח…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "טעה ולא אמר בחורף משיב הרוח ומוריד הגשם אם נזכר קודם שאמר הברכה מחיה המתים אומרו במקום שנזכר. אבל אם לא נזכר עד לאחר שסיים הברכה מחיה המתים צריך לחזור לראש התפלה. ואם נסתפק לו אם אמר משיב הרוח או לא אמר. אם הוא לאחר שלושים יום חזקתו שגם עתה התפלל כראוי. אבל בתוך שלושים יום צריך לחזור ולהתפלל (קיצור שו\"ע יט)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "מְכַלְכֵּל חַיִּים בְּחֶֽסֶד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "סוֹמֵךְ נוֹפְ֒לִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְרוֹפֵא חוֹלִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמַתִּיר אֲסוּרִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּמְקַיֵּם אֱמוּנָתוֹ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לִישֵׁנֵי עָפָר,",
+      "indent": 2
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמִי דּֽוֹמֶה לָּךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֶֽלֶךְ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵמִית וּמְחַיֶּה",
+      "indent": 2
+    },
+    {
+      "type": "line",
+      "text": "וּמַצְמִֽיחַ יְשׁוּעָה:",
+      "indent": 2
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מְכַלְכֵּל חַיִּים בְּחֶֽסֶד מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים סוֹמֵךְ נוֹפְ֒לִים וְרוֹפֵא חוֹלִים וּמַתִּיר אֲסוּרִים וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת וּמִי דּֽוֹמֶה לָּךְ מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "בעשי\"ת:"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "מִי כָמֽוֹךָ אָב הָרַחַמָן זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים:"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "אם שכח לומר מי כמוך דינו כמו בזכרנו."
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מְחַיֵּה הַמֵּתִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "בחזרת הש\"ץ אומרים כאן קדושה:"
+    }
+  ]
+}

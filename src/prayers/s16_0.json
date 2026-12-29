@@ -1,6 +1,7 @@
 {
   "id": "s16_0",
   "title": "ברכי נפשי",
+  "when": "roshChodesh",
   "blocks": [
     {
       "type": "markup",
@@ -81,7 +82,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -137,7 +142,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"

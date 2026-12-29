@@ -1,6 +1,7 @@
 {
   "id": "s11_0",
   "title": "והוא רחום · שני וחמישי",
+  "when": "tachanun && mondayThursday",
   "blocks": [
     {
       "type": "markup",

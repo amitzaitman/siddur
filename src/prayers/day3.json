@@ -1,0 +1,245 @@
+{
+  "id": "day3",
+  "title": "יום שלישי",
+  "level": 3,
+  "when": "day3",
+  "intro": [
+    {
+      "type": "note",
+      "text": "בשלישי בשבת:"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַיּוֹם יוֹם שְׁלִישִׁי בַּשַּׁבָּת שֶׁבּוֹ הָיוּ הַלְ֒וִיִּם אוֹמְ֒רִים בְּבֵית הַמִּקְדָּשׁ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִזְמוֹר לְאָסָף",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֺהִים נִצָּב בַּעֲדַת אֵל",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּקֶֽרֶב אֱלֺהִים יִשְׁפֹּט:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַד מָתַי תִּשְׁפְּטוּ עָֽוֶל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּפְ֒נֵי רְשָׁעִים תִּשְׂ֒אוּ סֶֽלָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁפְ֒טוּ דָל וְיָתוֹם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עָנִי וָרָשׁ הַצְדִּֽיקוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "פַּלְּ֒טוּ דַל וְאֶבְיוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִיַּד רְשָׁעִים הַצִּֽילוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לֺא יָדְ֒עוּ וְלֺא יָבִֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בַּחֲשֵׁכָה יִתְהַלָּֽכוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "יִמּֽוֹטוּ כָּל מֽוֹסְ֒דֵי אָֽרֶץ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֲנִי אָמַֽרְתִּי אֱלֺהִים אַתֶּם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּבְ֒נֵי עֶלְיוֹן כֻּלְּ֒כֶם:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָכֵן כְּאָדָם תְּמוּתוּן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּכְ֒אַחַד הַשָּׂרִים תִּפֹּֽלוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קוּמָה אֱלֺהִים שָׁפְ֒טָה הָאָרֶץ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה תִנְחַל",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּכָל הַגּוֹיִם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִזְמוֹר לְאָסָף אֱלֺהִים נִצָּב בַּעֲדַת אֵל בְּקֶֽרֶב אֱלֺהִים יִשְׁפֹּט:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַד מָתַי תִּשְׁפְּטוּ עָֽוֶל וּפְ֒נֵי רְשָׁעִים תִּשְׂ֒אוּ סֶֽלָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁפְ֒טוּ דָל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּֽיקוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "פַּלְּ֒טוּ דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּֽילוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לֺא יָדְ֒עוּ וְלֺא יָבִֽינוּ בַּחֲשֵׁכָה יִתְהַלָּֽכוּ יִמּֽוֹטוּ כָּל מֽוֹסְ֒דֵי אָֽרֶץ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֲנִי אָמַֽרְתִּי אֱלֺהִים אַתֶּם וּבְ֒נֵי עֶלְיוֹן כֻּלְּ֒כֶם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָכֵן כְּאָדָם תְּמוּתוּן וּכְ֒אַחַד הַשָּׂרִים תִּפֹּֽלוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קוּמָה אֱלֺהִים שָׁפְ֒טָה הָאָרֶץ כִּי אַתָּה תִנְחַל בְּכָל הַגּוֹיִם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "(הושיענו וכו'. קדיש יתום.)"
+    },
+    {
+      "type": "markup",
+      "html": "<nav class=\"jump\"><a href=\"#hoshienu\">המשך להושיענו</a></nav>"
+    }
+  ]
+}

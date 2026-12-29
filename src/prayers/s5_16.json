@@ -1,6 +1,12 @@
 {
   "id": "s5_16",
   "title": "יהי כבוד",
+  "intro": [
+    {
+      "type": "note",
+      "text": "שמונה עשר פסוקי יהי כבוד כנגד שמונה עשרה ברכות דשמונה עשרה. ולפיכך הכניסום בתוך פסוקי דזמרה. (ערוך השולחן, אורח חיים נ, ד)"
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -402,7 +408,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><details class=\"explain\"><summary>צריך לכוין בתהלה לדוד דא\"ר אלעזר…</summary>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>צריך לכוין בתהלה לדוד דא\"ר אלעזר…</summary>"
     },
     {
       "type": "note",

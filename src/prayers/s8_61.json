@@ -1,0 +1,86 @@
+{
+  "id": "s8_61",
+  "title": "קיבוץ גליות",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">תְּקַע</span> בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְקַבְּ֒צֵֽנוּ</span> יַֽחַד מְהֵרָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">תְּקַע</span> בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵֽנוּ וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵֽינוּ <span class=\"request\">וְקַבְּ֒צֵֽנוּ</span> יַֽחַד מְהֵרָה מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

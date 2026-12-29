@@ -1,0 +1,99 @@
+{
+  "id": "s8_43",
+  "title": "סליחה",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside>״אבינו״ ו״מלכנו״ עומדים זה מול זה בשתי בקשות מקבילות.</aside>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">סְלַח</span> לָֽנוּ אָבִֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי חָטָֽאנוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">מְחַל</span> לָֽנוּ מַלְכֵּֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי פָשָֽׁעְנוּ",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל טוֹב וְסַלָח אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "חַנּוּן הַמַּרְבֶּה לִסְלֽוֹחַ:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">סְלַח</span> לָֽנוּ אָבִֽינוּ כִּי חָטָֽאנוּ <span class=\"request\">מְחַל</span> לָֽנוּ מַלְכֵּֽנוּ כִּי פָשָֽׁעְנוּ כִּי אֵל טוֹב וְסַלָח אָֽתָּה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "חַנּוּן הַמַּרְבֶּה לִסְלֽוֹחַ:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "s8_53",
+  "title": "ברכת השנים",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">בָּרֵךְ</span> עָלֵֽינוּ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֶת־הַשָּׁנָה הַזֹּאת",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאֶת־כָּל־מִינֵי תְבוּאָתָהּ לְטוֹבָה,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְתֵן</span>",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">בָּרֵךְ</span> עָלֵֽינוּ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ אֶת־הַשָּׁנָה הַזֹּאת וְאֶת־כָּל־מִינֵי תְבוּאָתָהּ לְטוֹבָה,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְתֵן</span>",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "when": "!rain",
+      "text": "בימות החמה:"
+    },
+    {
+      "type": "markup",
+      "when": "!rain",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּרָכָה",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "when": "rain",
+      "text": "בימות הגשמים:"
+    },
+    {
+      "type": "markup",
+      "when": "rain",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "טַל וּמָטָר לִבְרָכָה",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל־פְּנֵי הָאֲדָמָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְשַׂבְּ֒עֵֽנוּ מִטּוּבֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּבָרֵךְ שְׁנוֹתֵנוּ כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל טוֹב וּמֵטִיב אַתָּה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמְבָרֵךְ הַשָּׁנִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מְבָרֵךְ הַשָּׁנִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל־פְּנֵי הָאֲדָמָה וְשַׂבְּ֒עֵֽנוּ מִטּוּבֶֽךָ וּבָרֵךְ שְׁנוֹתֵנוּ כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מְבָרֵךְ הַשָּׁנִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "אם שכח לומר טַל וּמָטָר ונזכר קודם שהתחיל תְּקַע אומרו במקום שנזכר. התחיל לומר תְּקַע יאמרנה בשׁוֹמֵֽעַ תְּפִלָּה. ואם לא נזכר בש\"ת יאמרנה בין ש\"ת לרְצֵה. שכח גם שם אם נזכר קודם שעקר רגליו חוזר לברכת השנים ויתחיל בָּרֵךְ עָלֵֽינוּ ויתפלל כסדר. ואם עקר רגליו חוזר לראש התפלה."
+    }
+  ]
+}

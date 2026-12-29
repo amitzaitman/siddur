@@ -1,0 +1,106 @@
+{
+  "id": "s8_73",
+  "title": "בנין ירושלים",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "line",
+      "text": "וְלִירוּשָׁלַֽיִם עִירְ֒ךָ בְּרַחֲמִים תָּשׁוּב",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְתִשְׁכּוֹן בְּתוֹכָהּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כַּאֲשֶׁר דִּבַּֽרְתָּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּבְנֵה</span> אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בִּנְיַן עוֹלָם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְכִסֵּא דָוִד עַבְדֶּךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְהֵרָה לְתוֹכָהּ תָּכִין:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<hr>"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "בּוֹנֵה יְרוּשָׁלָֽיִם:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְלִירוּשָׁלַֽיִם עִירְ֒ךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ <span class=\"request\">וּבְנֵה</span> אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד עַבְדֶּךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מְהֵרָה לְתוֹכָהּ תָּכִין:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "בּוֹנֵה יְרוּשָׁלָֽיִם:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

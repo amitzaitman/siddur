@@ -1,6 +1,7 @@
 {
   "id": "s9_0",
   "title": "תחנון",
+  "when": "tachanun",
   "blocks": [
     {
       "type": "note",
@@ -71,7 +72,15 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><aside>הווידוי ערוך לפי האלף־בית ונאמר בלשון רבים.</aside><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<aside>הווידוי ערוך לפי האלף־בית ונאמר בלשון רבים.</aside>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -344,7 +353,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -509,7 +522,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -529,7 +546,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><article>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -565,7 +586,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><details class=\"explain\"><summary>כשנופל על פניו יש נוהגים להטות…</summary>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>כשנופל על פניו יש נוהגים להטות…</summary>"
     },
     {
       "type": "note",

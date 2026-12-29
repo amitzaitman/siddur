@@ -1,0 +1,117 @@
+{
+  "id": "kohanim",
+  "title": "ברכת כהנים",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "note",
+      "text": "שליח ציבור:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ <em>וֵאלֹהֵי</em> אֲבוֹתֵֽינוּ <span class=\"request\">בָּרְ֒כֵֽנוּ</span> בַבְּ֒רָכָה הַמְּ֒שֻׁלֶּֽשֶׁת בַּתּוֹרָה הַכְּ֒תוּבָה עַל יְדֵי משֶׁה עַבְדֶּֽךָ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו כֹּהֲנִים עַם קְדוֹשֶֽׁךָ כָּאָמוּר:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְבָרֶכְ֒ךָ <span class=\"name\">יְהֹוָה</span> וְיִשְׁמְ֒רֶֽךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יָאֵר <span class=\"name\">יְהֹוָה</span> פָּנָיו אֵלֶֽיךָ וִיחֻנֶּֽךָּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִשָּׂא <span class=\"name\">יְהֹוָה</span> פָּנָיו אֵלֶֽיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיָשֵׂם לְךָ שָׁלוֹם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יִשָּׂא <span class=\"name\">יְהֹוָה</span> פָּנָיו אֵלֶֽיךָ וְיָשֵׂם לְךָ שָׁלוֹם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "לאחר ברכת כהנים יאמרו הציבור:"
+    },
+    {
+      "type": "note",
+      "text": "אַדִּיר בַּמָּרוֹם שׁוֹכֵן בִּגְ֒בוּרָה, אַתָּה שָׁלוֹם וְשִׁמְךָ שָׁלוֹם. יְהִי רָצוֹן שֶׁתָּשִׂים עָלֵֽינוּ וְעַל כָּל עַמְּ֒ךָ בֵּית יִשְׂרָאֵל חַיִּים וּבְרָכָה לְמִשְׁמֶֽרֶת שָׁלוֹם:"
+    }
+  ]
+}

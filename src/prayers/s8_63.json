@@ -1,0 +1,124 @@
+{
+  "id": "s8_63",
+  "title": "דין",
+  "level": 3,
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָשִֽׁיבָה שׁוֹפְ֒טֵֽינוּ כְּבָרִאשׁוֹנָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיוֹעֲצֵֽינוּ כְּבַתְּ֒חִלָּה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהָסֵר</span> מִמֶּֽנּוּ יָגוֹן וַאֲנָחָה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּמְלוֹךְ</span> עָלֵֽינוּ מְהֵרָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אַתָּה <span class=\"name\">יְהֹוָה</span> לְבַדְּ֒ךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּחֶֽסֶד וּבְרַחֲמִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְצַדְּ֒קֵֽנוּ בְּצֶֽדֶק וּבְמִשְׁפָּט:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָשִֽׁיבָה שׁוֹפְ֒טֵֽינוּ כְּבָרִאשׁוֹנָה וְיוֹעֲצֵֽינוּ כְּבַתְּ֒חִלָּה <span class=\"request\">וְהָסֵר</span> מִמֶּֽנּוּ יָגוֹן וַאֲנָחָה <span class=\"request\">וּמְלוֹךְ</span> עָלֵֽינוּ מְהֵרָה אַתָּה <span class=\"name\">יְהֹוָה</span> לְבַדְּ֒ךָ בְּחֶֽסֶד וּבְרַחֲמִים וְצַדְּ֒קֵֽנוּ בְּצֶֽדֶק וּבְמִשְׁפָּט:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "when": "!tenDays",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מֶֽלֶךְ אֹהֵב צְדָקָה וּמִשְׁפָּט:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "בעשי\"ת יסיים:"
+    },
+    {
+      "type": "note",
+      "when": "tenDays",
+      "text": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַמִּשְׁפָּט:"
+    },
+    {
+      "type": "markup",
+      "when": "tenDays",
+      "html": "<details class=\"explain\"><summary>בכל השנה אם אמר המלך המשפט…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "בכל השנה אם אמר המלך המשפט יצא וא\"צ לחזור. ובעשי\"ת אם טעה ואמר מלך אוהב צדקה ומשפט אם נזכר תוך כדי דבור אומר המלך המשפט. ואם לאחר כ\"ד לא יאמר ואין מחזירין אותו."
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ]
+}

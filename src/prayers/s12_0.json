@@ -1,10 +1,16 @@
 {
   "id": "s12_0",
   "title": "קריאת התורה",
+  "when": "torahReading",
   "blocks": [
     {
       "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s13_0\">ביום ללא קריאה · לאשרי</a></nav><details class=\"explain\"><summary>אין אומרים אא\"א לא בר\"ח ולא…</summary>"
+      "html": "<nav class=\"jump\"><a href=\"#s13_0\">ביום ללא קריאה · לאשרי</a></nav>"
+    },
+    {
+      "type": "markup",
+      "when": "lamnatzeach",
+      "html": "<details class=\"explain\"><summary>אין אומרים אא\"א לא בר\"ח ולא…</summary>"
     },
     {
       "type": "note",
@@ -12,7 +18,12 @@
     },
     {
       "type": "markup",
-      "html": "</details><article>"
+      "html": "</details>"
+    },
+    {
+      "type": "markup",
+      "when": "lamnatzeach",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
@@ -50,7 +61,11 @@
     },
     {
       "type": "markup",
-      "html": "</article><details class=\"explain\"><summary>משה רבינו ונביאים שעמו תקנו שיהו…</summary>"
+      "html": "</article>"
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>משה רבינו ונביאים שעמו תקנו שיהו…</summary>"
     },
     {
       "type": "note",
@@ -588,7 +603,11 @@
     },
     {
       "type": "markup",
-      "html": "</article></div><article>"
+      "html": "</article></div>"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
     },
     {
       "type": "paragraph"
