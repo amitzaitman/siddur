@@ -36,18 +36,21 @@
     },
     {
       "type": "line",
-      "text": "שְׁמַע יִשְׂרָאֵל",
-      "indent": 0
+      "text": "שְׁמַ֖ע יִשְׂרָאֵ֑ל",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 1
+      "text": "<span class=\"name\">יְהֹוָ֥ה</span> אֱלֹהֵ֖ינוּ",
+      "indent": 1,
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> אֶחָד:",
-      "indent": 1
+      "text": "<span class=\"name\">יְהֹוָ֥ה</span> ׀ אֶחָֽד:",
+      "indent": 1,
+      "cantillated": true
     },
     {
       "type": "note",

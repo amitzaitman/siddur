@@ -104,6 +104,8 @@ def render_plain(b):
         if 'indent' in b:
             cls += ' d'+str(int(b['indent']))
         cls += {None:'','opening':' seal-start','closing':' seal-end'}[b.get('role')]
+        if b.get('cantillated'):
+            cls += ' taam'
         cls += ''.join(' '+c for c in b.get('classes',[]))
         return f'<div class="{cls}">{text}</div>'
     tag = {'note':'small','heading':'h3'}[kind]

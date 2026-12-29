@@ -8,7 +8,7 @@ reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 # The tallest pointed line of the page, as a share of the letter size, against the line height.
 ROOM = """() => {
     const c = document.createElement('canvas').getContext('2d');
-    const lines = [...document.querySelectorAll('main .l')].filter(e => e.offsetHeight);
+    const lines = [...document.querySelectorAll('main .l:not(.taam)')].filter(e => !e.closest('#weekly')).filter(e => e.offsetHeight);
     const s = getComputedStyle(lines[0]);
     c.font = s.fontWeight + ' 100px ' + s.fontFamily;
     let up = 0, down = 0;
@@ -23,17 +23,28 @@ FACES = {'hadasim': 'Hadasim', 'keter': 'Keter', 'david': 'TaameyDavid', 'frank'
 MARKS = """() => {
     const c = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
     c.canvas.width = c.canvas.height = 160;
-    const s = getComputedStyle(document.querySelector('main .l'));
+    const s = getComputedStyle(document.querySelector('main .l:not(.taam)'));
     const draw = text => {
         c.clearRect(0, 0, 160, 160); c.font = s.fontWeight + ' 60px ' + s.fontFamily;
         c.fillText(text, 110, 100); return c.getImageData(0, 0, 160, 160).data.join()
     };
-    const used = new Set(document.querySelector('main').textContent.match(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/g));
+    const text = [...document.querySelectorAll('main .l:not(.taam)')].filter(e => !e.closest('#weekly')).map(e => e.textContent).join('');
+    const used = new Set(text.match(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]/g));
     return [...used].filter(m => {
         const letter = /[\u05c1\u05c2]/.test(m) ? 'ש' : /[\u05b9\u05ba]/.test(m) ? 'ו' : 'ר';
         return draw(letter) === draw(letter + m)
     }).map(m => m.codePointAt(0).toString(16))
 }"""
+# The same two checks for the Torah passages with cantillation, which have their own face and spacing.
+# Load every Torah reading, as a choice in the menu does, and mark its lines for the checks.
+READINGS = """() => {
+    const box = document.getElementById('weekly');
+    for (const t of document.querySelectorAll('template[id^=reading]')) box.append(t.content.cloneNode(true));
+    return box.querySelectorAll('.l').length
+}"""
+CANTILLATED = ('main .l:not(.taam)', ':is(main .l.taam,#weekly .l)')
+def cantillated(script):
+    return script.replace(*CANTILLATED).replace(".filter(e => !e.closest('#weekly'))", '').replace('.filter(e => e.offsetHeight)', '')
 with sync_playwright() as api:
     browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
     for width in (320, 390, 1280):
@@ -71,6 +82,15 @@ with sync_playwright() as api:
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
                 page.click('.displayBtn')
                 assert page.locator('#options').evaluate('e=>e.scrollWidth<=e.clientWidth')
+        # The Torah passages: every accent is drawn and clears the line above, also where the face has none.
+        assert page.evaluate(READINGS) > 3000
+        for face in FACES:
+            page.evaluate('f=>{document.body.dataset.face=f}', face)
+            page.evaluate("Promise.all([...document.fonts].map(f=>f.load().catch(()=>0))).then(()=>1)")
+            room = page.evaluate(cantillated(ROOM))
+            assert room['line'] >= room['ink'], ('cantillation', face, room)
+            assert page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.reload()
         assert page.evaluate("document.body.dataset.face") == 'shofar'
         assert page.evaluate("document.body.style.getPropertyValue('--leading')") == '0.9'

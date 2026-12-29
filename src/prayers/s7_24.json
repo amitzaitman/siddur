@@ -35,110 +35,128 @@
     },
     {
       "type": "line",
-      "text": "וַֽיֹּאמֶר֯ <span class=\"name\">יְ֯הֹוָה֯</span> אֶ֯ל־משֶׁה לֵּאמֹר:",
-      "indent": 0
-    },
-    {
-      "type": "paragraph"
-    },
-    {
-      "type": "line",
-      "text": "דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם",
-      "indent": 0
-    },
-    {
-      "type": "line",
-      "text": "וְעָשׂוּ לָהֶם צִיצִת",
-      "indent": 0
-    },
-    {
-      "type": "line",
-      "text": "עַל־כַּנְ֒פֵי בִגְ֒דֵיהֶם לְדֹרֹתָם",
-      "indent": 1
-    },
-    {
-      "type": "line",
-      "text": "וְנָתְ֒נוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת:",
-      "indent": 2
-    },
-    {
-      "type": "paragraph"
-    },
-    {
-      "type": "line",
-      "text": "וְהָיָה לָכֶם לְצִיצִת",
-      "indent": 0
-    },
-    {
-      "type": "line",
-      "text": "וּרְאִיתֶם֯ אֹ֯תוֹ",
+      "text": "וַיֹּ֥אמֶר֯ <span class=\"name\">יְ֯הֹוָ֖ה֯</span> אֶ֯ל־מֹשֶׁ֥ה לֵּאמֹֽר:",
       "indent": 0,
-      "parallel": "first"
+      "cantillated": true
+    },
+    {
+      "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ <span class=\"name\">יְ֯הֹוָה</span>",
-      "indent": 1,
-      "parallel": "next"
-    },
-    {
-      "type": "line",
-      "text": "וַעֲשִׂיתֶם֯ אֹ֯תָם",
-      "indent": 1,
-      "parallel": "next"
-    },
-    {
-      "type": "line",
-      "text": "וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם",
-      "indent": 1,
-      "parallel": "first"
-    },
-    {
-      "type": "line",
-      "text": "וְאַחֲרֵי עֵינֵיכֶם",
+      "text": "דַּבֵּ֞ר֯ אֶ֯ל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם",
       "indent": 0,
-      "parallel": "next"
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם:",
-      "indent": 1
+      "text": "וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת",
+      "indent": 0,
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם",
+      "indent": 1,
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף֯ פְּ֯תִ֥יל תְּכֵֽלֶת:",
+      "indent": 2,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "לְמַֽעַן תִּזְכְּ֒רוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי",
-      "indent": 0
+      "text": "וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם:",
-      "indent": 0
+      "text": "וּרְאִיתֶ֣ם֯ אֹ֯ת֗וֹ",
+      "indent": 0,
+      "parallel": "first",
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "וּזְכַרְתֶּם֙֯ אֶ֯ת־כָּל־מִצְוֺ֣ת֯ <span class=\"name\">יְ֯הֹוָ֔ה</span>",
+      "indent": 1,
+      "parallel": "next",
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "וַעֲשִׂיתֶ֖ם֯ אֹ֯תָ֑ם",
+      "indent": 1,
+      "parallel": "next",
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙",
+      "indent": 1,
+      "parallel": "first",
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם",
+      "indent": 0,
+      "parallel": "next",
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר֯־אַ֯תֶּ֥ם זֹנִ֖ים֯ אַ֯חֲרֵיהֶֽם:",
+      "indent": 1,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֲנִי <span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯",
-      "indent": 0
+      "text": "לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם֯ אֶ֯ת־כָּל־מִצְוֺתָ֑י",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵ֯אֶֽרֶץ מִצְרַֽיִם",
-      "indent": 0
+      "text": "וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם:",
+      "indent": 0,
+      "cantillated": true
+    },
+    {
+      "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "לִהְיוֹת לָכֶם לֵאלֹהִים֯",
-      "indent": 1
+      "text": "אֲנִ֞י <span class=\"name\">יְהֹוָ֣ה</span> אֱלֹֽהֵיכֶ֗ם֯",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "line",
-      "text": "אֲ֯נִי <span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯:",
-      "indent": 1
+      "text": "אֲ֯שֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙֯ מֵ֯אֶ֣רֶץ מִצְרַ֔יִם",
+      "indent": 0,
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים֯",
+      "indent": 1,
+      "cantillated": true
+    },
+    {
+      "type": "line",
+      "text": "אֲ֯נִ֖י <span class=\"name\">יְהֹוָ֥ה</span> אֱלֹהֵיכֶֽם֯:",
+      "indent": 1,
+      "cantillated": true
     },
     {
       "type": "markup",
@@ -157,40 +175,45 @@
     },
     {
       "type": "line",
-      "text": "וַֽיֹּאמֶר֯ <span class=\"name\">יְ֯הֹוָה֯</span> אֶ֯ל־משֶׁה לֵּאמֹר:",
-      "indent": 0
+      "text": "וַיֹּ֥אמֶר֯ <span class=\"name\">יְ֯הֹוָ֖ה֯</span> אֶ֯ל־מֹשֶׁ֥ה לֵּאמֹֽר:",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְ֒פֵי בִגְ֒דֵיהֶם לְדֹרֹתָם וְנָתְ֒נוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת:",
-      "indent": 0
+      "text": "דַּבֵּ֞ר֯ אֶ֯ל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף֯ פְּ֯תִ֥יל תְּכֵֽלֶת:",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ <span class=\"name\">יְ֯הֹוָה</span> וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם:",
-      "indent": 0
+      "text": "וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם֯ אֹ֯ת֗וֹ וּזְכַרְתֶּם֙֯ אֶ֯ת־כָּל־מִצְוֺ֣ת֯ <span class=\"name\">יְ֯הֹוָ֔ה</span> וַעֲשִׂיתֶ֖ם֯ אֹ֯תָ֑ם וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם אֲשֶׁר֯־אַ֯תֶּ֥ם זֹנִ֖ים֯ אַ֯חֲרֵיהֶֽם:",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "לְמַֽעַן תִּזְכְּ֒רוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם:",
-      "indent": 0
+      "text": "לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם֯ אֶ֯ת־כָּל־מִצְוֺתָ֑י וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם:",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֲנִי <span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵ֯אֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי <span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯:",
-      "indent": 0
+      "text": "אֲנִ֞י <span class=\"name\">יְהֹוָ֣ה</span> אֱלֹֽהֵיכֶ֗ם֯ אֲ֯שֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙֯ מֵ֯אֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים֯ אֲ֯נִ֖י <span class=\"name\">יְהֹוָ֥ה</span> אֱלֹהֵיכֶֽם֯:",
+      "indent": 0,
+      "cantillated": true
     },
     {
       "type": "markup",
