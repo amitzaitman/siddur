@@ -17,17 +17,18 @@ function morning(date){
 }
 // Weekday customs. Lamnatzeach, El Erech Apayim, Beit Yaakov and Mizmor Letodah
 // follow the instructions printed in the siddur. Tachanun follows Orach Chaim 131.
+// Independence Day and Jerusalem Day are kept without tachanun.
 // Where practice varies it stays visible and is reported as 'varies'.
 function customs(cal){
  const {dayOfMonth:n,month:m,event,day,flags:f}=cal;
  const av9=event==='ט׳ באב',erevKippur=m==='תשרי'&&n===9,erevPesach=m==='ניסן'&&n===14;
  const adar=m.startsWith('אדר')&&(n===14||n===15);
  const festive=!!(f&(8|64|128|256))||av9||erevKippur||erevPesach||adar;
- const none=festive||m==='ניסן'||m==='שבט'&&n===15||m==='אייר'&&n===18||m==='סיון'&&n<=7||
-  m==='אב'&&n===15||m==='אלול'&&n===29||m==='תשרי'&&n>=9&&n<=23;
  // Independence Day moves away from Friday, Shabbat and Monday (5 Iyar rule since 2004).
  const independence=m==='אייר'&&(n===5&&![6,7,2].includes(day)||(n===3||n===4)&&day===5||n===6&&day===3);
- const varies=!none&&(m==='אייר'&&(n===14||n===28)||independence||m==='סיון'&&n>=8&&n<=12||m==='תשרי'&&n>=24);
+ const none=festive||independence||m==='אייר'&&n===28||m==='ניסן'||m==='שבט'&&n===15||m==='אייר'&&n===18||m==='סיון'&&n<=7||
+  m==='אב'&&n===15||m==='אלול'&&n===29||m==='תשרי'&&n>=9&&n<=23;
+ const varies=!none&&(m==='אייר'&&n===14||m==='סיון'&&n>=8&&n<=12||m==='תשרי'&&n>=24);
  return {
   tachanun:none?'no':varies?'varies':'yes',
   lamnatzeach:!festive,

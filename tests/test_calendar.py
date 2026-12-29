@@ -16,8 +16,11 @@ DAYS = {
     '2024-04-22': (0,0,0,0,0,0),  # eve of Pesach
     '2024-04-25': (0,0,0,0,0,0),  # Pesach, intermediate day
     '2024-05-13': (1,0,1,0,1,1),  # 5 Iyar on Monday, Independence Day postponed
-    '2024-05-14': (1,1,1,0,1,0),  # Independence Day on 6 Iyar
-    '2025-05-01': (1,1,1,0,1,1),  # Independence Day brought forward to 3 Iyar
+    '2024-05-14': (0,0,1,0,1,0),  # Independence Day on 6 Iyar
+    '2025-05-01': (0,0,1,0,1,0),  # Independence Day brought forward to 3 Iyar
+    '2026-04-22': (0,0,1,0,1,0),  # Independence Day on 5 Iyar
+    '2025-05-02': (1,0,1,0,1,0),  # 4 Iyar, the day after it was brought forward
+    '2024-06-05': (0,0,1,0,1,0),  # Jerusalem Day
     '2024-05-22': (1,1,1,0,1,0),  # Pesach Sheni
     '2024-05-26': (0,0,1,0,1,0),  # Lag BaOmer
     '2024-06-13': (0,0,1,0,1,0),  # day after Shavuot
