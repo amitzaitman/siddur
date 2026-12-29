@@ -119,6 +119,7 @@ body:not(.quiet) main .name{color:var(--name)}
 body:not(.quiet) main .request{color:var(--request)}
 body:not(.quiet) main .seal-end,body:not(.quiet) main .seal-end em{color:var(--closing)}
 @font-face{font-family:TaameyDavid;src:url(fonts/face2.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Hadasim;src:url(fonts/Hadasim.ttf) format("truetype");font-display:swap}
 @font-face{font-family:TaameyFrank;src:url(fonts/face3.ttf) format("truetype");font-display:swap}
 main .l,main .verse,main small{font-synthesis:none;font-kerning:normal;font-feature-settings:"mark" 1,"mkmk" 1}
 main small:lang(he){font-family:Arial,prayer,sans-serif}
@@ -337,9 +338,10 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 }
 
 /* Compact text. The tallest pointed line needs 1.16 of the letter size, so vowel points never touch the line above. */
-body main{line-height:1.36}
-body[data-skin=dawn] main{line-height:1.3}
-body[data-skin=olive] main{line-height:1.33}
+body{--line-base:1.36;--leading:1}
+body[data-skin=dawn]{--line-base:1.3}
+body[data-skin=olive]{--line-base:1.33}
+body main,body[data-skin] main,body main .prayerBody{line-height:calc(var(--line-base) * var(--leading))}
 main p{margin-top:.2em}
 main article{margin:.3em 0}
 main hr{margin:.2em 0}
@@ -351,3 +353,12 @@ main aside{margin:.3em 0 .5em}
 main details.explain{margin:3px 0}
 main .jump{margin-block:.15em .4em}
 body.show-structure:not(.classic) main .l.part-start{margin-top:.5em}
+
+/* Hadasim: low letters with full, even strokes. It stays clear at small sizes and needs less height. */
+body.hadasim,body.hadasim [data-skin]{--face:Hadasim}
+body.hadasim[data-skin]{--line-base:1.28}
+body.hadasim[data-skin] main{font-size:calc(var(--size) * 1.05);font-weight:400}
+body.hadasim .looks i{display:none}
+.typeLine+.typeLine{margin-top:8px}
+.faces{margin-top:10px}
+.stepper output{min-width:48px}

@@ -31,6 +31,18 @@ Comment:
  Inspired by the Hebrew OpenType Layout logic copyright (c) 2003 & 2007,
  Ralph Hancock & John Hudson published under the MIT License.
 
+Files: HadasimCLM*
+Copyright:
+ 2010 Yoram Gnat (yoram.gnat@gmail.com)
+ 2007 Red Hat Inc.
+License: GPL-2-fonts-exception
+Comment:
+ Latin and parts of general punctuation marks based on modified forms from
+ the LiberationSerif font, created by Digitized data 2007 Ascender
+ Corporation.
+ Hadasim.ttf is a modified version of HadasimCLM-Bold.ttf. In 2026 the marks
+ U+0592 and U+05AF were added from Taamey David CLM. See hadasim.py.
+
 Files:
  MakabiYG/* ShmulikCLM/* Taamey-Ashkenaz/* TaameyDavidCLM/*
  TaameyFrankCLM/*

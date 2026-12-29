@@ -16,15 +16,37 @@ function displaySize(){
  const buttons=document.querySelectorAll('.stepper button');
  buttons[0].disabled=n<=18;buttons[1].disabled=n>=39;return n;
 }
-function openDisplay(){displaySize();document.getElementById('options').showModal()}
-function size(d){
+function openDisplay(){displaySize();paintLeading();document.getElementById('options').showModal()}
+// Keep the current line in place while the text changes size.
+function holdLine(){
  const el=[...document.querySelectorAll('main .l,main h2,main h3,main small')].find(e=>e.getBoundingClientRect().bottom>102);
  const y=el?.getBoundingClientRect().top;
+ return ()=>{if(el)scrollBy(0,el.getBoundingClientRect().top-y)}
+}
+function size(d){
+ const restore=holdLine();
  const n=Math.min(39,Math.max(18,displaySize()+d));
  document.body.style.setProperty('--size',n+'px');displaySize();
  try{localStorage.setItem('siddur-size',String(n))}catch{}
- if(el)scrollBy(0,el.getBoundingClientRect().top-y)
+ restore()
 }
+// Line spacing in percent of the design's own spacing. At 90 the points still clear the line above.
+const leadingKey='siddur-leading-v1';
+let spacing=100;
+function paintLeading(){
+ const box=document.getElementById('leading'),[less,more]=box.querySelectorAll('button');
+ document.body.style.setProperty('--leading',String(spacing/100));
+ box.querySelector('output').textContent=spacing+'%';
+ less.disabled=spacing<=90;more.disabled=spacing>=150
+}
+function leading(d){
+ const restore=holdLine();
+ spacing=Math.min(150,Math.max(90,spacing+10*d));paintLeading();
+ try{localStorage.setItem(leadingKey,String(spacing))}catch{}
+ restore()
+}
+try{const n=Number(localStorage.getItem(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}catch{}
+paintLeading();
 try{const n=Number(localStorage.getItem('siddur-size'));if(n>=18&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
 // On a phone a single layout block can span many screens. Find the same
@@ -113,13 +135,26 @@ async function changeLook(key){
  const adjust=()=>{if(anchor && document.body.dataset.skin===key)scrollBy(0,anchor.getBoundingClientRect().top-y)};
  adjust();await document.fonts.ready;adjust();active()
 }
+const faceButtons=[...document.querySelectorAll('[data-face]')],faceKey='siddur-face-v1';
+function paintFace(name){
+ document.body.classList.toggle('hadasim',name==='hadasim');
+ for(const b of faceButtons)b.setAttribute('aria-pressed',String(b.dataset.face===name))
+}
+try{paintFace(localStorage.getItem(faceKey)==='skin'?'skin':'hadasim')}catch{paintFace('hadasim')}
+for(const b of faceButtons)b.onclick=async()=>{
+ const restore=holdLine();
+ paintFace(b.dataset.face);
+ try{localStorage.setItem(faceKey,b.dataset.face)}catch{}
+ if(!currentFace)defaultFace();
+ restore();await document.fonts.ready;restore()
+};
 const filePicker=document.querySelector('#fontFile'),resetFont=document.querySelector('#fontReset'),fontState=document.querySelector('#fontState');
 const storageKey='siddur-font-v1';
 let currentFace;
 async function defaultFace(){
  let available=false;
  try{available=(await document.fonts.load('24px LocalKoren','אָב')).length>0}catch{}
- fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן העיצוב הוא '+stylesList[document.body.dataset.skin]+'. גופן אישי מקבל עדיפות.';
+ fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן התפילה הוא '+(document.body.classList.contains('hadasim')?'הדסים':stylesList[document.body.dataset.skin])+'. גופן אישי מקבל עדיפות.';
 }
 async function setFace(data,name){
  const face=new FontFace('PersonalSiddur','url("'+data+'")');
