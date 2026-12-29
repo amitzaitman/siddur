@@ -93,6 +93,7 @@ function setupToday(){
   }
   for(const n of document.querySelectorAll('.omitted'))n.classList.remove('omitted');
   hide.forEach(n=>n.classList.add('omitted'));
+  el('songLink').href=auto?'#day'+d:'#s15_0';
   for(const a of document.querySelectorAll('a[href^="#"]'))a.classList.toggle('omitted',hide.has(el(a.hash.slice(1))));
   song.nextElementSibling.classList.toggle('omitted',!!auto);
   field.value=auto&&r>0?String(r):'';field.onchange();
@@ -106,7 +107,6 @@ function setupToday(){
    if(rule.hallel)desc.textContent+=' · הלל אינו כלול בסידור';
   }
   el('readHint').textContent=r<0&&auto?'הקריאה המיוחדת ליום זה אינה כלולה. אין להשתמש בקריאה השבועית הרגילה.':'בחירה ידנית זמינה לכל פרשה, לראש חודש ולתענית ציבור רגילה.';
-  el('songLink').href=auto?'#day'+d:'#s15_0';
   el('readingLink').hidden=!!(auto&&r<=0);
   el('dayPanel').open=false;
   if(auto&&r<0&&!normal)desc.textContent+=' · הקריאה המיוחדת אינה כלולה';

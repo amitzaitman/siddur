@@ -135,7 +135,7 @@ body .omitted,body [hidden]{display:none!important}
 #todayDesc{font-size:14px;color:var(--caption);margin:2px 0}
 #todayBox button,#todayBox input,#todayBox select{font:14px Arial;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);padding:9px 10px;max-width:100%}
 #todayBox button{color:var(--markText);background:var(--mark)}
-#todayBox .jump{margin:.3em 0}#todayBox small{margin:.4em auto;max-width:31em}
+#dayPanel label{display:block;margin:4px 0}#todayBox .jump{margin:.3em 0}#todayBox small{margin:.4em auto;max-width:31em}
 #todayBox .jump a{padding:7px 10px}#todayBox+h2{margin-top:.7em}
 header section a:first-child{font-weight:600}
 @media(max-width:390px){header section{padding-inline:3px;gap:0}header section a,header section button{font-size:14px;padding-inline:5px}}
