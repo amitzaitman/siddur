@@ -71,9 +71,9 @@ header .brand b,dialog nav b{font-size:18px}
 
 
 @font-face{font-family:Frank;src:url("fonts/Frank.ttf") format("truetype");font-weight:300 900;font-display:swap}
-body,[data-skin]{--bar:#12393e;--sun:#efca8e;--edge:#edece5;--hint:#f6f0e3;--caption:#536766;--accent:#945522;--rule:#b98c51;--face:prayer;--head:SiddurHeading;--mark:#e5efea;--markText:#154d47;--paper:#fffcf5;--ink:#16363c;--line:#e3d8c5}
-[data-skin="dawn"]{--bar:#263655;--sun:#ffcf8e;--paper:#fffaf1;--edge:#ede6d9;--ink:#1e2d49;--accent:#993951;--caption:#565d70;--rule:#c28e53;--hint:#f8eddf;--mark:#f6e3e4;--markText:#872d45;--face:TaameyDavid;--head:Frank;--line:#e5d4bd}
-[data-skin="olive"]{--bar:#274539;--sun:#f8dc9c;--paper:#f9faf2;--edge:#e1e6da;--ink:#243b32;--accent:#93502c;--rule:#a78f50;--caption:#526151;--hint:#f1efdc;--mark:#dee9db;--markText:#284d36;--face:TaameyFrank;--line:#d8decc}
+body,[data-skin]{--bar:#12393e;--sun:#efca8e;--edge:#edece5;--hint:#f6f0e3;--caption:#536766;--accent:#945522;--rule:#b98c51;--head:SiddurHeading;--mark:#e5efea;--markText:#154d47;--paper:#fffcf5;--ink:#16363c;--line:#e3d8c5}
+[data-skin="dawn"]{--bar:#263655;--sun:#ffcf8e;--paper:#fffaf1;--edge:#ede6d9;--ink:#1e2d49;--accent:#993951;--caption:#565d70;--rule:#c28e53;--hint:#f8eddf;--mark:#f6e3e4;--markText:#872d45;--head:Frank;--line:#e5d4bd}
+[data-skin="olive"]{--bar:#274539;--sun:#f8dc9c;--paper:#f9faf2;--edge:#e1e6da;--ink:#243b32;--accent:#93502c;--rule:#a78f50;--caption:#526151;--hint:#f1efdc;--mark:#dee9db;--markText:#284d36;--line:#d8decc}
 [data-skin="night"]{--bar:#161e31;--sun:#f4c98e;--paper:#20293c;--edge:#151c2b;--ink:#f7efe2;--accent:#ffcb8d;--rule:#bd925e;--caption:#c0cbdc;--hint:#2b374c;--mark:#34465d;--markText:#ffe3b8;--head:Frank;--line:#46546b;color-scheme:dark}
 body{--gold:var(--accent);color:var(--ink);background:var(--edge)}
 main{background:var(--paper);font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",var(--face),prayer,serif;line-height:1.65}
@@ -98,7 +98,6 @@ header nav .brand{padding:0 3px;color:white;min-height:42px}
 .looks button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent)}
 .looks button[aria-pressed=true]:after{content:"✓";position:absolute;left:10px;top:9px;color:var(--accent)}
 .looks span{display:block;font:24px/1.6 var(--face),serif}
-.looks i{display:block;color:var(--caption);font:13px Arial}
 .looks b{font:700 15px SiddurHeading;color:var(--accent)}
 #options{width:min(94%,390px);padding-bottom:5px}
 @media(max-width:390px){.brand{gap:5px}header nav .brand svg{width:22px}}
@@ -119,6 +118,8 @@ body:not(.quiet) main .name{color:var(--name)}
 body:not(.quiet) main .request{color:var(--request)}
 body:not(.quiet) main .seal-end,body:not(.quiet) main .seal-end em{color:var(--closing)}
 @font-face{font-family:TaameyDavid;src:url(fonts/face2.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Keter;src:url(fonts/KeterYG.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Shofar;src:url(fonts/Shofar.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Hadasim;src:url(fonts/Hadasim.ttf) format("truetype");font-display:swap}
 @font-face{font-family:TaameyFrank;src:url(fonts/face3.ttf) format("truetype");font-display:swap}
 main .l,main .verse,main small{font-synthesis:none;font-kerning:normal;font-feature-settings:"mark" 1,"mkmk" 1}
@@ -354,11 +355,17 @@ main details.explain{margin:3px 0}
 main .jump{margin-block:.15em .4em}
 body.show-structure:not(.classic) main .l.part-start{margin-top:.5em}
 
-/* Hadasim: low letters with full, even strokes. It stays clear at small sizes and needs less height. */
-body.hadasim,body.hadasim [data-skin]{--face:Hadasim}
-body.hadasim[data-skin]{--line-base:1.28}
-body.hadasim[data-skin] main{font-size:calc(var(--size) * 1.05);font-weight:400}
-body.hadasim .looks i{display:none}
+/* Prayer typefaces. Size and line spacing are matched so that every face takes about the same room
+   and, at the tightest setting, its points clear the line above. */
+body[data-face=hadasim],.faces [data-face=hadasim]{--face:Hadasim;--scale:1.05;--line-base:1.28}
+body[data-face=keter],.faces [data-face=keter]{--face:Keter;--scale:1.12;--line-base:1.3}
+body[data-face=david],.faces [data-face=david]{--face:TaameyDavid;--scale:1.1;--line-base:1.3}
+body[data-face=frank],.faces [data-face=frank]{--face:TaameyFrank;--scale:1.12;--line-base:1.3}
+body[data-face=noto],.faces [data-face=noto]{--face:prayer;--scale:1.08;--line-base:1.3}
+body[data-face=shofar],.faces [data-face=shofar]{--face:Shofar;--scale:1.12;--line-base:1.44}
+body[data-face][data-skin] main{font-size:calc(var(--size) * var(--scale));font-weight:400}
+.faces button:before{display:none}
+.faces button{font:21px/1.5 var(--face),serif;padding:2px 6px}
 .typeLine+.typeLine{margin-top:8px}
 .faces{margin-top:10px}
 .stepper output{min-width:48px}

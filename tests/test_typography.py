@@ -18,6 +18,7 @@ ROOM = """() => {
     }
     return {ink: (up + down) / 100, line: parseFloat(s.lineHeight) / parseFloat(s.fontSize)}
 }"""
+FACES = {'hadasim': 'Hadasim', 'keter': 'Keter', 'david': 'TaameyDavid', 'frank': 'TaameyFrank', 'noto': 'prayer', 'shofar': 'Shofar'}
 # Every point used in the prayers must leave ink. Compare a letter with and without it.
 MARKS = """() => {
     const c = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
@@ -59,10 +60,11 @@ with sync_playwright() as api:
             less.click()
         assert page.locator('#leading output').inner_text() == '90%'
         # At the tightest setting the points clear the line above in every face.
-        for face in ('hadasim', 'skin'):
-            page.click(f'[data-face={face}]')
+        for face in FACES:
+            page.click(f'button[data-face={face}]')
             for skin in ('dawn', 'olive', 'night', 'original'):
                 page.evaluate('s=>changeLook(s)', skin)
+                assert page.evaluate("getComputedStyle(document.querySelector('main')).getPropertyValue('--face')").strip() == FACES[face]
                 room = page.evaluate(ROOM)
                 assert room['line'] >= room['ink'], (face, skin, room)
                 assert page.evaluate(MARKS) == [], (face, skin)
@@ -70,7 +72,7 @@ with sync_playwright() as api:
                 page.click('.displayBtn')
                 assert page.locator('#options').evaluate('e=>e.scrollWidth<=e.clientWidth')
         page.reload()
-        assert not page.evaluate("document.body.classList.contains('hadasim')")
+        assert page.evaluate("document.body.dataset.face") == 'shofar'
         assert page.evaluate("document.body.style.getPropertyValue('--leading')") == '0.9'
         assert not errors, errors
         print(width, 'typography OK', page.evaluate(ROOM))

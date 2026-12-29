@@ -117,13 +117,13 @@ function active(){
   if(selected)tab.setAttribute('aria-current','location');else tab.removeAttribute('aria-current')
  }
 }
-const stylesList={dawn:'טעמי דוד',olive:'טעמי פרנק',night:'נוטו סריף',original:'נוטו סריף'};
+const stylesList=['dawn','olive','night','original'];
 function paintLook(key){
  document.body.dataset.skin=key;
  document.querySelectorAll('.looks button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skin===key)))
 }
 let initial='dawn';
-try{let saved=localStorage.getItem('siddur-layout');if(Object.hasOwn(stylesList,saved))initial=saved}catch{}
+try{let saved=localStorage.getItem('siddur-layout');if(stylesList.includes(saved))initial=saved}catch{}
 paintLook(initial);
 async function changeLook(key){
  const anchor=[...document.querySelectorAll('main h2,main h3,main .l,main small,main aside,main summary')].find(el=>el.getBoundingClientRect().bottom>115);
@@ -135,12 +135,18 @@ async function changeLook(key){
  const adjust=()=>{if(anchor && document.body.dataset.skin===key)scrollBy(0,anchor.getBoundingClientRect().top-y)};
  adjust();await document.fonts.ready;adjust();active()
 }
-const faceButtons=[...document.querySelectorAll('[data-face]')],faceKey='siddur-face-v1';
+const faceButtons=[...document.querySelectorAll('button[data-face]')],faceKey='siddur-face-v1';
 function paintFace(name){
- document.body.classList.toggle('hadasim',name==='hadasim');
+ document.body.dataset.face=name;
  for(const b of faceButtons)b.setAttribute('aria-pressed',String(b.dataset.face===name))
 }
-try{paintFace(localStorage.getItem(faceKey)==='skin'?'skin':'hadasim')}catch{paintFace('hadasim')}
+{
+ let saved;
+ try{saved=localStorage.getItem(faceKey)}catch{}
+ // An earlier version could follow the design, which had a typeface of its own.
+ if(saved==='skin')saved={dawn:'david',olive:'frank'}[document.body.dataset.skin]||'noto';
+ paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'hadasim')
+}
 for(const b of faceButtons)b.onclick=async()=>{
  const restore=holdLine();
  paintFace(b.dataset.face);
@@ -154,7 +160,7 @@ let currentFace;
 async function defaultFace(){
  let available=false;
  try{available=(await document.fonts.load('24px LocalKoren','אָב')).length>0}catch{}
- fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן התפילה הוא '+(document.body.classList.contains('hadasim')?'הדסים':stylesList[document.body.dataset.skin])+'. גופן אישי מקבל עדיפות.';
+ fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן התפילה הוא '+faceButtons.find(b=>b.dataset.face===document.body.dataset.face).textContent+'. גופן אישי מקבל עדיפות.';
 }
 async function setFace(data,name){
  const face=new FontFace('PersonalSiddur','url("'+data+'")');

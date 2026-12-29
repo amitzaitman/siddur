@@ -43,6 +43,17 @@ Comment:
  Hadasim.ttf is a modified version of HadasimCLM-Bold.ttf. In 2026 the marks
  U+0592 and U+05AF were added from Taamey David CLM. See hadasim.py.
 
+Files: Shofar*
+Copyright:
+ 2011-2012 Yoram Gnat (yoram.gnat@gmail.com)
+ 1999 (URW)++ Design & Development
+License: GPL-2-fonts-exception
+Comment:
+ Shofar uses latin glyphs and punctuation Copyright
+ 1999 (URW)++ Design & Development
+ Hebrew Cantillation marks GSUB and GPOS OpenType positioning rules copyright
+ (c) 2010 by Yoram Gnat (yoram.gnat@gmail.com)
+
 Files:
  MakabiYG/* ShmulikCLM/* Taamey-Ashkenaz/* TaameyDavidCLM/*
  TaameyFrankCLM/*
