@@ -9,7 +9,7 @@ import build
 
 plain = lambda html: re.sub(r'<[^>]+>','',html)
 analysed = [s for s in build.load_sections() if s.get('leadWords')]
-assert len(analysed) == 25
+assert len(analysed) == 40
 for section in analysed:
     # The analysis only adds classes and spans: the words stay exactly as written.
     assert ''.join(map(plain,map(build.render,build.analyse(section)))) == ''.join(map(plain,map(build.render,section['blocks']))), section['id']

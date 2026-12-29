@@ -77,7 +77,7 @@ def analyse(section):
             return f'<span class="lead lead{level}">{match[0]}</span>'
         if forms:
             # In an acrostic the first letter has its own emphasis: <em>X</em>YZ.
-            b['text'] = re.sub(f'<em>{HEBREW}</em>{HEBREW}',mark,b['text'])
+            b['text'] = re.sub(f'<(em|strong)>{HEBREW}</\\1>{HEBREW}',mark,b['text'])
             b['text'] = ''.join(piece if piece.startswith('<') else re.sub(HEBREW,mark,piece)
                                 for piece in re.split('(<[^>]*>)',b['text']))
         b['classes'] = classes

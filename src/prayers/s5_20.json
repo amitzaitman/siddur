@@ -1,6 +1,16 @@
 {
   "id": "s5_20",
   "title": "הללי נפשי",
+  "leadWords": [
+    {
+      "root": "ה־ל־ל",
+      "forms": [
+        "הללויה",
+        "הללי",
+        "אהללה"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -28,12 +38,14 @@
     {
       "type": "line",
       "text": "אֲהַלְ֒לָה <span class=\"name\">יְהֹוָה</span> בְּחַיָּי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "אֲזַמְּ֒רָה לֵאלֹהַי בְּעוֹדִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -41,12 +53,14 @@
     {
       "type": "line",
       "text": "אַל־תִּבְטְחוּ בִנְדִיבִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בְּבֶן־אָדָם שֶׁאֵין לוֹ תְשׁוּעָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -79,8 +93,13 @@
     },
     {
       "type": "line",
-      "text": "עֹשֶׂה שָׁמַֽיִם וָאָֽרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם,",
+      "text": "עֹשֶׂה שָׁמַֽיִם וָאָֽרֶץ",
       "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם,",
+      "indent": 1
     },
     {
       "type": "line",
@@ -93,17 +112,20 @@
     {
       "type": "line",
       "text": "עֹשֶׂה מִשְׁפָּט לַעֲשׁוּקִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "נֹתֵן לֶֽחֶם לָרְ֒עֵבִים",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> מַתִּיר אֲסוּרִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -111,17 +133,20 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> פֹּקֵֽחַ עִוְרִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> זֹקֵף כְּפוּפִים",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> אֹהֵב צַדִּיקִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -129,12 +154,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> שֹׁמֵר אֶת־גֵּרִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יָתוֹם וְאַלְמָנָה יְעוֹדֵד",
-      "indent": 1
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",

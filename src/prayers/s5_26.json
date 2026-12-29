@@ -1,6 +1,22 @@
 {
   "id": "s5_26",
   "title": "שיר חדש",
+  "leadWords": [
+    {
+      "root": "ח־ס־ד",
+      "forms": [
+        "חסידים",
+        "חסידיו"
+      ]
+    },
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "במלכם",
+        "מלכיהם"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -29,12 +45,14 @@
     {
       "type": "line",
       "text": "יִשְׂמַח יִשְׂרָאֵל בְּעֹשָׂיו",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בְּנֵי־צִיּוֹן יָגִֽילוּ בְמַלְכָּם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -42,12 +60,14 @@
     {
       "type": "line",
       "text": "יְהַלְ֒לוּ שְׁמוֹ בְמָחוֹל",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בְּתֹף וְכִנּוֹר יְזַמְּ֒רוּ־לוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -68,12 +88,14 @@
     {
       "type": "line",
       "text": "יַעְלְזוּ חֲסִידִים בְּכָבוֹד",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יְרַנְּ֒נוּ עַל־מִשְׁכְּבוֹתָם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -81,20 +103,29 @@
     {
       "type": "line",
       "text": "רוֹמְ֒מוֹת אֵל בִּגְרוֹנָם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְחֶֽרֶב פִּיפִיּוֹת בְּיָדָם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "לַעֲשׂוֹת נְקָמָה בַגּוֹיִם תּוֹכֵחוֹת בַּלְאֻמִּים:",
-      "indent": 0
+      "text": "לַעֲשׂוֹת נְקָמָה בַגּוֹיִם",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "תּוֹכֵחוֹת בַּלְאֻמִּים:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -102,12 +133,14 @@
     {
       "type": "line",
       "text": "לֶאְסֹר מַלְכֵיהֶם בְּזִקִּים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְנִכְבְּדֵיהֶם בְּכַבְלֵי בַרְזֶל:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

@@ -1,6 +1,26 @@
 {
   "id": "s5_7",
   "title": "מזמור שיר חנוכת הבית",
+  "leadWords": [
+    {
+      "root": "י־ד־ה",
+      "forms": [
+        "והודו",
+        "היודך",
+        "אודך",
+        "להודות",
+        "יודוך"
+      ]
+    },
+    {
+      "root": "ש־מ־ח",
+      "forms": [
+        "שמחת",
+        "שמחה",
+        "ישמחו"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -49,8 +69,15 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> הֶעֱלִֽיתָ מִן־שְׁאוֹל נַפְשִׁי חִיִּיתַֽנִי מִיָּרְ֒דִי־בוֹר:",
-      "indent": 0
+      "text": "<span class=\"name\">יְהֹוָה</span> הֶעֱלִֽיתָ מִן־שְׁאוֹל נַפְשִׁי",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "חִיִּיתַֽנִי מִיָּרְ֒דִי־בוֹר:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -71,22 +98,26 @@
     {
       "type": "line",
       "text": "כִּי רֶֽגַע בְּאַפּוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "חַיִּים בִּרְצוֹנוֹ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּעֶֽרֶב יָלִין בֶּֽכִי",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלַבֹּֽקֶר רִנָּה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -106,18 +137,26 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> בִּרְצוֹנְ֒ךָ הֶעֱמַֽדְתָּה לְהַרְרִי",
+      "text": "<span class=\"name\">יְהֹוָה</span> בִּרְצוֹנְ֒ךָ",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "עֹז הִסְתַּֽרְתָּ פָנֶֽיךָ",
-      "indent": 1
+      "text": "הֶעֱמַֽדְתָּה לְהַרְרִי עֹז",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "הִסְתַּֽרְתָּ פָנֶֽיךָ",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "הָיִֽיתִי נִבְהָל:",
-      "indent": 1
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -125,30 +164,39 @@
     {
       "type": "line",
       "text": "אֵלֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֶקְרָא",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאֶל־אֲדֹנָי אֶתְחַנָּן:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "מַה־בֶּֽצַע בְּדָמִי בְּרִדְתִּי אֶל",
+      "text": "מַה־בֶּֽצַע בְּדָמִי",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "שָֽׁחַת הֲיוֹדְ֒ךָ עָפָר",
+      "text": "בְּרִדְתִּי אֶל שָֽׁחַת",
       "indent": 1
     },
     {
       "type": "line",
+      "text": "הֲיוֹדְ֒ךָ עָפָר",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
       "text": "הֲיַגִּיד אֲמִתֶּֽךָ:",
-      "indent": 1
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -156,25 +204,41 @@
     {
       "type": "line",
       "text": "שְׁמַע <span class=\"name\">יְהֹוָה</span> וְחָנֵּֽנִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> הֱיֵה־עֹזֵר לִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "הָפַֽכְתָּ מִסְפְּדִי לְמָחוֹל לִי פִּתַּחְתָּ שַׂקִּי",
-      "indent": 0
+      "text": "הָפַֽכְתָּ מִסְפְּדִי",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "לְמָחוֹל לִי",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "פִּתַּחְתָּ שַׂקִּי",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וַתְּ֒אַזְּ֒רֵֽנִי שִׂמְחָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -483,25 +547,34 @@
     {
       "type": "line",
       "text": "יוֹדֽוּךָ עַמִּים אֱלֹהִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יוֹדֽוּךָ עַמִּים כֻּלָּם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "יִשְׂמְחוּ וִירַנְּ֒נוּ לְאֻמִּים כִּי־תִשְׁפֹּט עַמִּים מִישֹׁר",
+      "text": "יִשְׂמְחוּ וִירַנְּ֒נוּ לְאֻמִּים",
       "indent": 0
     },
     {
       "type": "line",
+      "text": "כִּי־תִשְׁפֹּט עַמִּים מִישֹׁר",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
       "text": "וּלְאֻמִּים בָּאָֽרֶץ תַּנְחֵם סֶֽלָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -509,12 +582,14 @@
     {
       "type": "line",
       "text": "יוֹדֽוּךָ עַמִּים אֱלֹהִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יוֹדוּךָ עַמִּים כֻּלָּם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -534,8 +609,18 @@
     },
     {
       "type": "line",
-      "text": "יְבָֽרְ֒כֵֽנוּ אֱלֹהִים וְיִירְ֒אוּ אוֹתוֹ כָּל־אַפְסֵי־אָֽרֶץ:",
+      "text": "יְבָֽרְ֒כֵֽנוּ אֱלֹהִים",
       "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְיִירְ֒אוּ אוֹתוֹ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כָּל־אַפְסֵי־אָֽרֶץ:",
+      "indent": 1
     },
     {
       "type": "markup",

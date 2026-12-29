@@ -1,6 +1,25 @@
 {
   "id": "s5_12",
   "title": "ברוך שאמר",
+  "leadWords": [
+    {
+      "root": "ש־ב־ח",
+      "forms": [
+        "משבח",
+        "בשבחות",
+        "ונשבחך",
+        "בתשבחות"
+      ]
+    },
+    {
+      "root": "ה־ל־ל",
+      "forms": [
+        "המהלל",
+        "נהללך",
+        "מהלל"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,57 +39,69 @@
     {
       "type": "line",
       "text": "בָּרוּךְ שֶׁאָמַר וְהָיָה הָעוֹלָם,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ הוּא,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ עֹשֶׂה בְרֵאשִׁית,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ אוֹמֵר וְעוֹשֶׂה,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ גּוֹזֵר וּמְקַיֵּם,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ מְרַחֵם עַל הָאָֽרֶץ,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ מְרַחֵם עַל הַבְּ֒רִיּוֹת,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ מְשַׁלֵּם שָׂכָר טוֹב לִירֵאָיו,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ חַי לָעַד וְקַיָּם לָנֶֽצַח,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ פּוֹדֶה וּמַצִּיל,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "בָּרוּךְ שְׁמוֹ:",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -78,7 +109,8 @@
     {
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "part": "opening"
     },
     {
       "type": "line",
@@ -87,37 +119,78 @@
     },
     {
       "type": "line",
-      "text": "הָאֵל הָאָב הָרַחֲמָן הַמְּ֒הֻלָּל בְּפֶה עַמּוֹ מְשֻׁבָּח וּמְפֹאָר בִּלְשׁוֹן חֲסִידָיו וַעֲבָדָיו וּבְשִׁירֵי דָוִד עַבְדֶּֽךָ,",
+      "text": "הָאֵל הָאָב הָרַחֲמָן",
+      "indent": 1,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "הַמְּ֒הֻלָּל בְּפֶה עַמּוֹ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "מְשֻׁבָּח וּמְפֹאָר",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "בִּלְשׁוֹן חֲסִידָיו וַעֲבָדָיו",
+      "indent": 2,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "וּבְשִׁירֵי דָוִד עַבְדֶּֽךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "נְהַלֶּלְךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ בִּשְׁבָחוֹת",
+      "text": "נְהַלֶּלְךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בִּשְׁבָחוֹת וּבִזְמִירוֹת",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "וּבִזְמִירוֹת נְגַדֶּלְךָ וּנְשַׁבֵּחֲךָ וּנְפָאֶרְךָ",
-      "indent": 2
+      "text": "נְגַדֶּלְךָ וּנְשַׁבֵּחֲךָ וּנְפָאֶרְךָ",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וְנַזְכִּיר שִׁמְךָ וְנַמְלִיכְךָ מַלְכֵּֽנוּ אֱלֹהֵֽינוּ,",
-      "indent": 2
+      "text": "וְנַזְכִּיר שִׁמְךָ וְנַמְלִיכְךָ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מַלְכֵּֽנוּ אֱלֹהֵֽינוּ,",
+      "indent": 1
     },
     {
       "type": "line",
       "text": "יָחִיד,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "חֵי הָעוֹלָמִים",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "חֵי הָעוֹלָמִים מֶֽלֶךְ מְשֻׁבָּח",
+      "text": "מֶֽלֶךְ מְשֻׁבָּח וּמְפֹאָר",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "וּמְפֹאָר עֲדֵי עַד שְׁמוֹ הַגָּדוֹל:",
+      "text": "עֲדֵי עַד שְׁמוֹ הַגָּדוֹל:",
       "indent": 2
     },
     {
@@ -127,7 +200,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

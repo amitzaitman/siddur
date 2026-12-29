@@ -7,6 +7,24 @@
       "text": "שמונה עשר פסוקי יהי כבוד כנגד שמונה עשרה ברכות דשמונה עשרה. ולפיכך הכניסום בתוך פסוקי דזמרה. (ערוך השולחן, אורח חיים נ, ד)"
     }
   ],
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "מלך",
+        "ימלך",
+        "ומלכותו",
+        "המלך"
+      ]
+    },
+    {
+      "root": "שם",
+      "forms": [
+        "שם",
+        "שמך"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -61,12 +79,14 @@
     {
       "type": "line",
       "text": "רָם עַל־כָּל־גּוֹיִם <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "עַל הַשָּׁמַֽיִם כְּבוֹדוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -74,12 +94,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> שִׁמְךָ <em>לְעוֹלָם</em>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> זִכְרְ֒ךָ לְדֹר־וָדֹר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -99,8 +121,15 @@
     },
     {
       "type": "line",
-      "text": "יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ",
-      "indent": 0
+      "text": "יִשְׂמְחוּ הַשָּׁמַֽיִם",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְתָגֵל הָאָֽרֶץ",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -112,8 +141,21 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ <span class=\"name\">יְהֹוָה</span> מָלָךְ <span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם <em>וָעֶד:</em>",
-      "indent": 0
+      "text": "<span class=\"name\">יְהֹוָה</span> מֶֽלֶךְ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> מָלָךְ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם <em>וָעֶד:</em>",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -134,20 +176,29 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> הֵפִיר עֲצַת־גּוֹיִם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הֵנִיא מַחְשְׁבוֹת עַמִּים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת <span class=\"name\">יְהֹוָה</span> הִיא תָקוּם:",
-      "indent": 0
+      "text": "רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וַעֲצַת <span class=\"name\">יְהֹוָה</span> הִיא תָקוּם:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -155,12 +206,14 @@
     {
       "type": "line",
       "text": "עֲצַת <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> תַּעֲמֹד",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -168,12 +221,14 @@
     {
       "type": "line",
       "text": "כִּי הוּא אָמַר וַיֶּֽהִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הוּא־צִוָּה וַיַּעֲמֹד:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -194,12 +249,14 @@
     {
       "type": "line",
       "text": "כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יִשְׂרָאֵל לִסְגֻלָּתוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -207,12 +264,14 @@
     {
       "type": "line",
       "text": "כִּי לֹא יִטּשׁ <span class=\"name\">יְהֹוָה</span> עַמּוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְנַחֲלָתוֹ לֹא יַעֲזֹב:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

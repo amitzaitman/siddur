@@ -1,6 +1,26 @@
 {
   "id": "s5_24",
   "title": "הללו מן השמים",
+  "leadWords": [
+    {
+      "root": "ה־ל־ל",
+      "forms": [
+        "הללויה",
+        "הללו",
+        "הללוהו",
+        "יהללו",
+        "תהלה"
+      ]
+    },
+    {
+      "root": "כל",
+      "forms": [
+        "כל",
+        "וכל",
+        "לכל"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,20 +40,29 @@
     {
       "type": "line",
       "text": "הַלְ֒לוּיָהּ הַלְ֒לוּ אֶת־<span class=\"name\">יְהֹוָה</span> מִן הַשָּׁמַֽיִם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בַּמְּ֒רוֹמִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "הַלְ֒לֽוּהוּ כָּל־מַלְאָכָיו הַלְ֒לֽוּהוּ כָּל־צְבָאָיו:",
-      "indent": 0
+      "text": "הַלְ֒לֽוּהוּ כָּל־מַלְאָכָיו",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ כָּל־צְבָאָיו:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -41,12 +70,14 @@
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ שֶֽׁמֶשׁ וְיָרֵֽחַ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ כָּל־כּֽוֹכְ֒בֵי אוֹר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -54,12 +85,14 @@
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ שְׁמֵי הַשָּׁמָֽיִם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְהַמַּֽיִם אֲשֶׁר מֵעַל הַשָּׁמָֽיִם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -106,12 +139,14 @@
     {
       "type": "line",
       "text": "אֵשׁ וּבָרָד שֶֽׁלֶג וְקִיטוֹר",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "רֽוּחַ סְעָרָה עֹשָׂה דְבָרוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -119,12 +154,14 @@
     {
       "type": "line",
       "text": "הֶהָרִים וְכָל־גְּבָעוֹת",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "עֵץ פְּרִי וְכָל־אֲרָזִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -132,12 +169,14 @@
     {
       "type": "line",
       "text": "הַחַיָּה וְכָל־בְּהֵמָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "רֶֽמֶשׂ וְצִפּוֹר כָּנָף:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -145,12 +184,14 @@
     {
       "type": "line",
       "text": "מַלְכֵי־אֶֽרֶץ וְכָל־לְאֻמִּים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "שָׂרִים וְכָל־שֹׁפְטֵי אָֽרֶץ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -158,12 +199,14 @@
     {
       "type": "line",
       "text": "בַּחוּרִים וְגַם־בְּתוּלוֹת",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "זְקֵנִים עִם־נְעָרִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -188,13 +231,25 @@
     },
     {
       "type": "line",
-      "text": "וַיָּֽרֶם קֶֽרֶן לְעַמּוֹ תְּהִלָּה לְכָל־חֲסִידָיו",
+      "text": "וַיָּֽרֶם קֶֽרֶן לְעַמּוֹ",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "לִבְנֵי יִשְׂרָאֵל עַם קְרֹבוֹ הַלְ֒לוּיָהּ:",
-      "indent": 1
+      "text": "תְּהִלָּה לְכָל־חֲסִידָיו",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "לִבְנֵי יִשְׂרָאֵל עַם קְרֹבוֹ",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לוּיָהּ:",
+      "indent": 0
     },
     {
       "type": "markup",

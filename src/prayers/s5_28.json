@@ -1,6 +1,24 @@
 {
   "id": "s5_28",
   "title": "הללו אל בקדשו",
+  "leadWords": [
+    {
+      "root": "ה־ל־ל",
+      "forms": [
+        "הללויה",
+        "הללו",
+        "הללוהו",
+        "תהלל"
+      ]
+    },
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "ברוך",
+        "וברוך"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,12 +38,14 @@
     {
       "type": "line",
       "text": "הַלְ֒לוּיָהּ הַֽלְ֒לוּ־אֵל בְּקָדְשׁוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בִּרְקִֽיעַ עֻזּוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -33,12 +53,14 @@
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בִּגְבוּרֹתָיו",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ כְּרֹב גֻּדְלוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -46,20 +68,29 @@
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בְּתֵֽקַע שׁוֹפָר",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בְּנֵֽבֶל וְכִנּוֹר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "הַלְ֒לֽוּהוּ בְּתֹף וּמָחוֹל הַלְ֒לֽוּהוּ בְּמִנִּים וְעֻגָב:",
-      "indent": 0
+      "text": "הַלְ֒לֽוּהוּ בְּתֹף וּמָחוֹל",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "הַלְ֒לֽוּהוּ בְּמִנִּים וְעֻגָב:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -67,12 +98,14 @@
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בְצִלְצְלֵי־שָֽׁמַע",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַלְ֒לֽוּהוּ בְּצִלְצְלֵי תְרוּעָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

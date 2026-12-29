@@ -1,6 +1,26 @@
 {
   "id": "s5_18",
   "title": "אשרי",
+  "leadWords": [
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "ואברכה",
+        "אברכך",
+        "יברכוכה",
+        "ויברך",
+        "נברך"
+      ]
+    },
+    {
+      "root": "כל",
+      "forms": [
+        "כל",
+        "לכל",
+        "בכל"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "paragraph"
@@ -21,12 +41,14 @@
     {
       "type": "line",
       "text": "<em>אַשְׁרֵי</em> הָעָם שֶׁכָּֽכָה לּוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<em>אַשְׁרֵי</em> הָעָם שֶׁיְהֹוָה אֱלֹהָיו:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -42,12 +64,14 @@
     {
       "type": "line",
       "text": "<strong>אֲ</strong>רוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וַאֲבָרְ֒כָה שִׁמְךָ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -55,12 +79,14 @@
     {
       "type": "line",
       "text": "<strong>בְּ</strong>כָל־יוֹם אֲבָרְ֒כֶֽךָּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וַאֲהַלְ֒לָה שִׁמְךָ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -81,12 +107,14 @@
     {
       "type": "line",
       "text": "<strong>דּ</strong>וֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -94,12 +122,14 @@
     {
       "type": "line",
       "text": "<strong>הֲ</strong>דַר כְּבוֹד הוֹדֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְדִבְרֵי נִפְלְ֒אֹתֶֽיךָ אָשִֽׂיחָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -107,12 +137,14 @@
     {
       "type": "line",
       "text": "<strong>וֶ</strong>עֱזוּז נוֹרְ֒אֹתֶֽיךָ יֹאמֵרוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּגְדֻלָּתְ֒ךָ אֲסַפְּ֒רֶֽנָּה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -120,12 +152,14 @@
     {
       "type": "line",
       "text": "<strong>זֵֽ</strong>כֶר רַב־טוּבְ֒ךָ יַבִּֽיעוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְצִדְקָתְ֒ךָ יְרַנֵּֽנוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -146,12 +180,14 @@
     {
       "type": "line",
       "text": "<strong>ט</strong>וֹב־<span class=\"name\">יְהֹוָה</span> לַכֹּל",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -176,12 +212,14 @@
     {
       "type": "line",
       "text": "<strong>כְּ</strong>בוֹד <em>מַלְכוּתְ֒ךָ</em> יֹאמֵרוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּגְבוּרָתְ֒ךָ יְדַבֵּֽרוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -202,12 +240,14 @@
     {
       "type": "line",
       "text": "<strong>מַ</strong>לְכוּתְ֒ךָ <em>מַלְכוּת</em> כָּל־עֹלָמִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמֶמְשַׁלְתְּ֒ךָ בְּכָל־דּוֹר וָדֹר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -219,12 +259,14 @@
     {
       "type": "line",
       "text": "<strong>ס</strong>וֹמֵךְ <span class=\"name\">יְהֹוָה</span> לְכָל־הַנֹּפְ֒לִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְזוֹקֵף לְכָל־הַכְּ֒פוּפִים:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -258,12 +300,14 @@
     {
       "type": "line",
       "text": "<strong>צַ</strong>דִּיק <span class=\"name\">יְהֹוָה</span> בְּכָל־דְּרָכָיו",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְחָסִיד בְּכָל־מַעֲשָׂיו:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -297,12 +341,14 @@
     {
       "type": "line",
       "text": "<strong>שׁ</strong>וֹמֵר <span class=\"name\">יְהֹוָה</span> אֶת־כָּל־אֹהֲבָיו",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאֵת כָּל־הָרְ֒שָׁעִים יַשְׁמִיד:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

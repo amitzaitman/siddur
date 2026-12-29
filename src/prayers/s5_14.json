@@ -2,6 +2,16 @@
   "id": "s5_14",
   "title": "מזמור לתודה",
   "when": "mizmorLetodah",
+  "leadWords": [
+    {
+      "root": "י־ד־ה",
+      "forms": [
+        "לתודה",
+        "בתודה",
+        "הודו"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -30,12 +40,14 @@
     {
       "type": "line",
       "text": "עִבְדוּ אֶת <span class=\"name\">יְהֹוָה</span> בְּשִׂמְחָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בֹּֽאוּ לְפָנָיו בִּרְנָנָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -47,8 +59,18 @@
     },
     {
       "type": "line",
-      "text": "הוּא עָשָֽׂנוּ וְלוֹ (וְלֹא) אֲנַֽחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ:",
+      "text": "הוּא עָשָֽׂנוּ",
       "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְלוֹ (וְלֹא) אֲנַֽחְנוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עַמּוֹ וְצֹאן מַרְעִיתוֹ:",
+      "indent": 2
     },
     {
       "type": "paragraph"
@@ -56,12 +78,14 @@
     {
       "type": "line",
       "text": "בֹּֽאוּ שְׁעָרָיו בְּתוֹדָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "חֲצֵרֹתָיו בִּתְהִלָּה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -74,12 +98,14 @@
     {
       "type": "line",
       "text": "כִּי־טוֹב <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> חַסְדּוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
