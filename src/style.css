@@ -335,3 +335,19 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
   #todayDesc{max-width:60%;margin:auto}
  }
 }
+
+/* Compact text. The tallest pointed line needs 1.16 of the letter size, so vowel points never touch the line above. */
+body main{line-height:1.36}
+body[data-skin=dawn] main{line-height:1.3}
+body[data-skin=olive] main{line-height:1.33}
+main p{margin-top:.2em}
+main article{margin:.3em 0}
+main hr{margin:.2em 0}
+body main h2[id]{margin:.95em auto .25em;line-height:1.3}
+body main #todayBox+h2[id]{margin-top:.2em}
+main h3:not(.verse){margin:.8em auto .25em}
+body main small,body main small:lang(he){margin-block:.35em;line-height:1.42}
+main aside{margin:.3em 0 .5em}
+main details.explain{margin:3px 0}
+main .jump{margin-block:.15em .4em}
+body.show-structure:not(.classic) main .l.part-start{margin-top:.5em}
