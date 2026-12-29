@@ -3,8 +3,10 @@ from pathlib import Path
 import shutil, os
 with sync_playwright() as api:
     browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
-    for width in (390,1280):
-        page = browser.new_page(viewport={'width':width,'height':844},offline=True)
+    for width in (320,390,1280):
+        phone = width < 600
+        page = browser.new_page(viewport={'width':width,'height':844},offline=True,
+                                is_mobile=phone,has_touch=phone)
         page.set_default_timeout(3000)
         errors = []
         page.on('pageerror',lambda e:errors.append(str(e)))
@@ -18,10 +20,38 @@ with sync_playwright() as api:
         page.click('header nav button')
         page.evaluate("""document.querySelector('dialog a[href="#s7_16"]').nextElementSibling.click()""")
         page.reload()
-        assert page.evaluate("localStorage.getItem('siddur-size')==='25'")
+        assert page.evaluate("localStorage.getItem('siddur-size')") == ('22' if width == 320 else '25')
         assert page.locator('header a[href="#s7_16"].userHidden').count()
         assert page.evaluate("Array.from(document.querySelectorAll('header section a')).every(a=>document.querySelector(a.hash))")
         assert page.locator('#dateLine').inner_text()!='לוח התפילה'
+        assert page.locator('.west').is_visible() == phone
+        if phone:
+            page.click('header nav button')
+            query = page.get_by_role('searchbox')
+            top = query.bounding_box()['y']
+            query.fill('מודה אני')
+            assert query.bounding_box()['y'] == top
+            page.click('#order nav button')
+
+            # Switching between long blocks should keep the current verse visible.
+            page.evaluate("""()=>{
+                const lines=document.querySelector('#s2_1 ~ .deep').querySelectorAll('.l');
+                const line=lines[Math.floor(lines.length*.6)];
+                line.dataset.testAnchor='true';
+                scrollBy(0,line.getBoundingClientRect().top-102);
+            }""")
+            line = page.locator('[data-test-anchor]')
+            assert abs(line.bounding_box()['y']-102) < 2
+            page.click('.displayBtn')
+            page.click('#depth')
+            page.click('#depth')
+            assert 90 < line.bounding_box()['y'] < 180
+            page.click('#options nav button')
+            page.evaluate("document.body.style.setProperty('--size','39px')")
+            for w,h in ((width,844),(844,width)):
+                page.set_viewport_size({'width':w,'height':h})
+                assert page.locator('.west').is_visible()
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert not errors,errors
         print(width,'OK')
         page.close()

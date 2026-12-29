@@ -27,11 +27,43 @@ function size(d){
 }
 try{const n=Number(localStorage.getItem('siddur-size'));if(n>=18&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
+// On a phone a single layout block can span many screens. Find the same
+// passage by counting letters, since line breaks differ between layouts.
+function phonePosition(){
+ if(!getComputedStyle(document.body).getPropertyValue('--phone'))return;
+ const edge=document.querySelector('header').getBoundingClientRect().bottom;
+ const line=[...document.querySelectorAll('main .l,main h2,main h3,main small,#todayBox')]
+  .find(el=>el.getBoundingClientRect().bottom>edge);
+ if(!line)return;
+ const top=line.getBoundingClientRect().top;
+ const block=line.closest('.deep,.old');
+ return ()=>{
+  let target=line;
+  if(block&&!block.offsetHeight){
+   const other=block.matches('.deep')?block.nextElementSibling:block.previousElementSibling;
+   if(!other?.matches('.old,.deep'))return;
+   const length=el=>el.textContent.replace(/[^א-ת]/g,'').length;
+   let offset=0;
+   for(const row of block.querySelectorAll('.l')){
+    if(row===line)break;
+    offset+=length(row)
+   }
+   for(const row of other.querySelectorAll('.l')){
+    target=row;
+    offset-=length(row);
+    if(offset<0)break
+   }
+  }
+  if(target.offsetHeight)scrollBy(0,target.getBoundingClientRect().top-top)
+ }
+}
 function switchDepth(){
-let anchor=[...document.querySelectorAll('main .deep,main .old,main h2,main h3')].filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<165).pop();
-let y=anchor?.getBoundingClientRect().top,old=document.body.classList.toggle('classic');
+const restore=phonePosition();
+let anchor=!restore&&[...document.querySelectorAll('main .deep,main .old,main h2,main h3')].filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<165).pop();
+let y=anchor?anchor.getBoundingClientRect().top:0,old=document.body.classList.toggle('classic');
 let btn=document.querySelector('#depth');btn.setAttribute('aria-pressed',String(!old));paintLayers();
-if(anchor){if(!anchor.offsetHeight)anchor=old?anchor.nextElementSibling:anchor.previousElementSibling;scrollBy(0,anchor.getBoundingClientRect().top-y)}
+if(restore)restore();
+else if(anchor){if(!anchor.offsetHeight)anchor=old?anchor.nextElementSibling:anchor.previousElementSibling;scrollBy(0,anchor.getBoundingClientRect().top-y)}
 }
 // Layers that show the structure of the text. Structure and parallels need separate
 // lines, so they are available only in the deep layout.
@@ -92,8 +124,10 @@ async function defaultFace(){
 async function setFace(data,name){
  const face=new FontFace('PersonalSiddur','url("'+data+'")');
  await face.load();
+ const restore=phonePosition();
  if(currentFace)document.fonts.delete(currentFace);
  document.fonts.add(face);currentFace=face;resetFont.hidden=false;
+ restore?.();
  fontState.textContent='הגופן הפעיל הוא '+name;
 }
 async function initFace(){
@@ -109,5 +143,11 @@ filePicker.onchange=async()=>{
  try{localStorage.setItem(storageKey,JSON.stringify({data,name:file.name}))}catch{fontState.textContent+=' · בחירה זו תקפה עד לרענון הדף.'}
  }catch{fontState.textContent='לא ניתן לקרוא את הגופן. אפשר לנסות קובץ WOFF2, WOFF, TTF או OTF.'}
 };
-resetFont.onclick=async()=>{try{localStorage.removeItem(storageKey)}catch{}if(currentFace)document.fonts.delete(currentFace);currentFace=null;resetFont.hidden=true;await defaultFace()};
+resetFont.onclick=async()=>{
+ const restore=phonePosition();
+ try{localStorage.removeItem(storageKey)}catch{}
+ if(currentFace)document.fonts.delete(currentFace);
+ currentFace=null;resetFont.hidden=true;
+ restore?.();await defaultFace()
+};
 setupToday();setupVisibility();initFace().then(()=>document.fonts.ready).then(()=>{let h=document.getElementById(location.hash.slice(1)||'todayBox');if(h)h.scrollIntoView();active()});onscroll=active;
