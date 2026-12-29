@@ -1,0 +1,407 @@
+{
+  "id": "six",
+  "title": "שש זכירות",
+  "blocks": [
+    {
+      "type": "note",
+      "text": "כתבו המקובלים מצות עשה על כל אדם להזכיר בפה אלו הזכירות ויהיה מובטח לו שהוא בן עוה\"ב."
+    },
+    {
+      "type": "note",
+      "text": "זכירת יציאת מצרים"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לְמַֽעַן תִּזְכֹּר אֶת יוֹם צֵאתְ֒ךָ מֵאֶֽרֶץ מִצְרַֽיִם כֹּל יְמֵי חַיֶּֽיךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לְמַֽעַן תִּזְכֹּר אֶת יוֹם צֵאתְ֒ךָ מֵאֶֽרֶץ מִצְרַֽיִם כֹּל יְמֵי חַיֶּֽיךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "זכירת מעמד הר סיני"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רַק הִשָּֽׁמֶר לְךָ וּשְׁמֹר נַפְשְׁ֒ךָ מְאֹד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "פֶּן תִּשְׁכַּח אֶת הַדְּ֒בָרִים אֲשֶׁר רָאוּ עֵינֶֽיךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּפֶן יָסֽוּרוּ מִלְּ֒בָבְ֒ךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כֹּל יְמֵי חַיֶּֽיךָ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְהוֹדַעְתָּם לְבָנֶֽיךָ וְלִבְנֵי בָנֶֽיךָ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יוֹם אֲשֶׁר עָמַֽדְתָּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לִפְנֵי יְהֹוָה אֱלֺהֶֽיךָ בְּחֹרֵב:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רַק הִשָּֽׁמֶר לְךָ וּשְׁמֹר נַפְשְׁ֒ךָ מְאֹד פֶּן תִּשְׁכַּח אֶת הַדְּ֒בָרִים אֲשֶׁר רָאוּ עֵינֶֽיךָ וּפֶן יָסֽוּרוּ מִלְּ֒בָבְ֒ךָ כֹּל יְמֵי חַיֶּֽיךָ, וְהוֹדַעְתָּם לְבָנֶֽיךָ וְלִבְנֵי בָנֶֽיךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יוֹם אֲשֶׁר עָמַֽדְתָּ לִפְנֵי יְהֹוָה אֱלֺהֶֽיךָ בְּחֹרֵב:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "זכירת מחיית עמלק"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֵת אֲשֶׁר עָשָׂה לְךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עֲמָלֵק,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בַּדֶּֽרֶךְ בְּצֵאתְ֒כֶם מִמִּצְרָֽיִם:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר קָרְ֒ךָ בַּדֶּֽרֶךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וַיְ֒זַנֵּב בְּךָ כָּל הַנֶּחֱשָׁלִים אַחֲרֶֽיךָ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה עָיֵף וְיָגֵֽעַ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְלֺא יָרֵא אֱלֺהִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהָיָה בְּהָנִֽיחַ יְהֹוָה אֱלֺהֶֽיךָ לְךָ, מִכָּל אֹיְ֒בֶֽיךָ מִסָּבִיב,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בָּאָֽרֶץ אֲשֶׁר יְהֹוָה אֱלֺהֶֽיךָ נֹתֵן לְךָ נַחֲלָה לְרִשְׁתָּהּ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "תִּמְחֶה אֶת זֵֽכֶר עֲמָלֵק",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מִתַּחַת הַשָּׁמָֽיִם,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לֺא תִּשְׁכָּח:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֵת אֲשֶׁר עָשָׂה לְךָ עֲמָלֵק, בַּדֶּֽרֶךְ בְּצֵאתְ֒כֶם מִמִּצְרָֽיִם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר קָרְ֒ךָ בַּדֶּֽרֶךְ וַיְ֒זַנֵּב בְּךָ כָּל הַנֶּחֱשָׁלִים אַחֲרֶֽיךָ, וְאַתָּה עָיֵף וְיָגֵֽעַ, וְלֺא יָרֵא אֱלֺהִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהָיָה בְּהָנִֽיחַ יְהֹוָה אֱלֺהֶֽיךָ לְךָ, מִכָּל אֹיְ֒בֶֽיךָ מִסָּבִיב, בָּאָֽרֶץ אֲשֶׁר יְהֹוָה אֱלֺהֶֽיךָ נֹתֵן לְךָ נַחֲלָה לְרִשְׁתָּהּ, תִּמְחֶה אֶת זֵֽכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָֽיִם, לֺא תִּשְׁכָּח:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "זכירת מעשה העגל"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זְכֹר אַל תִּשְׁכַּח אֵת",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר הִקְצַֽפְתָּ אֶת יְהֹוָה אֱלֺהֶֽיךָ בַּמִּדְבָּר:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זְכֹר אַל תִּשְׁכַּח אֵת אֲשֶׁר הִקְצַֽפְתָּ אֶת יְהֹוָה אֱלֺהֶֽיךָ בַּמִּדְבָּר:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "זכירת מעשה מרים"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֵת אֲשֶׁר עָשָׂה יְהֹוָה אֱלֺהֶֽיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְמִרְיָם,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בַּדֶּֽרֶךְ בְּצֵאתְ֒כֶם מִמִּצְרָֽיִם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֵת אֲשֶׁר עָשָׂה יְהֹוָה אֱלֺהֶֽיךָ לְמִרְיָם, בַּדֶּֽרֶךְ בְּצֵאתְ֒כֶם מִמִּצְרָֽיִם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "זכירת השבת"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּ֒שׁוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּ֒שׁוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

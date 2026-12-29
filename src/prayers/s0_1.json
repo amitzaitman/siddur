@@ -1,0 +1,121 @@
+{
+  "id": "s0_1",
+  "title": "אשר יצר",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר יָצַר אֶת הָאָדָם בְּחָכְמָה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וּבָֽרָא בוֹ נְקָבִים נְקָבִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "חֲלוּלִים חֲלוּלִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אוֹ יִסָּתֵם אֶחָד מֵהֶם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "אֲפִילוּ שָׁעָה אֶחָת.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "רוֹפֵא כָל בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר יָצַר אֶת הָאָדָם בְּחָכְמָה וּבָֽרָא בוֹ נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם אוֹ יִסָּתֵם אֶחָד מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ אֲפִילוּ שָׁעָה אֶחָת.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "רוֹפֵא כָל בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

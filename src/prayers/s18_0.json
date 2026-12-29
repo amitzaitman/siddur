@@ -1,0 +1,103 @@
+{
+  "id": "s18_0",
+  "title": "קוה אל ה׳",
+  "blocks": [
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קַוֵּה אֶל <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "חֲזַק וְיַאֲמֵץ לִבֶּךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְקַוֵּה אֶל <span class=\"name\">יְהֹוָה</span>:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵין קָדוֹשׁ כַּיהֹוָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵין בִּלְתֶּךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאֵין צוּר כֵּאלֹהֵינוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי מִי אֱלוֹהַּ מִבַּלְעֲדֵי <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמִי צוּר זוּלָתִי אֱלֹהֵינוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קַוֵּה אֶל <span class=\"name\">יְהֹוָה</span> חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל <span class=\"name\">יְהֹוָה</span>:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵין קָדוֹשׁ כַּיהֹוָה כִּי אֵין בִּלְתֶּךָ וְאֵין צוּר כֵּאלֹהֵינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי מִי אֱלוֹהַּ מִבַּלְעֲדֵי <span class=\"name\">יְהֹוָה</span> וּמִי צוּר זוּלָתִי אֱלֹהֵינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

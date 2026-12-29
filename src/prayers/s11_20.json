@@ -1,0 +1,485 @@
+{
+  "id": "s11_20",
+  "title": "שומר ישראל",
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside>שלוש קריאות ״שומר״ נענות בשלוש בקשות ״שמור״.</aside>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר יִשְׂרָאֵל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שְׁמוֹר שְׁאֵרִית יִשְׂרָאֵל וְאַל יֹאבַד יִשְׂרָאֵל הָאֹמְ֒רִים שְׁמַע יִשְׂרָאֵל:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר יִשְׂרָאֵל שְׁמוֹר שְׁאֵרִית יִשְׂרָאֵל וְאַל יֹאבַד יִשְׂרָאֵל הָאֹמְ֒רִים שְׁמַע יִשְׂרָאֵל:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר גּוֹי אֶחָד שְׁמוֹר שְׁאֵרִית עַם אֶחָד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל יֹאבַד גּוֹי אֶחָד הַמְ֒יַחֲדִים שִׁמְךָ <span class=\"name\">יְהֹוָה</span> אֱלֺהֵֽינוּ <span class=\"name\">יְהֹוָה</span> אֶחָד:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר גּוֹי אֶחָד שְׁמוֹר שְׁאֵרִית עַם אֶחָד וְאַל יֹאבַד גּוֹי אֶחָד הַמְ֒יַחֲדִים שִׁמְךָ <span class=\"name\">יְהֹוָה</span> אֱלֺהֵֽינוּ <span class=\"name\">יְהֹוָה</span> אֶחָד:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר גּוֹי קָדוֹשׁ שְׁמוֹר שְׁאֵרִית עַם קָדוֹשׁ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל יֹאבַד גּוֹי קָדוֹשׁ הַמְ֒שַׁלְּ֒שִׁים בְּשָׁלשׁ קְדֻשּׁוֹת לְקָדוֹשׁ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר גּוֹי קָדוֹשׁ שְׁמוֹר שְׁאֵרִית עַם קָדוֹשׁ וְאַל יֹאבַד גּוֹי קָדוֹשׁ הַמְ֒שַׁלְּ֒שִׁים בְּשָׁלשׁ קְדֻשּׁוֹת לְקָדוֹשׁ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִתְרַצֶּה בְּרַחֲמִים וּמִתְפַּיֵּס בְּתַחֲנוּנִים הִתְרַצֶּה וְהִתְפַּיֵּס לְדוֹר עָנִי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵין עוֹזֵר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָבִֽינוּ מַלְכֵּֽנוּ <span class=\"request\">חָנֵּֽנוּ</span> וַעֲנֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵין בָּֽנוּ מַעֲשִׂים עֲשֵׂה עִמָּֽנוּ צְדָקָה וָחֶֽסֶד וְהוֹשִׁיעֵֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִתְרַצֶּה בְּרַחֲמִים וּמִתְפַּיֵּס בְּתַחֲנוּנִים הִתְרַצֶּה וְהִתְפַּיֵּס לְדוֹר עָנִי כִּי אֵין עוֹזֵר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָבִֽינוּ מַלְכֵּֽנוּ <span class=\"request\">חָנֵּֽנוּ</span> וַעֲנֵֽנוּ כִּי אֵין בָּֽנוּ מַעֲשִׂים עֲשֵׂה עִמָּֽנוּ צְדָקָה וָחֶֽסֶד וְהוֹשִׁיעֵֽנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנַֽחְנוּ לֺא נֵדַע מַה נַּעֲשֶׂה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי עָלֶֽיךָ עֵינֵֽינוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זְכֹר רַחֲמֶֽיךָ <span class=\"name\">יְהֹוָה</span> וַחֲסָדֶֽיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי מֵעוֹלָם הֵֽמָּה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי חַסְדְּ֒ךָ <span class=\"name\">יְהֹוָה</span> עָלֵֽינוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כַּאֲשֶׁר יִחַֽלְנוּ לָךְ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַל תִּזְכָּר לָֽנוּ עֲוֹנוֹת רִאשׁוֹנִים מַהֵר יְקַדְּ֒מֽוּנוּ רַחֲמֶֽיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי דַלּֽוֹנוּ מְאֹד:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֶזְרֵֽנוּ בְּשֵׁם <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עֹשֵׂה שָׁמַֽיִם וְאָֽרֶץ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">חָנֵּֽנוּ</span> <span class=\"name\">יְהֹוָה</span> <span class=\"request\">חָנֵּֽנוּ</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כִּי־רַב שָׂבַֽעְנוּ בוּז:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּרֺֽגֶז <span class=\"request\">רַחֵם</span> תִּזְכּוֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּרֹֽגֶז עַקֵדָה תִּזְכּוֹר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּרֹֽגֶז תְּמִימוֹת תִּזְכּוֹר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִֽׁיעָה,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הוּא יָדַע יִצְרֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "זָכוּר כִּי עָפָר אֲנָֽחְנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">עָזְ֒רֵֽנוּ</span> <em>אֱלֺהֵי</em> יִשְׁעֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עַל־דְּבַר כְּבוֹד־שְׁמֶֽךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְהַצִּילֵֽנוּ וְכַפֵּר עַל־חַטֹּאתֵֽינוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "לְמַֽעַן שְׁמֶֽךָ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנַֽחְנוּ לֺא נֵדַע מַה נַּעֲשֶׂה כִּי עָלֶֽיךָ עֵינֵֽינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זְכֹר רַחֲמֶֽיךָ <span class=\"name\">יְהֹוָה</span> וַחֲסָדֶֽיךָ כִּי מֵעוֹלָם הֵֽמָּה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי חַסְדְּ֒ךָ <span class=\"name\">יְהֹוָה</span> עָלֵֽינוּ כַּאֲשֶׁר יִחַֽלְנוּ לָךְ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַל תִּזְכָּר לָֽנוּ עֲוֹנוֹת רִאשׁוֹנִים מַהֵר יְקַדְּ֒מֽוּנוּ רַחֲמֶֽיךָ כִּי דַלּֽוֹנוּ מְאֹד:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֶזְרֵֽנוּ בְּשֵׁם <span class=\"name\">יְהֹוָה</span> עֹשֵׂה שָׁמַֽיִם וְאָֽרֶץ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">חָנֵּֽנוּ</span> <span class=\"name\">יְהֹוָה</span> <span class=\"request\">חָנֵּֽנוּ</span> כִּי־רַב שָׂבַֽעְנוּ בוּז:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּרֺֽגֶז <span class=\"request\">רַחֵם</span> תִּזְכּוֹר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּרֹֽגֶז עַקֵדָה תִּזְכּוֹר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בְּרֹֽגֶז תְּמִימוֹת תִּזְכּוֹר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִֽׁיעָה,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הוּא יָדַע יִצְרֵֽנוּ זָכוּר כִּי עָפָר אֲנָֽחְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">עָזְ֒רֵֽנוּ</span> <em>אֱלֺהֵי</em> יִשְׁעֵֽנוּ עַל־דְּבַר כְּבוֹד־שְׁמֶֽךָ וְהַצִּילֵֽנוּ וְכַפֵּר עַל־חַטֹּאתֵֽינוּ לְמַֽעַן שְׁמֶֽךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "ש\"ץ אומר חצי קדיש:"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "s-1_0",
+  "title": "סדר הליכה לבית הכנסת",
+  "blocks": [
+    {
+      "type": "note",
+      "text": "נכון לומר בבוקר קודם התפילה:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הֲרֵינִי מְקַבֵּל עָלַי מִצְוַת עֲשֵׂה שֶׁל וְאָהַבְתָּ לְרֵעֲךָ כָּמֽוֹךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "כשיכנס לבית הכנסת, יאמר:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מַה טֹּֽבוּ אֹהָלֶֽיךָ יַעֲקֹב",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מִשְׁכְּ֒נֹתֶֽיךָ יִשְׂרָאֵל:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי בְּרֹב חַסְדְּ֒ךָ אָבוֹא בֵיתֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֶשְׁתַּחֲוֶה אֶל הֵיכַל־קָדְשְׁ֒ךָ בְּיִרְאָתֶֽךָ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְ֒כָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לִפְנֵי <span class=\"name\">יְהֹוָה</span> עֹשִׂי:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי תְפִלָּתִי־לְךָ <span class=\"name\">יְהֹוָה</span> עֵת רָצוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֱלֹהִים בְּרָב־חַסְדֶּֽךָ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מַה טֹּֽבוּ אֹהָלֶֽיךָ יַעֲקֹב מִשְׁכְּ֒נֹתֶֽיךָ יִשְׂרָאֵל:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי בְּרֹב חַסְדְּ֒ךָ אָבוֹא בֵיתֶֽךָ אֶשְׁתַּחֲוֶה אֶל הֵיכַל־קָדְשְׁ֒ךָ בְּיִרְאָתֶֽךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְ֒כָה לִפְנֵי <span class=\"name\">יְהֹוָה</span> עֹשִׂי:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנִי תְפִלָּתִי־לְךָ <span class=\"name\">יְהֹוָה</span> עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "ויאמר פיוט ״אדון עולם״ המדבר ביחוד השם והשגחתו:"
+    }
+  ]
+}

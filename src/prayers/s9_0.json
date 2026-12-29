@@ -1,0 +1,579 @@
+{
+  "id": "s9_0",
+  "title": "תחנון",
+  "blocks": [
+    {
+      "type": "note",
+      "text": "בר\"ח וחולו של מועד וחנוכה אומרים כאן הלל לאחר חזרת הש\"ץ. בת\"צ אומרים סליחות. בימים שאין אומרים בהם תחנון יאמר הש\"ץ חצי קדיש."
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>טעם נכון למה נתקן הוידוי בלשון…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "טעם נכון למה נתקן הוידוי בלשון רבים כי היה צריך לומר אשמתי בגדתי וכו'. אך העניין הוא שמלבד מה שנענש האדם על חטאיו גם הוא נענש על חברו מטעם הערבות כי כל ישראל הם גוף אחד כלול מאיברים רבים. אם כן לזה ראוי לאדם שיתוודה בלשון רבים כדי שיתוודה גם על חברו. (שער הכונות)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ תָּבֹא לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל־תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ שֶׁאֵין אָֽנוּ עַזֵּי פָנִים וּקְשֵׁי עֹֽרֶף לוֹמַר לְפָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ צַדִּיקִים אֲנַֽחְנוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְלֺא חָטָֽאנוּ אֲבָל אֲנַֽחְנוּ וַאֲבוֹתֵֽינוּ חָטָֽאנוּ:",
+      "indent": 2
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ תָּבֹא לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל־תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ שֶׁאֵין אָֽנוּ עַזֵּי פָנִים וּקְשֵׁי עֹֽרֶף לוֹמַר לְפָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ צַדִּיקִים אֲנַֽחְנוּ וְלֺא חָטָֽאנוּ אֲבָל אֲנַֽחְנוּ וַאֲבוֹתֵֽינוּ חָטָֽאנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div><aside>הווידוי ערוך לפי האלף־בית ונאמר בלשון רבים.</aside><article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָשַֽׁמְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּגַֽדְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "גָּזַֽלְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "דִּבַּֽרְנוּ דֹּֽפִי.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הֶעֱוִֽינוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהִרְשַֽׁעְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "זַֽדְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "חָמַֽסְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "טָפַֽלְנוּ שֶֽׁקֶר.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יָעַֽצְנוּ רָע.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּזַּֽבְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "לַֽצְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מָרַֽדְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "נִאַֽצְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "סָרַֽרְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עָוִֽינוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "פָּשַֽׁעְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "צָרַֽרְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "קִשִּֽׁינוּ עֹֽרֶף.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רָשַֽׁעְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁחַֽתְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תִּעַֽבְנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תָּעִֽינוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תִּעְתָּֽעְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "סַֽרְנוּ מִמִּצְוֹתֶֽיךָ וּמִמִּשְׁפָּטֶֽיךָ הַטּוֹבִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְלֺא שָֽׁוָה לָֽנוּ.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה צַדִּיק עַל כָּל הַבָּא עָלֵֽינוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֱמֶת עָשִֽׂיתָ וַאֲנַֽחְנוּ הִרְשָֽׁעְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "סַֽרְנוּ מִמִּצְוֹתֶֽיךָ וּמִמִּשְׁפָּטֶֽיךָ הַטּוֹבִים וְלֺא שָֽׁוָה לָֽנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה צַדִּיק עַל כָּל הַבָּא עָלֵֽינוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֱמֶת עָשִֽׂיתָ וַאֲנַֽחְנוּ הִרְשָֽׁעְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div><article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵל אֶֽרֶךְ־אַפַּֽיִם אַתָּה.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וּבַֽעַל הָרַחֲמִים נִקְרֵֽאתָ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְדֶֽרֶךְ תְּשׁוּבָה הוֹרֵֽיתָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "גְּדֻלַּת רַחֲמֶֽיךָ וַחֲסָדֶֽיךָ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תִּזְכֺּר הַיּוֹם וּבְכָל־יוֹם לְזֶֽרַע יְדִידֶֽיךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תֵּֽפֶן אֵלֵֽינוּ בְּרַחֲמִים.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה הוּא בַּֽעַל הָרַחֲמִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בְּתַחֲנוּן וּבִתְ֒פִלָּה פָּנֶֽיךָ נְקַדֵּם.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּהוֹדַֽעְתָּ לֶעָנָיו מִקֶּֽדֶם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מֵחֲרוֹן אַפְּ֒ךָ שׁוּב.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּמוֹ בְּתוֹרָתְ֒ךָ כָּתוּב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וּבְ֒צֵל כְּנָפֶֽיךָ נֶחֱסֶה וְנִתְלוֹנָן.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּיוֹם וַיֵֽרֶד <span class=\"name\">יְהֺוָה</span> בֶּעָנָן:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תַּעֲבֺר עַל־פֶּֽשַׁע וְתִמְחֶה אָשָׁם.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּיוֹם וַַיִּתְיַצֵּב עִמּוֹ שָׁם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "תַּאֲזִין שַׁוְעָתֵֽנוּ וְתַקְשִׁיב מֶֽנוּ מַאֲמַר.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּיוֹם וַיִּקְרָא בְשֵׁם <span class=\"name\">יְהֹוָה</span>,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְשָׁם נֶאֱמַר:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "קהל וש\"ץ:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַיַּעֲבֹר <span class=\"name\">יְהֺוָה</span> עַל פָּנָיו וַיִּקְרָא:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article><article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֺוָה</span> <span class=\"name\">יְהֺוָה</span> אֵל רַחוּם וְחַנּוּן אֶֽרֶךְ אַפַּֽיִם וְרַב־חֶֽסֶד וֶאֱמֶת:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "נֹצֵר חֶֽסֶד לָאֲלָפִים נֹשֵׂא עָוֹן וָפֶֽשַׁע וְחַטָּאָה וְנַקֵּה:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article><article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְסָלַחְתָּ לַעֲוֺנֵֽנוּ וּלְ֒חַטָּאתֵֽנוּ וּנְ֒חַלְתָּֽנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">סְלַח</span>־לָֽנוּ אָבִֽינוּ כִּי־חָטָֽאנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">מְחַל</span>־לָֽנוּ מַלְכֵּֽנוּ כִּי־פָשָֽׁעְנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי־אַתָּה אֲדֺנָי טוֹב וְסַלָּח וְרַב־חֶֽסֶד לְכָל־קוֹרְ֒אֶֽיךָ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article><details class=\"explain\"><summary>כשנופל על פניו יש נוהגים להטות…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "כשנופל על פניו יש נוהגים להטות על צד ימין משום דכתיב שויתי ה' לנגדי תמיד. ויש נוהגים להטות על צד שמאל משום דהסבת שמאל שמה הסבה הלכך באותו צד שהוא נראה כבן מלך צריך ליכנע לפני המקום. וכבר נהגו ליפול בשחרית על צד ימין ובמנחה על צד שמאל."
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ]
+}

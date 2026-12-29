@@ -1,0 +1,358 @@
+{
+  "id": "s13_0",
+  "title": "אשרי ובא לציון",
+  "blocks": [
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<em>אַשְׁרֵי</em> יוֹשְׁ֒בֵי בֵיתֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "עוֹד יְהַלְ֒לֽוּךָ סֶּֽלָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<em>אַשְׁרֵי</em> הָעָם שֶׁכָּֽכָה לּוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<em>אַשְׁרֵי</em> הָעָם שֶׁיְהֹוָה אֱלֺהָיו:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<aside>תהלים קמ״ה ערוך לפי הא״ב, בדילוג על נו״ן.</aside>"
+    },
+    {
+      "type": "heading",
+      "text": "תְּהִלָּה לְדָוִד"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>אֲ</strong>רוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וַאֲבָרְ֒כָה שִׁמְךָ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>בְּ</strong>כָל־יוֹם אֲבָרְ֒כֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וַאֲהַלְ֒לָה שִׁמְךָ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>גָּ</strong>דוֹל <span class=\"name\">יְהֹוָה</span> וּמְהֻלָּל מְאֹד",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְלִגְ֒דֻלָּתוֹ אֵין חֵֽקֶר:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>דּ</strong>וֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּגְ֒בוּרֹתֶֽיךָ יַגִּֽידוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>הֲ</strong>דַר כְּבוֹד הוֹדֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְדִבְרֵי נִפְלְ֒אֹתֶֽיךָ אָשִֽׂיחָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>וֶ</strong>עֱזוּז נוֹרְ֒אוֹתֶֽיךָ יֹאמֵֽרוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּגְ֒דֻלָּתְ֒ךָ אֲסַפְּ֒רֶֽנָּה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>זֵֽ</strong>כֶר רַב־טוּבְ֒ךָ יַבִּֽיעוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְצִדְ֒קָתְ֒ךָ יְרַנֵּֽנוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>חַ</strong>נּוּן וְרַחוּם <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אֶֽרֶךְ אַפַּֽיִם וּגְ֒דָל־חָֽסֶד:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>ט</strong>וֹב־<span class=\"name\">יְהֹוָה</span> לַכֹּל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>י</strong>וֹדֽוּךָ <span class=\"name\">יְהֹוָה</span> כָּל־מַעֲשֶֽׂיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וַחֲסִידֶֽיךָ יְבָרְ֒כֽוּכָה:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<aside>בשני הפסוקים הבאים מתחלף סדר המלכות והגבורה.</aside>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>כְּ</strong>בוֹד <em>מַלְכוּתְ֒ךָ</em> יֹאמֵֽרוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּגְ֒בוּרָתְ֒ךָ יְדַבֵּֽרוּ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>לְ</strong>הוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּכְ֒בוֹד הֲדַר מַלְכוּתוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>מַ</strong>לְכוּתְ֒ךָ <em>מַלְכוּת</em> כָּל־עֹלָמִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמֶמְשַׁלְתְּ֒ךָ בְּכָל־דּוֹר וָדֹר:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<aside>מ״כל עולמים״ אל הנופלים והכפופים.</aside>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>ס</strong>וֹמֵךְ <span class=\"name\">יְהֹוָה</span> לְכָל־הַנֹּפְ֒לִים",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְזוֹקֵף לְכָל־הַכְּ֒פוּפִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>עֵ</strong>ינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>פּ</strong>וֹתֵֽחַ אֶת־יָדֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>צַ</strong>דִּיק <span class=\"name\">יְהֹוָה</span> בְּכָל־דְּרָכָיו",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְחָסִיד בְּכָל־מַעֲשָׂיו:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>קָ</strong>רוֹב <span class=\"name\">יְהֹוָה</span> לְכָל־קֹרְ֒אָיו",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>רְ</strong>צוֹן־יְרֵאָיו יַעֲשֶׂה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>שׁ</strong>וֹמֵר <span class=\"name\">יְהֹוָה</span> אֶת־כָּל־אֹהֲבָיו",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאֵת כָּל־הָרְ֒שָׁעִים יַשְׁמִיד:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<strong>תְּ</strong>הִלַּת <span class=\"name\">יְהֹוָה</span> יְדַבֶּר פִּי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<aside>״פי״, ״כל בשר״, ״ואנחנו״ — מהיחיד לרבים.</aside>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד־עוֹלָם הַלְ֒לוּיָהּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "<details class=\"explain\"><summary>אלו ימים שאין אומרים בהם למנצח…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "אלו ימים שאין אומרים בהם למנצח ואל ארך אפים. ר\"ח חנוכה ופורים ערב פסח וערב יו\"כ ותשעה באב. והוא הדין ביום י\"ד וט\"ו באדר ראשון. גם אין אומרים אותם בבית האבל דכללא הוא דאא\"א ולמנצח דינם שוה. (דה\"ח)"
+    },
+    {
+      "type": "markup",
+      "html": "</details><details class=\"explain\"><summary>מה שתקנו לאומרו בסוף התפלה מפני…</summary>"
+    },
+    {
+      "type": "note",
+      "text": "מה שתקנו לאומרו בסוף התפלה מפני שאומר במדרש תלים אמר ר' שמעון בר אבא אתה מוצא י\"ח מזמורים מראש הספר ועד פסוק זה ואשרי האיש ולמה רגשו גוים חד הוא כנגד י\"ח ברכות שאדם מתפלל בכל יום. אדם אומר לחבירו תתעני צלותך כך דוד המלך לאחר ששר י\"ח שירות ותושבחות אמר יענך ה' ביום צרה והכי איתא בירושלמי. ובשבתות ובימים טובים אין אומרים אותו מפני שהוא מזמור של תחנה וגם הוא מתחיל יענך ה' ביום צרה ושבתות וימים טובים אינם ימי צרה אלא ימי שמחה. (אבודרהם)"
+    },
+    {
+      "type": "markup",
+      "html": "</details>"
+    }
+  ]
+}
