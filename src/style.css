@@ -133,7 +133,7 @@ body .omitted,body [hidden]{display:none!important}
 #todayBox{font:15px/1.5 Arial;color:var(--ink);margin:0 auto .8rem;scroll-margin-top:110px;text-align:center;padding:10px 0 8px;border-bottom:1px solid var(--line)}
 #dayPanel summary{cursor:pointer;font:16px SiddurHeading;color:var(--accent);padding:5px}
 #todayDesc{font-size:14px;color:var(--caption);margin:2px 0}
-#todayBox button,#todayBox input{font:14px Arial;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);padding:9px 10px;max-width:100%}
+#todayBox button,#todayBox input,#todayBox select{font:14px Arial;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);padding:9px 10px;max-width:100%}
 #todayBox button{color:var(--markText);background:var(--mark)}
 #todayBox .jump{margin:.3em 0}#todayBox small{margin:.4em auto;max-width:31em}
 #todayBox .jump a{padding:7px 10px}#todayBox+h2{margin-top:.7em}
