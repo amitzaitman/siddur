@@ -17,7 +17,7 @@ function morning(date){
 }
 // Weekday customs. Lamnatzeach, El Erech Apayim, Beit Yaakov and Mizmor Letodah
 // follow the instructions printed in the siddur. Tachanun follows Orach Chaim 131.
-// Independence Day and Jerusalem Day are kept without tachanun.
+// Independence Day and Jerusalem Day are kept without tachanun or lamnatzeach.
 // Where practice varies it stays visible and is reported as 'varies'.
 function customs(cal){
  const {dayOfMonth:n,month:m,event,day,flags:f}=cal;
@@ -26,12 +26,13 @@ function customs(cal){
  const festive=!!(f&(8|64|128|256))||av9||erevKippur||erevPesach||adar;
  // Independence Day moves away from Friday, Shabbat and Monday (5 Iyar rule since 2004).
  const independence=m==='אייר'&&(n===5&&![6,7,2].includes(day)||(n===3||n===4)&&day===5||n===6&&day===3);
- const none=festive||independence||m==='אייר'&&n===28||m==='ניסן'||m==='שבט'&&n===15||m==='אייר'&&n===18||m==='סיון'&&n<=7||
+ const national=independence||m==='אייר'&&n===28;
+ const none=festive||national||m==='ניסן'||m==='שבט'&&n===15||m==='אייר'&&n===18||m==='סיון'&&n<=7||
   m==='אב'&&n===15||m==='אלול'&&n===29||m==='תשרי'&&n>=9&&n<=23;
  const varies=!none&&(m==='אייר'&&n===14||m==='סיון'&&n>=8&&n<=12||m==='תשרי'&&n>=24);
  return {
   tachanun:none?'no':varies?'varies':'yes',
-  lamnatzeach:!festive,
+  lamnatzeach:!festive&&!national,
   // Rema 604:2. When Yom Kippur is on Shabbat it is said on Friday morning.
   avinu:!!(f&20)&&!av9&&!(erevKippur&&day!==6),
   todah:!(erevPesach||m==='ניסן'&&f&64),
