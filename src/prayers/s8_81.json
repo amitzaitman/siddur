@@ -2,6 +2,24 @@
   "id": "s8_81",
   "title": "עבודה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ר־צ־ה",
+      "forms": [
+        "רצה",
+        "ברצון",
+        "לרצון",
+        "וירצה"
+      ]
+    },
+    {
+      "root": "ע־ב־ד",
+      "forms": [
+        "העבודה",
+        "עבודת"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,7 +35,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">רְצֵה</span> <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ בְּעַמְּ֒ךָ יִשְׂרָאֵל",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -42,17 +61,20 @@
     {
       "type": "line",
       "text": "וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּתְהִי לְרָצוֹן תָּמִיד",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -108,7 +130,8 @@
     {
       "type": "line",
       "text": "אֱלֹהֵֽינוּ <em>וֵאלֹהֵי</em> אֲבוֹתֵֽינוּ יַעֲלֶה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -179,7 +202,8 @@
     {
       "type": "line",
       "text": "רֹאשׁ הַחֹֽדֶשׁ הַזֶּה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -204,7 +228,8 @@
     {
       "type": "line",
       "text": "חַג הַמַּצּוֹת הַזֶּה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -229,7 +254,8 @@
     {
       "type": "line",
       "text": "חַג הַסֻּכּוֹת הַזֶּה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -246,7 +272,8 @@
     {
       "type": "line",
       "text": "זָכְרֵֽנוּ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה,",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -271,7 +298,8 @@
     {
       "type": "line",
       "text": "כִּי אֵלֶֽיךָ עֵינֵֽינוּ,",
-      "indent": 1
+      "indent": 1,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -305,7 +333,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">וְתֶחֱזֶֽינָה</span> עֵינֵֽינוּ בְּשׁוּבְ֒ךָ לְצִיּוֹן בְּרַחֲמִים:",
-      "indent": 0
+      "indent": 0,
+      "part": "summary"
     },
     {
       "type": "paragraph"
@@ -314,7 +343,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

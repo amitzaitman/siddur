@@ -2,6 +2,25 @@
   "id": "s8_75",
   "title": "מלכות בית דוד",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "צ־מ־ח",
+      "forms": [
+        "צמח",
+        "תצמיח",
+        "מצמיח"
+      ]
+    },
+    {
+      "root": "י־ש־ע",
+      "forms": [
+        "בישועתך",
+        "לישועתך",
+        "לישועה",
+        "ישועה"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,27 +29,34 @@
     {
       "type": "line",
       "text": "אֶת־צֶֽמַח דָּוִד עַבְדְּ֒ךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מְהֵרָה תַצְמִֽיחַ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "כִּי לִישׁוּעָתְ֒ךָ קִוִּינוּ כָּל הַיּוֹם",
-      "indent": 1
+      "indent": 1,
+      "part": "reason",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמְצַפִּים לִישׁוּעָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -40,7 +66,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

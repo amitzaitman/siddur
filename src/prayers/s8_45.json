@@ -2,6 +2,16 @@
   "id": "s8_45",
   "title": "גאולה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ג־א־ל",
+      "forms": [
+        "וגאלנו",
+        "גאולה",
+        "גואל"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,17 +20,21 @@
     {
       "type": "line",
       "text": "רְאֵה נָא בְעָנְיֵֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְרִֽיבָה</span> רִיבֵֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וּגְאָלֵֽנוּ</span> גְאוּלָה שְׁלֵמָה מְהֵרָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -30,7 +44,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה:",
-      "indent": 1
+      "indent": 1,
+      "part": "reason"
     },
     {
       "type": "markup",
@@ -40,7 +55,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

@@ -2,6 +2,28 @@
   "id": "s8_53",
   "title": "ברכת השנים",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "ברך",
+        "ברכה",
+        "לברכה",
+        "וברך",
+        "ומברך",
+        "מברך"
+      ]
+    },
+    {
+      "root": "ש־נ־ה",
+      "forms": [
+        "השנה",
+        "שנותנו",
+        "כשנים",
+        "השנים"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,17 +39,20 @@
     {
       "type": "line",
       "text": "<span class=\"request\">בָּרֵךְ</span> עָלֵֽינוּ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
       "text": "אֶת־הַשָּׁנָה הַזֹּאת",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאֶת־כָּל־מִינֵי תְבוּאָתָהּ לְטוֹבָה,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -79,7 +104,8 @@
     {
       "type": "line",
       "text": "בְּרָכָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -101,7 +127,8 @@
     {
       "type": "line",
       "text": "טַל וּמָטָר לִבְרָכָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -121,7 +148,8 @@
     {
       "type": "line",
       "text": "עַל־פְּנֵי הָאֲדָמָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -136,7 +164,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל טוֹב וּמֵטִיב אַתָּה",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -150,7 +179,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

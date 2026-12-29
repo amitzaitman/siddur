@@ -15,6 +15,73 @@ def tagged(html, name, value):
         raise ValueError('a condition must be on a block that opens an element')
     return result
 
+PARTS = ('opening','praise','request','reason','thanks','summary','seal')
+
+def consonants(word):
+    return re.sub('[\u0591-\u05bd\u05bf-\u05c7\u034f\u200d]','',word)
+
+def analyse(section):
+    """Turn the analysis fields into classes. No text is added to the prayer.
+
+    part: the role of a line in the blessing, up to the next line with a part.
+    parallel: first, next or inside a member of a group of parallel lines.
+    leadWords: roots that recur in the prayer, with their unpointed forms.
+    """
+    forms = {form:i+1 for i,lead in enumerate(section.get('leadWords',[])) for form in lead['forms']}
+    if len(section.get('leadWords',[])) > 2:
+        raise ValueError('more than two leading roots')
+    found = {'deep':set(),'old':set(),None:set()}
+    part = container = None
+    blocks = section['blocks']
+    result = []
+    for i, source in enumerate(blocks):
+        b = dict(source)
+        result.append(b)
+        if b['type'] == 'layout':
+            part, container = None, b['mode']
+        elif b['type'] == 'note':
+            part = container = None
+        elif b['type'] == 'markup' and re.search('</(article|div)>',b['html']):
+            part = None
+            if '</div>' in b['html']:
+                container = None
+        if b['type'] != 'line':
+            if 'part' in b or 'parallel' in b:
+                raise ValueError('analysis belongs on a line')
+            continue
+        classes = []
+        if 'part' in b:
+            if b['part'] not in PARTS:
+                raise ValueError('unknown part: '+b['part'])
+            if part and part != b['part']:
+                classes.append('part-start')
+            part = b['part']
+        if part:
+            classes.append('part-'+part)
+        if 'parallel' in b:
+            place = b['parallel']
+            before = blocks[i-1].get('parallel') if i else None
+            after = blocks[i+1].get('parallel') if i+1 < len(blocks) else None
+            if place not in ('first','next','inside') or place != 'first' and not before:
+                raise ValueError('a parallel group must begin with first')
+            last = after not in ('next','inside')
+            if place == 'first' and last:
+                raise ValueError('a parallel group needs two members')
+            classes += ['par','par-'+place]+(['par-last'] if last else [])
+        def mark(match):
+            level = forms.get(consonants(match[0]))
+            if not level:
+                return match[0]
+            found[container].add(consonants(match[0]))
+            return f'<span class="lead lead{level}">{match[0]}</span>'
+        if forms:
+            b['text'] = ''.join(piece if piece.startswith('<') else re.sub('[\u0591-\u05bd\u05bf-\u05ea\u034f\u200d]+',mark,piece)
+                                for piece in re.split('(<[^>]*>)',b['text']))
+        b['classes'] = classes
+    if found['deep'] | found[None] != set(forms) or found['old'] != found['deep']:
+        raise ValueError('leading words are missing or differ between the layouts')
+    return result
+
 def render(b):
     html = render_plain(b)
     return tagged(html,'when',b['when']) if 'when' in b else html
@@ -34,6 +101,7 @@ def render_plain(b):
         if 'indent' in b:
             cls += ' d'+str(int(b['indent']))
         cls += {None:'','opening':' seal-start','closing':' seal-end'}[b.get('role')]
+        cls += ''.join(' '+c for c in b.get('classes',[]))
         return f'<div class="{cls}">{text}</div>'
     tag = {'note':'small','heading':'h3'}[kind]
     return f'<{tag}>{text}</{tag}>'
@@ -80,6 +148,7 @@ def validate(section, known):
         for deep, old in zip(layouts[::2], layouts[1::2]):
             if (deep['mode'], old['mode']) == ('deep','old') and deep.get('when') != old.get('when'):
                 raise ValueError('deep and old layouts have different conditions')
+        analyse(section)
         for part in ('intro','blocks'):
             balance = Balance()
             balance.feed(''.join(map(render,section.get(part,[]))))
@@ -117,7 +186,7 @@ def main():
         seen.add(key)
         tag = 'h'+str(section.get('level',2))
         heading = '<'+tag+' id="'+escape(key)+'">'+section['title']+'</'+tag+'>'
-        html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,section['blocks']))
+        html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,analyse(section)))
         content.append(tagged(html,'scope',section.get('when','')))
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in

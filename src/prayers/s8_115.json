@@ -2,6 +2,27 @@
   "id": "s8_115",
   "title": "שלום",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ש־ל־ם",
+      "forms": [
+        "שלום",
+        "ושלום",
+        "בשלומך",
+        "בשלום"
+      ]
+    },
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "וברכה",
+        "ברכנו",
+        "לברכנו",
+        "ולברך",
+        "המברך"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,7 +31,8 @@
     {
       "type": "line",
       "text": "שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -43,7 +65,8 @@
     {
       "type": "line",
       "text": "כִּי בְאוֹר פָּנֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -77,17 +100,20 @@
     {
       "type": "line",
       "text": "וְטוֹב יִהְיֶה בְּעֵינֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
       "text": "לְבָרְ֒כֵֽנוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּלְבָרֵךְ אֶת־כָּל־עַמְּ֒ךָ יִשְׂרָאֵל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -167,7 +193,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

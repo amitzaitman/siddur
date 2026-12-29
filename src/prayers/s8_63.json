@@ -2,6 +2,24 @@
   "id": "s8_63",
   "title": "דין",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ש־פ־ט",
+      "forms": [
+        "שופטינו",
+        "ובמשפט",
+        "ומשפט"
+      ]
+    },
+    {
+      "root": "צ־ד־ק",
+      "forms": [
+        "וצדקנו",
+        "בצדק",
+        "צדקה"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,12 +35,15 @@
     {
       "type": "line",
       "text": "הָשִֽׁיבָה שׁוֹפְ֒טֵֽינוּ כְּבָרִאשׁוֹנָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְיוֹעֲצֵֽינוּ כְּבַתְּ֒חִלָּה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -42,12 +63,14 @@
     {
       "type": "line",
       "text": "בְּחֶֽסֶד וּבְרַחֲמִים",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְצַדְּ֒קֵֽנוּ בְּצֶֽדֶק וּבְמִשְׁפָּט:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -85,7 +108,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

@@ -1,6 +1,16 @@
 {
   "id": "s8_1",
   "title": "אבות",
+  "leadWords": [
+    {
+      "root": "א־ל־ה",
+      "forms": [
+        "אלהינו",
+        "ואלהי",
+        "אלהי"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -13,7 +23,8 @@
     {
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "part": "opening"
     },
     {
       "type": "line",
@@ -28,17 +39,20 @@
     {
       "type": "line",
       "text": "<em>אֱלֹהֵי</em> אַבְרָהָם",
-      "indent": 2
+      "indent": 2,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<em>אֱלֹהֵי</em> יִצְחָק",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>וֵאלֹהֵי</em> יַעֲקֹב",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -47,7 +61,8 @@
     {
       "type": "line",
       "text": "הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא",
-      "indent": 1
+      "indent": 1,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -57,22 +72,26 @@
     {
       "type": "line",
       "text": "גּוֹמֵל <em>חֲסָדִים</em> טוֹבִים",
-      "indent": 3
+      "indent": 3,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְקוֹנֵה הַכֹּל",
-      "indent": 3
+      "indent": 3,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְזוֹכֵר <em>חַסְדֵי</em> אָבוֹת",
-      "indent": 3
+      "indent": 3,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּמֵבִיא גוֹאֵל",
-      "indent": 3
+      "indent": 3,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -198,22 +217,26 @@
     {
       "type": "line",
       "text": "מֶֽלֶךְ",
-      "indent": 0
+      "indent": 0,
+      "part": "summary"
     },
     {
       "type": "line",
       "text": "עוֹזֵר",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמוֹשִֽׁיעַ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>וּמָגֵן:</em>",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -223,7 +246,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

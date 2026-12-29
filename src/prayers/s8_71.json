@@ -2,6 +2,24 @@
   "id": "s8_71",
   "title": "צדיקים",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "צ־ד־ק",
+      "forms": [
+        "הצדיקים",
+        "הצדק",
+        "לצדיקים"
+      ]
+    },
+    {
+      "root": "ב־ט־ח",
+      "forms": [
+        "הבוטחים",
+        "בטחנו",
+        "ומבטח"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,32 +35,39 @@
     {
       "type": "line",
       "text": "עַל־הַצַּדִּיקִים",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל־הַחֲסִידִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְעַל־זִקְנֵי עַמְּ֒ךָ בֵּית יִשְׂרָאֵל",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְעַל־פְּלֵיטַת (בֵּית) סוֹפְ֒רֵיהֶם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְעַל־גֵּרֵי הַצֶּֽדֶק",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְעָלֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -72,7 +97,8 @@
     {
       "type": "line",
       "text": "כִּי בְךָ בָטָֽחְנוּ:",
-      "indent": 1
+      "indent": 1,
+      "part": "reason"
     },
     {
       "type": "paragraph"
@@ -81,7 +107,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

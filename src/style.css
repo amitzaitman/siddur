@@ -202,3 +202,23 @@ dialog.searching>.chapter,dialog.searching>.typeSettings,dialog.searching>.visib
 .searchResults>*{scroll-margin-top:64px;display:block;width:100%;text-align:start;font:17px/1.45 Arial;padding:10px 6px;border-bottom:1px solid var(--line)}
 .searchResults span{display:block;font-size:14px;color:var(--caption)}
 .prayerSearch :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* Layers that show the structure of the prayer. They change only how the text looks. */
+.toggles+.toggles{margin-top:10px;gap:6px}
+.toggles+.toggles button{font-size:15px;padding-inline:4px;gap:6px;white-space:nowrap}
+.toggles button:disabled{opacity:.4;cursor:default}
+/* Structure: a pause between parts, a tone for each part, and one tone for the seal and the words that lead into it. */
+body.show-structure:not(.classic) main .l.part-start{margin-top:.75em}
+body.show-structure:not(.classic) main .l:is(.part-opening,.part-praise,.part-thanks){color:color-mix(in srgb,var(--ink) 45%,var(--name))}
+body.show-structure:not(.classic) main .l.part-reason{color:color-mix(in srgb,var(--ink) 35%,var(--caption));font-size:.9em}
+body.show-structure:not(.classic) main .l:is(.part-summary,.part-seal){color:var(--closing)}
+/* Parallels: a bracket in the margin, with a tick where each member begins. It does not reflow the text. */
+body.show-parallels:not(.classic) main .par{position:relative}
+body.show-parallels:not(.classic) main .par:after{content:"";position:absolute;left:-15px;top:0;bottom:0;width:8px;border-left:2px solid var(--rule)}
+body.show-parallels:not(.classic) main .par-next:after{background:linear-gradient(var(--rule),var(--rule)) 0 .82em/8px 2px no-repeat}
+body.show-parallels:not(.classic) main .par-first:after{top:.82em;border-top:2px solid var(--rule)}
+body.show-parallels:not(.classic) main .par-last.par-next:after{bottom:auto;height:calc(.82em + 2px)}
+/* Leading words: up to two recurring roots, told apart by shape as well as tone. */
+body.show-leads main .lead{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+body.show-leads main .lead1{background:var(--mark);border-radius:.2em}
+body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}

@@ -2,6 +2,16 @@
   "id": "s8_61",
   "title": "קיבוץ גליות",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ק־ב־ץ",
+      "forms": [
+        "לקבץ",
+        "וקבצנו",
+        "מקבץ"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,22 +20,27 @@
     {
       "type": "line",
       "text": "<span class=\"request\">תְּקַע</span> בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְקַבְּ֒צֵֽנוּ</span> יַֽחַד מְהֵרָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -35,7 +50,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

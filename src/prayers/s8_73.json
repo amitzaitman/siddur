@@ -2,6 +2,16 @@
   "id": "s8_73",
   "title": "בנין ירושלים",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ב־נ־ה",
+      "forms": [
+        "ובנה",
+        "בנין",
+        "בונה"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,12 +20,15 @@
     {
       "type": "line",
       "text": "וְלִירוּשָׁלַֽיִם עִירְ֒ךָ בְּרַחֲמִים תָּשׁוּב",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְתִשְׁכּוֹן בְּתוֹכָהּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -50,7 +63,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

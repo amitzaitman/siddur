@@ -30,9 +30,28 @@ document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=
 function switchDepth(){
 let anchor=[...document.querySelectorAll('main .deep,main .old,main h2,main h3')].filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<165).pop();
 let y=anchor?.getBoundingClientRect().top,old=document.body.classList.toggle('classic');
-let btn=document.querySelector('#depth');btn.setAttribute('aria-pressed',String(!old));
+let btn=document.querySelector('#depth');btn.setAttribute('aria-pressed',String(!old));paintLayers();
 if(anchor){if(!anchor.offsetHeight)anchor=old?anchor.nextElementSibling:anchor.previousElementSibling;scrollBy(0,anchor.getBoundingClientRect().top-y)}
 }
+// Layers that show the structure of the text. Structure and parallels need separate
+// lines, so they are available only in the deep layout.
+const layerButtons=[...document.querySelectorAll('[data-layer]')],layersKey='siddur-layers-v1';
+function paintLayers(){
+ const classic=document.body.classList.contains('classic');
+ for(const b of layerButtons){
+  b.setAttribute('aria-pressed',String(document.body.classList.contains('show-'+b.dataset.layer)));
+  b.disabled=classic&&b.dataset.layer!=='leads'
+ }
+}
+try{for(const name of JSON.parse(localStorage.getItem(layersKey)||'[]'))if(layerButtons.some(b=>b.dataset.layer===name))document.body.classList.add('show-'+name)}catch{}
+for(const b of layerButtons)b.onclick=()=>{
+ const line=[...document.querySelectorAll('main .l,main h2,main h3,main small')].find(e=>e.getBoundingClientRect().bottom>102);
+ const y=line?.getBoundingClientRect().top;
+ document.body.classList.toggle('show-'+b.dataset.layer);paintLayers();
+ try{localStorage.setItem(layersKey,JSON.stringify(layerButtons.filter(x=>x.getAttribute('aria-pressed')==='true').map(x=>x.dataset.layer)))}catch{}
+ if(line)scrollBy(0,line.getBoundingClientRect().top-y)
+};
+paintLayers();
 const tabs=[...document.querySelectorAll('header section a')];
 const heads=[...document.querySelectorAll('main>h2,main>#todayBox')];
 function active(){

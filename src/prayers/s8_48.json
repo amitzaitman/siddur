@@ -2,6 +2,24 @@
   "id": "s8_48",
   "title": "רפואה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ר־פ־א",
+      "forms": [
+        "רפאנו",
+        "ונרפא",
+        "ומרפא",
+        "רופא"
+      ]
+    },
+    {
+      "root": "ח־ל־ה",
+      "forms": [
+        "תחלואינו",
+        "חולי"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -21,37 +39,45 @@
     {
       "type": "line",
       "text": "<span class=\"request\">רְפָאֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> וְנֵרָפֵא",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">הוֹשִׁיעֵֽנוּ</span> וְנִוָּשֵֽׁעָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "כִּי תְהִלָּתֵֽנוּ אָֽתָּה",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְהַעֲלֵה</span> אֲרוּכָה וּמַרְפֵּא",
-      "indent": 1
+      "indent": 1,
+      "part": "request"
     },
     {
       "type": "line",
       "text": "לְכָל תַּחֲלוּאֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּלְכָל מַכְאוֹבֵֽינוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּלְכָל מַכּוֹתֵֽינוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -99,7 +125,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל מֶֽלֶךְ",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "line",
@@ -113,7 +140,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

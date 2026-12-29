@@ -2,6 +2,15 @@
   "id": "s8_41",
   "title": "תשובה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ש־ו־ב",
+      "forms": [
+        "השיבנו",
+        "בתשובה"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -10,17 +19,21 @@
     {
       "type": "line",
       "text": "<span class=\"request\">הֲשִׁיבֵֽנוּ</span> אָבִֽינוּ לְתוֹרָתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְקָרְ֒בֵֽנוּ</span> מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְהַחֲזִירֵֽנוּ</span> בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ:",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -30,7 +43,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

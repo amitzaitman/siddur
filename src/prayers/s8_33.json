@@ -2,6 +2,17 @@
   "id": "s8_33",
   "title": "קדושת השם",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ק־ד־ש",
+      "forms": [
+        "קדוש",
+        "וקדושים",
+        "וקדוש",
+        "הקדוש"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,22 +28,27 @@
     {
       "type": "line",
       "text": "אַתָּה קָדוֹשׁ",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְשִׁמְךָ קָדוֹשׁ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּקְדוֹשִׁים בְּכָל יוֹם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "יְהַלְ֒לֽוּךָ סֶּֽלָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -40,7 +56,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה:",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "markup",
@@ -86,7 +103,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

@@ -2,6 +2,23 @@
   "id": "s8_39",
   "title": "בינה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ח־נ־ן",
+      "forms": [
+        "חונן",
+        "חננו"
+      ]
+    },
+    {
+      "root": "י־ד־ע",
+      "forms": [
+        "דעת",
+        "ודעת",
+        "הדעת"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -14,12 +31,15 @@
     {
       "type": "line",
       "text": "אַתָּה חוֹנֵן לְאָדָם דַּֽעַת",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה:",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -28,7 +48,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -43,7 +64,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

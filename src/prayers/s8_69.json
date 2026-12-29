@@ -2,6 +2,22 @@
   "id": "s8_69",
   "title": "ברכת המינים",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ש־ב־ר",
+      "forms": [
+        "ותשבר",
+        "שובר"
+      ]
+    },
+    {
+      "root": "כ־נ־ע",
+      "forms": [
+        "ותכניעם",
+        "ומכניע"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -17,17 +33,21 @@
     {
       "type": "line",
       "text": "וְלַמַּלְשִׁינִים אַל תְּהִי תִקְוָה",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְכָל הָרִשְׁעָה כְּרֶגַע תֺּאבֵד",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְכָל־אֹיְ֒בֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -56,7 +76,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

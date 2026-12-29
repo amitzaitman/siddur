@@ -2,6 +2,16 @@
   "id": "s8_43",
   "title": "סליחה",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ס־ל־ח",
+      "forms": [
+        "סלח",
+        "וסלח",
+        "לסלוח"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -14,22 +24,27 @@
     {
       "type": "line",
       "text": "<span class=\"request\">סְלַח</span> לָֽנוּ אָבִֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כִּי חָטָֽאנוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">מְחַל</span> לָֽנוּ מַלְכֵּֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "כִּי פָשָֽׁעְנוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -38,7 +53,8 @@
     {
       "type": "line",
       "text": "כִּי אֵל טוֹב וְסַלָח אָֽתָּה:",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "markup",
@@ -48,7 +64,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",
