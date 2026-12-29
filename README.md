@@ -14,8 +14,12 @@ python3 tests/test_search.py
 python3 tests/test_calendar.py
 python3 tests/test_conditions.py
 python3 tests/test_analysis.py
+python3 tests/test_visibility.py
 ```
 אפשר להגדיר CHROME לנתיב Chromium קיים.
+
+## הסתרה ותצוגה
+לחיצה על כותרת תפילה בתוך הטקסט מסתירה אותה. ההודעה שמופיעה מאפשרת לבטל או להסתיר את כל המדור. הבחירה נשמרת במכשיר, ומחזירים קטע בעין שלידו בתפריט "סדר". תפריט "סדר" משמש לניווט ולחיפוש, וכל הגדרות המראה נמצאות בתפריט "תצוגה".
 
 ## מבנה קובצי התפילה
 כל תפילה, ברכה בעמידה ושיר של יום נמצאים בקובץ `src/prayers/<id>.json`. הסדר נקבע ב־`index.json`.

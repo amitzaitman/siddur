@@ -41,7 +41,7 @@ section button{border-radius:20px;border:1px solid #dbd7ca;font-size:14px}
 section button[aria-pressed=true]{color:#154d47;background:#e5efea;border-color:#d4e6dd}
 section button:before{content:"";display:inline-block;width:6px;height:6px;border:1px solid currentColor;border-radius:50%;margin-left:5px;vertical-align:2px}
 section button[aria-pressed=true]:before{background:currentColor}
-#depth{margin-right:auto}
+
 h2{scroll-margin-top:119px;margin-bottom:.42em;font-size:1.4em}
 h2:before,h2:after{background:linear-gradient(to right,transparent,#bb955d);width:19%}
 h2:after{transform:rotate(180deg)}
@@ -197,15 +197,13 @@ body main :is([id],h2,h3),body main #todayBox,body main>.userHidden+*{scroll-mar
 .searchBar input{flex:1;min-width:0;font:16px Arial;color:var(--ink);background:var(--paper);border:1px solid var(--caption);border-radius:9px;padding:11px 12px}
 .searchBar input::placeholder{color:var(--caption);opacity:1}
 .searchBar button{color:var(--accent)}
-dialog.searching>.chapter,dialog.searching>.typeSettings,dialog.searching>.visibilityHelp{display:none}
+dialog.searching>.chapter{display:none}
 .prayerSearch [role=status]:not(:empty){font:14px/1.5 Arial;color:var(--caption);margin-top:12px}
 .searchResults>*{scroll-margin-top:64px;display:block;width:100%;text-align:start;font:17px/1.45 Arial;padding:10px 6px;border-bottom:1px solid var(--line)}
 .searchResults span{display:block;font-size:14px;color:var(--caption)}
 .prayerSearch :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 
 /* Layers that show the structure of the prayer. They change only how the text looks. */
-.groupLabel+.toggles{margin-top:10px;gap:6px}
-.groupLabel+.toggles button{font-size:15px;padding-inline:4px;gap:6px;white-space:nowrap}
 .toggles button:disabled{opacity:.4;cursor:default}
 /* Structure: a pause between parts, a tone for each part, and one tone for the seal and the words that lead into it. */
 body.show-structure:not(.classic) main .l.part-start{margin-top:.75em}
@@ -223,8 +221,29 @@ body.show-leads main .lead{-webkit-box-decoration-break:clone;box-decoration-bre
 body.show-leads main .lead1{background:var(--mark);border-radius:.2em}
 body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 
+/* Display menu: size and font, layout, what is shown, design. */
+.groupLabel{margin:12px 0 8px;color:var(--caption);font:14px SiddurHeading,Arial}
+.reader{padding:0 0 12px}
+.reader .typeLine{margin:0}
+.reader .typeSettings{border:0;padding:8px 0 0}
+.reader .typeSettings summary{padding:8px 0;min-height:44px;box-sizing:border-box}
+.reader .visibilityHelp{margin:8px 0 0}
+.toggles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.toggles button:only-child{grid-column:1/-1}
+
+/* A heading in the text hides its prayer. */
+.hideHere{font:inherit;color:inherit;letter-spacing:inherit;line-height:inherit;text-align:center;text-wrap:inherit;background:none;border:0;padding:0;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent;position:relative}
+.hideHere:after{content:"";position:absolute;inset:-6px -10px}
+.hideHere:active{color:var(--accent)}
+.hideNotice{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:460px;margin:auto;z-index:20;background:var(--ink);color:var(--paper);border-radius:13px;box-shadow:0 6px 28px #0004;padding:10px 16px 4px;font:16px/1.4 Arial}
+.hideNotice[hidden]{display:none}
+.hideNotice div{display:flex;gap:18px}
+.hideNotice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
+.hideNotice button[hidden]{display:none}
+@media print{.hideNotice{display:none}}
+
 /* Phone reader, including touch phones turned sideways. */
-.hills,.groupLabel{display:none}
+.hills{display:none}
 @media (max-width:600px), (pointer:coarse) and (max-width:939px) and (max-height:500px){
  body{
   --phone:1;
@@ -300,10 +319,6 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
  .searchBar input{border-color:var(--line);background:var(--hint);min-height:46px}
  .chapter summary:before{content:'‹';direction:ltr}
  #options{padding-inline:14px;max-height:92dvh}
- .groupLabel{display:block;margin:14px 0 8px;color:var(--caption);font:14px SiddurHeading,Arial}
- .groupLabel+.toggles{margin-top:0}
- .groupLabel+.toggles button{gap:5px}
- .toggles{gap:6px;flex-wrap:wrap}
  .toggles button{padding-inline:5px;font-size:15px;gap:5px;white-space:nowrap;flex-basis:auto}
  .toggles button[aria-pressed=true]{border-color:var(--rule)}
  .toggles button:before{width:11px;height:11px}
@@ -313,7 +328,7 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
  .looks span{font-size:clamp(19px,6vw,24px)}
  @media (max-width:360px){
   main .jump a{padding-inline:7px}
-  .toggles button,.groupLabel+.toggles button{font-size:14px;gap:4px;padding-inline:3px}
+  .toggles button{font-size:14px;gap:4px;padding-inline:3px}
  }
  @media (max-height:500px){
   .hills{width:24%}

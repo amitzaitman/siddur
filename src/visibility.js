@@ -24,8 +24,8 @@ function setupVisibility(){
  let hidden=new Set(),stored=true;
  try{hidden=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>known.has(id)))}catch{}
  const box=document.createElement('div');box.className='visibilityHelp';
- box.innerHTML='<div>לחיצה על העין מסתירה תפילה או מדור שלם. לחיצה נוספת מחזירה אותם.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
- chapters[0].before(box);
+ box.innerHTML='<div>לחיצה על כותרת בתוך התפילה מסתירה אותה. מחזירים אותה בעין שלידה בתפריט הסדר.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
+ document.querySelector('#shown').append(box);
  const count=box.querySelector('span'),reset=box.querySelector('button');
  const rows=[...main.children],bounds=new Map();
  // Include the introductory instructions with the prayer that follows them.
@@ -61,7 +61,7 @@ function setupVisibility(){
    if(some&&!all)g.toggle.setAttribute('aria-pressed','mixed')
   }
   for(const a of shortcuts)a.classList.toggle('userHidden',byId(a.hash.slice(1))?.classList.contains('userHidden')||false);
-  count.textContent=(hidden.size?'הוסתרו '+hidden.size+' קטעים':'אין הסתרות אישיות')+(stored?'':' · השמירה זמינה רק עד לרענון');
+  count.textContent=(hidden.size?hidden.size===1?'הוסתר קטע אחד':'הוסתרו '+hidden.size+' קטעים':'אין הסתרות אישיות')+(stored?'':' · השמירה זמינה רק עד לרענון');
   reset.hidden=!hidden.size;
   if(location.hash&&byId(location.hash.slice(1))?.classList.contains('userHidden'))history.replaceState(null,'',location.pathname+location.search);
   refreshSearch();
@@ -78,6 +78,31 @@ function setupVisibility(){
    else (rows.slice(rows.indexOf(anchor)).find(n=>n.offsetHeight&&n.tagName!=='FOOTER')||byId('todayBox')).scrollIntoView({block:'start'})
   }
  }
+ // Tapping a heading hides its prayer. The notice offers to undo or to hide the whole section.
+ const notice=document.createElement('div');notice.className='hideNotice';notice.hidden=true;
+ notice.innerHTML='<span role="status"></span><div><button type="button">ביטול</button><button type="button"></button></div>';
+ document.body.append(notice);
+ const said=notice.querySelector('span'),[undo,more]=notice.querySelectorAll('button');
+ let timer;
+ function dismiss(){clearTimeout(timer);notice.hidden=true}
+ function wait(){clearTimeout(timer);timer=setTimeout(()=>notice.matches(':focus-within,:hover')?wait():dismiss(),8000)}
+ function hideHere(x,g){
+  const before=new Set(hidden),y=x.h.getBoundingClientRect().top;
+  const announce=(text,whole)=>{said.textContent=text;more.hidden=whole;notice.hidden=false;wait()};
+  change([x],true);
+  more.textContent='הסתרת כל המדור';
+  announce('הוסתר: '+x.title,g.items.every(i=>i===x||i.row.hidden||hidden.has(i.id)));
+  more.onclick=()=>{change(g.items,true);announce('הוסתר המדור '+g.title,true);undo.focus({preventScroll:true})};
+  undo.onclick=()=>{
+   change(g.items.filter(i=>!before.has(i.id)),false);dismiss();
+   scrollBy(0,x.h.getBoundingClientRect().top-y);x.h.firstChild.focus({preventScroll:true})
+  }
+ }
+ for(const g of groups)for(const x of g.items){
+  const b=document.createElement('button');b.type='button';b.className='hideHere';b.title='לחיצה מסתירה את '+x.title;
+  b.append(...x.h.childNodes);x.h.append(b);b.onclick=()=>hideHere(x,g)
+ }
+ for(const d of document.querySelectorAll('dialog'))d.addEventListener('toggle',dismiss);
  reset.onclick=()=>change(items,false);
  for(const g of groups){
   g.toggle.onclick=e=>{e.preventDefault();e.stopPropagation();change(g.items,!g.items.every(x=>hidden.has(x.id)))};
