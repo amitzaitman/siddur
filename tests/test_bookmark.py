@@ -19,6 +19,8 @@ with sync_playwright() as api:
         menu = page.locator('header nav button').first
         save = page.locator('.saveMark')
         resume = page.locator('.resume')
+        edit = page.locator('.editMark')
+        clear = page.locator('.clearMark')
         close = page.locator('#order nav button')
 
         def ready():
@@ -32,11 +34,20 @@ with sync_playwright() as api:
             }""",date)
 
         ready()
+        menu.click()
+        assert not page.locator('.bookmark').is_visible()
+        close.click()
         # Save well inside a prayer, then open the book again from the top.
         row = page.locator('#s8_1 + aside + .deep .l').nth(5)
         row.evaluate('e=>scrollBy(0,e.getBoundingClientRect().top-102)')
         menu.click()
         save.click()
+        assert not save.is_visible() and not clear.is_visible()
+        assert edit.is_visible() and resume.is_visible()
+        edit.click()
+        assert clear.is_visible() and not save.is_visible()
+        edit.click()
+        assert not clear.is_visible()
         assert row.text_content().strip() in resume.text_content(), resume.text_content()
         assert page.locator('#order').evaluate('e=>e.scrollWidth<=e.clientWidth')
         page.get_by_role('searchbox').fill('אשרי')
@@ -58,7 +69,10 @@ with sync_playwright() as api:
         day('2026-12-28')
         page.locator('#day2').evaluate('e=>e.scrollIntoView()')
         menu.click()
+        assert not save.is_visible()
+        edit.click()
         save.click()
+        assert not clear.is_visible()
         assert 'יום שני' in resume.text_content(), resume.text_content()
         close.click()
         day('2026-12-29')
@@ -72,7 +86,8 @@ with sync_playwright() as api:
         assert resume.is_disabled()
         eye.evaluate('e=>e.click()')
         assert resume.is_enabled()
-        page.locator('.clearMark').click()
+        edit.click()
+        clear.click()
         assert not resume.is_visible()
         assert page.evaluate("localStorage.getItem('siddur-bookmark-v1')") is None
         close.click()
