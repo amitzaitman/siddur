@@ -56,6 +56,8 @@ with sync_playwright() as api:
         page.goto('https://reader.test/')
         ready = "document.fonts.ready.then(()=>document.fonts.check('24px Hadasim','אָ'))"
         assert page.evaluate(ready)
+        # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
+        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
         top = "document.getElementById('s5_18').getBoundingClientRect().top"
         page.evaluate("document.getElementById('s5_18').scrollIntoView()")
         y = page.evaluate(top)

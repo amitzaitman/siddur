@@ -68,6 +68,7 @@ function setupVisibility(){
   active()
  }
  function change(list,off){
+  settle();
   const anchor=rows.find(n=>n.offsetHeight&&n.getBoundingClientRect().bottom>110&&n.getBoundingClientRect().top<innerHeight);
   const oldY=anchor?.getBoundingClientRect().top,scroll=menu.scrollTop;
   for(const x of list)off?hidden.add(x.id):hidden.delete(x.id);
@@ -87,6 +88,7 @@ function setupVisibility(){
  function dismiss(){clearTimeout(timer);notice.hidden=true}
  function wait(){clearTimeout(timer);timer=setTimeout(()=>notice.matches(':focus-within,:hover')?wait():dismiss(),8000)}
  function hideHere(x,g){
+  settle();
   const before=new Set(hidden),y=x.h.getBoundingClientRect().top;
   const announce=(text,whole)=>{said.textContent=text;more.hidden=whole;notice.hidden=false;wait()};
   change([x],true);

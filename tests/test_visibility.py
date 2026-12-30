@@ -14,7 +14,8 @@ with sync_playwright() as api:
         page.on('pageerror', lambda e: errors.append(str(e)))
         page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
         page.goto('https://reader.test/')
-        page.evaluate("document.fonts.ready.then(()=>true)")
+        # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
+        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
         top = "id=>document.getElementById(id).getBoundingClientRect().top"
         heading, following = page.locator('#s5_14'), page.locator('#s5_16')
         notice = page.locator('.hideNotice')

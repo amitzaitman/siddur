@@ -27,6 +27,7 @@ python3 tests/test_conditions.py
 python3 tests/test_analysis.py
 python3 tests/test_visibility.py
 python3 tests/test_typography.py
+python3 tests/test_loading.py
 ```
 אפשר להגדיר CHROME לנתיב Chromium קיים.
 

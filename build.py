@@ -195,7 +195,7 @@ def main():
         content.append(tagged(html,'scope',section.get('when','')))
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
-                      ('luach','conditions','calendar','visibility','settings'))
+                      ('luach','conditions','render','calendar','visibility','settings'))
     page = read('reader.html').replace('{{STYLE}}',css).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
     (root/'Shacharit.html').write_text(page,encoding='utf8')
     print('Shacharit.html',len(sections),'prayers')

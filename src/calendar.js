@@ -92,7 +92,7 @@ function setupToday(){
   document.dispatchEvent(new Event('calendar-applied'));
   if(location.hash&&hide.has(el(location.hash.slice(1))))history.replaceState(null,'',location.pathname);
  }
- function update(){apply();el('todayBox').scrollIntoView()}
+ function update(){settle();apply();el('todayBox').scrollIntoView()}
  mode.onclick=()=>{enabled=!enabled;try{localStorage.setItem('shacharit-mode',enabled?'date':'all')}catch{}update()};
  // A manual choice (a brit, a bridegroom, a house of mourning) holds for one date only.
  choice.onchange=()=>{apply();el('dayPanel').open=true};

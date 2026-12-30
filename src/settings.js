@@ -3,7 +3,8 @@ const portion=document.getElementById('portion'),weekly=document.getElementById(
 portion.onchange=()=>{const tpl=document.getElementById('reading'+portion.value);weekly.replaceChildren();if(tpl)weekly.append(tpl.content.cloneNode(true))};
 
 function toggleNotes(){
-const el=[...document.querySelectorAll('.l,h2,h3,small')].find(e=>e.getBoundingClientRect().bottom>110);
+settle();
+const el=lineAt(110);
 const y=el?.getBoundingClientRect().top;
 const hidden=document.body.classList.toggle('quiet');
 document.getElementById('mode').setAttribute('aria-pressed',String(!hidden));
@@ -17,18 +18,10 @@ function displaySize(){
  buttons[0].disabled=n<=18;buttons[1].disabled=n>=39;return n;
 }
 function openDisplay(){displaySize();paintLeading();document.getElementById('options').showModal()}
-// Keep the current line in place while the text changes size.
-function holdLine(){
- const el=[...document.querySelectorAll('main .l,main h2,main h3,main small')].find(e=>e.getBoundingClientRect().bottom>102);
- const y=el?.getBoundingClientRect().top;
- return ()=>{if(el)scrollBy(0,el.getBoundingClientRect().top-y)}
-}
 function size(d){
- const restore=holdLine();
  const n=Math.min(39,Math.max(18,displaySize()+d));
- document.body.style.setProperty('--size',n+'px');displaySize();
+ relayout(()=>{document.body.style.setProperty('--size',n+'px');displaySize()});
  try{localStorage.setItem('siddur-size',String(n))}catch{}
- restore()
 }
 // Line spacing in percent of the design's own spacing. At 90 the points still clear the line above.
 const leadingKey='siddur-leading-v1';
@@ -40,10 +33,8 @@ function paintLeading(){
  less.disabled=spacing<=90;more.disabled=spacing>=150
 }
 function leading(d){
- const restore=holdLine();
- spacing=Math.min(150,Math.max(90,spacing+10*d));paintLeading();
+ spacing=Math.min(150,Math.max(90,spacing+10*d));relayout(paintLeading);
  try{localStorage.setItem(leadingKey,String(spacing))}catch{}
- restore()
 }
 try{const n=Number(localStorage.getItem(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}catch{}
 paintLeading();
@@ -80,6 +71,7 @@ function phonePosition(){
  }
 }
 function switchDepth(){
+settle();
 const restore=phonePosition();
 let anchor=!restore&&[...document.querySelectorAll('main .deep,main .old,main h2,main h3')].filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<165).pop();
 let y=anchor?anchor.getBoundingClientRect().top:0,old=document.body.classList.toggle('classic');
@@ -99,7 +91,8 @@ function paintLayers(){
 }
 try{for(const name of JSON.parse(localStorage.getItem(layersKey)||'[]'))if(layerButtons.some(b=>b.dataset.layer===name))document.body.classList.add('show-'+name)}catch{}
 for(const b of layerButtons)b.onclick=()=>{
- const line=[...document.querySelectorAll('main .l,main h2,main h3,main small')].find(e=>e.getBoundingClientRect().bottom>102);
+ settle();
+ const line=lineAt(102);
  const y=line?.getBoundingClientRect().top;
  document.body.classList.toggle('show-'+b.dataset.layer);paintLayers();
  try{localStorage.setItem(layersKey,JSON.stringify(layerButtons.filter(x=>x.getAttribute('aria-pressed')==='true').map(x=>x.dataset.layer)))}catch{}
@@ -126,7 +119,7 @@ let initial='dawn';
 try{let saved=localStorage.getItem('siddur-layout');if(stylesList.includes(saved))initial=saved}catch{}
 paintLook(initial);
 async function changeLook(key){
- const anchor=[...document.querySelectorAll('main h2,main h3,main .l,main small,main aside,main summary')].find(el=>el.getBoundingClientRect().bottom>115);
+ const anchor=lineAt(115,'h2,h3,.l,small,aside,summary');
  const y=anchor?.getBoundingClientRect().top;
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());
  paintLook(key);
@@ -147,12 +140,10 @@ function paintFace(name){
  if(saved==='skin')saved={dawn:'david',olive:'frank'}[document.body.dataset.skin]||'noto';
  paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'hadasim')
 }
-for(const b of faceButtons)b.onclick=async()=>{
- const restore=holdLine();
- paintFace(b.dataset.face);
+for(const b of faceButtons)b.onclick=()=>{
+ relayout(()=>paintFace(b.dataset.face),()=>document.fonts.ready);
  try{localStorage.setItem(faceKey,b.dataset.face)}catch{}
- if(!currentFace)defaultFace();
- restore();await document.fonts.ready;restore()
+ if(!currentFace)defaultFace()
 };
 const filePicker=document.querySelector('#fontFile'),resetFont=document.querySelector('#fontReset'),fontState=document.querySelector('#fontState');
 const storageKey='siddur-font-v1';
@@ -164,7 +155,7 @@ async function defaultFace(){
 }
 async function setFace(data,name){
  const face=new FontFace('PersonalSiddur','url("'+data+'")');
- await face.load();
+ await face.load();settle();
  const restore=phonePosition();
  if(currentFace)document.fonts.delete(currentFace);
  document.fonts.add(face);currentFace=face;resetFont.hidden=false;
@@ -185,10 +176,30 @@ filePicker.onchange=async()=>{
  }catch{fontState.textContent='לא ניתן לקרוא את הגופן. אפשר לנסות קובץ WOFF2, WOFF, TTF או OTF.'}
 };
 resetFont.onclick=async()=>{
+ settle();
  const restore=phonePosition();
  try{localStorage.removeItem(storageKey)}catch{}
  if(currentFace)document.fonts.delete(currentFace);
  currentFace=null;resetFont.hidden=true;
  restore?.();await defaultFace()
 };
-setupToday();setupVisibility();initFace().then(()=>document.fonts.ready).then(()=>{let h=document.getElementById(location.hash.slice(1)||'todayBox');if(h)h.scrollIntoView();active()});onscroll=active;
+// Load the fonts of the text before it is shown, then lay out what is near the screen.
+function textFonts(){
+ const face=getComputedStyle(document.body).getPropertyValue('--face').trim();
+ return Promise.allSettled([face,'prayer','Frank',...(face==='Hadasim'?['Keter']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
+  .concat(document.fonts.load('700 24px SiddurHeading','א')))
+}
+setupToday();setupVisibility();
+Promise.allSettled([initFace(),textFonts()]).then(()=>{
+ const target=document.getElementById(location.hash.slice(1));
+ // At the top of the book, the first blocks are enough to fill the screen.
+ if(!target&&CSS.supports('content-visibility','auto')){
+  waiting=pieces.filter(e=>!e.matches('.omitted,.userHidden')).slice(12);
+  for(const e of waiting)e.classList.add('later');
+  document.documentElement.classList.add('settling')
+ }
+ document.documentElement.classList.remove('loading');
+ (target||document.getElementById('todayBox')).scrollIntoView();active();
+ if(waiting.length)stepTimer=setTimeout(step,50)
+});
+onscroll=active;
