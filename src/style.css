@@ -164,7 +164,13 @@ dialog details.chapter summary{padding:2px 4px;display:flex;align-items:center;g
 main>.userHidden+*{scroll-margin-top:115px}
 
 :root{--bars:92px}
-body>header{background:linear-gradient(var(--bar) 48px,var(--paper) 48px);border:0;box-shadow:0 1px var(--line),0 4px 10px #14283808}
+/* The strip slides up behind the title bar while reading. The header keeps its height, so the text never moves. */
+body>header{background:none;border:0;box-shadow:none;pointer-events:none}
+body>header>*{pointer-events:auto}
+body>header:before,body>header:after{content:"";position:absolute;inset:0 0 auto;height:48px;background:var(--bar);z-index:-1}
+body>header:before{top:48px;height:44px;background:var(--paper);box-shadow:0 1px var(--line),0 4px 10px #14283808}
+body>header:before,body>header section{transition:transform .2s}
+body>header.tucked:not(:has(section :focus-visible)):before,body>header.tucked section:not(:has(:focus-visible)){transform:translateY(-46px)}
 body>header nav,body>header section{max-width:680px;margin:auto;padding:0 clamp(6px,2.7vw,16px);gap:0}
 body>header nav{height:48px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 body>header nav>button{min-height:44px;gap:6px;padding:0 5px;font:15px Arial,sans-serif;white-space:nowrap}
@@ -172,8 +178,9 @@ body>header nav .brand{justify-self:center;gap:7px}
 body>header nav .brand:after{display:none}
 body>header nav .brand svg{width:25px;height:24px}
 body>header nav .displayBtn{justify-self:end}
-body>header section{height:44px;border:0;display:flex;align-items:stretch}
-body>header section a,body>header section a:first-child{flex:1 1 0;display:grid;place-items:center;position:relative;padding:0;border:0;font:15px Arial,sans-serif;color:var(--ink);line-height:1.2;white-space:nowrap}
+body>header section{height:44px;border:0;display:flex;align-items:stretch;justify-content:flex-start;position:relative;z-index:-1;overflow:auto hidden;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#0000,#000 22px calc(100% - 22px),#0000);mask:linear-gradient(90deg,#0000,#000 22px calc(100% - 22px),#0000)}
+body>header section::-webkit-scrollbar{display:none}
+body>header section a,body>header section a:first-child{flex:none;min-width:44px;display:grid;place-items:center;position:relative;padding:0 12px;border:0;font:15px Arial,sans-serif;color:var(--ink);line-height:1.2;white-space:nowrap}
 body>header section a.on{color:var(--accent);font-family:SiddurHeading,Arial,sans-serif}
 body>header section a.on:after{content:"";position:absolute;inset:auto 17% 0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
 @media(max-width:359px){body>header section a,body>header section a:first-child,body>header nav>button{font-size:14px}body>header nav .brand{gap:4px}}
@@ -243,6 +250,7 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 .hideNotice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
 .hideNotice button[hidden]{display:none}
 @media print{.hideNotice{display:none}}
+@media(prefers-reduced-motion:reduce){body>header:before,body>header section{transition:none!important}}
 
 /* Phone reader, including touch phones turned sideways. */
 .hills{display:none}

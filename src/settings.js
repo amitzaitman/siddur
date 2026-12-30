@@ -99,17 +99,48 @@ for(const b of layerButtons)b.onclick=()=>{
  if(line)scrollBy(0,line.getBoundingClientRect().top-y)
 };
 paintLayers();
-const tabs=[...document.querySelectorAll('header section a')];
+const bar=document.querySelector('body>header'),strip=bar.querySelector('section');
+const tabs=[...strip.querySelectorAll('a')];
 const heads=[...document.querySelectorAll('main>h2,main>#todayBox')];
+// Each shortcut covers the text from its heading up to the next shortcut that is shown.
+const starts=tabs.map(t=>heads.indexOf(document.getElementById(t.hash.slice(1))));
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+let marked;
 function active(){
- const current=heads.filter(x=>x.offsetHeight&&x.getBoundingClientRect().top<131).pop()?.id||'';
- const id=/^s8_/.test(current)?'s8_0':/^s7_(16|22|23|24|26)$/.test(current)?'s7_16':/^s7_(6|15)$/.test(current)?'s7_6':current;
- for(const tab of tabs){
-  const selected=tab.hash==='#'+id;
-  tab.classList.toggle('on',selected);
-  if(selected)tab.setAttribute('aria-current','location');else tab.removeAttribute('aria-current')
+ const current=heads.findLastIndex(x=>x.offsetHeight&&x.getBoundingClientRect().top<131);
+ const tab=tabs.findLast((t,i)=>starts[i]<=Math.max(0,current)&&t.offsetWidth)||tabs.find(t=>t.offsetWidth);
+ if(tab===marked)return;
+ for(const t of tabs){
+  t.classList.toggle('on',t===tab);
+  if(t===tab)t.setAttribute('aria-current','location');else t.removeAttribute('aria-current')
  }
+ const first=!marked;marked=tab;
+ if(!tab)return;
+ const a=tab.getBoundingClientRect(),b=strip.getBoundingClientRect();
+ strip.scrollBy({left:a.left+a.width/2-b.left-b.width/2,behavior:first||calm.matches?'auto':'smooth'})
 }
+// Reading on hides the strip. Scrolling back a little, following a link or reaching the top shows it.
+// Moves made by the page itself, and moves of a whole screen, are not reading.
+let turn=0,seen=0,jumped=false;
+function tuck(){
+ const y=scrollY,d=y-seen;seen=y;
+ if(jumped||y<150||Math.abs(d)>innerHeight*.8){jumped=false;bar.classList.remove('tucked');turn=y;return}
+ if(Math.abs(y-ownScroll)<=1){turn+=d;return}
+ // The bounce at the end of the page is not scrolling back.
+ if(y+innerHeight>=document.documentElement.scrollHeight-2){turn=y;return}
+ const down=!bar.classList.contains('tucked');
+ // Measure from the furthest point reached in the other direction.
+ turn=down?Math.min(turn,y):Math.max(turn,y);
+ if(down?y-turn>40:turn-y>30){bar.classList.toggle('tucked',down);turn=y}
+}
+addEventListener('click',e=>{
+ if(!e.target.closest?.('a[href^="#"]'))return;
+ jumped=true;bar.classList.remove('tucked')
+});
+strip.addEventListener('wheel',e=>{
+ if(Math.abs(e.deltaY)<=Math.abs(e.deltaX)||e.ctrlKey)return;
+ e.preventDefault();strip.scrollLeft-=e.deltaY
+},{passive:false});
 const stylesList=['dawn','olive','night','original'];
 function paintLook(key){
  document.body.dataset.skin=key;
@@ -207,4 +238,4 @@ Promise.allSettled([initFace(),textFonts()]).then(()=>{
  (target||document.getElementById('todayBox')).scrollIntoView();active();
  if(waiting.length)stepTimer=setTimeout(step,50)
 });
-onscroll=active;
+onscroll=()=>{active();tuck()};
