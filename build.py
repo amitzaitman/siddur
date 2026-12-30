@@ -221,8 +221,11 @@ def main():
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
                       ('luach','conditions','render','calendar','bookmark','visibility','settings'))
     page = read('reader.html').replace('{{STYLE}}',css).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
-    (root/'Shacharit.html').write_text(page,encoding='utf8')
-    print('Shacharit.html',len(sections),'prayers')
+    # The offline copy and the GitHub Pages homepage are the same document.
+    document = page.encode('utf8')
+    for name in ('Shacharit.html', 'index.html'):
+        (root/name).write_bytes(document)
+    print('Shacharit.html, index.html',len(sections),'prayers')
 
 if __name__ == '__main__':
     main()
