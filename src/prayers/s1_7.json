@@ -1020,14 +1020,38 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">שֶׁתַּצִּילֵֽנִי</span> הַיּוֹם וּבְכָל יוֹם מֵעַזֵּי פָנִים וּמֵעַזּוּת פָּנִים מֵאָדָם רָע וּמֵחָבֵר רָע וּמִשָּׁכֵן רָע וּמִפֶּֽגַע רָע מֵעַֽיִן הָרָע,",
+      "text": "<span class=\"request\">שֶׁתַּצִּילֵֽנִי</span> הַיּוֹם וּבְכָל יוֹם",
       "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֵעַזֵּי פָנִים וּמֵעַזּוּת פָּנִים",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "מֵאָדָם רָע וּמֵחָבֵר רָע",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמִשָּׁכֵן רָע וּמִפֶּֽגַע רָע",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מֵעַֽיִן הָרָע,",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מִלָּשׁוֹן הָרָע,",
       "indent": 1,
-      "parallel": "first"
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -1070,20 +1094,39 @@
     },
     {
       "type": "line",
-      "text": "וּמִמִּקְרִים רָעִים וּמִשָּׂטָן הַמַּשְׁחִית מִדִּין קָשֶׁה",
+      "text": "וּמִמִּקְרִים רָעִים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמִשָּׂטָן הַמַּשְׁחִית",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מִדִּין קָשֶׁה",
       "indent": 1,
       "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּמִבַּֽעַל דִּין קָשֶׁה,",
-      "indent": 2,
+      "indent": 1,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "בֵּין שֶׁהוּא בֶן בְּרִית וּבֵין שֶׁאֵינוֹ בֶן בְּרִית,",
-      "indent": 1
+      "text": "בֵּין שֶׁהוּא בֶן בְּרִית",
+      "indent": 2,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּבֵין שֶׁאֵינוֹ בֶן בְּרִית,",
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",

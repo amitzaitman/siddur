@@ -33,20 +33,31 @@ function setupBookmark(menu,items){
   return {id:item.id,block:blocks(item).indexOf(block),row:block===line?-1:[...block.querySelectorAll(selector)].indexOf(line),
    text:line.textContent.trim(),portion:block===weekly?portion.value:null}
  }
+ // A saved phrase can now start mid-line or span several shorter lines.
+ // Search only within its original block, without counting paired layouts twice.
+ function savedLine(block){
+  if(mark.row===-1)return block.textContent.trim()===mark.text?block:null;
+  if(mark.row<0||typeof mark.text!=='string'||!mark.text.trim())return;
+  const rows=[...block.querySelectorAll(selector)];
+  if(rows[mark.row]?.textContent.trim()===mark.text)return rows[mark.row];
+  const normalize=text=>text.replace(/־/g,'־ ').trim().replace(/\s+/g,' ');
+  const phrase=' '+normalize(mark.text)+' ';
+  const lines=rows.filter(row=>!row.closest('.old')||block.matches('.old'));
+  const words=lines.map(row=>normalize(row.textContent)+' ');
+  const text=' '+words.join('');
+  let at=text.indexOf(phrase);
+  if(at<0||at!==text.lastIndexOf(phrase))return;
+  for(const [i,part] of words.entries()){
+   if(at<part.length)return lines[i];
+   at-=part.length
+  }
+ }
  function destination(item){
   const block=blocks(item)?.[mark.block];
   if(!block||!item.h.offsetHeight||block.closest('.omitted,.userHidden'))return;
   if(block===weekly&&mark.portion!==portion.value)return;
-  const line=mark.row===-1?block:block.querySelectorAll(selector)[mark.row];
+  const line=savedLine(block);
   if(!line||line.closest('.omitted,.userHidden'))return;
-  if(line.textContent.trim()!==mark.text){
-   // Some phrases moved across a line break. Accept the old wording only
-   // within this row and its immediate neighbors in the same passage.
-   if(mark.row<0||!mark.text||typeof mark.text!=='string')return;
-   const rows=[...block.querySelectorAll(selector)];
-   const nearby=rows.slice(Math.max(0,mark.row-1),mark.row+2).map(e=>e.textContent.trim()).join(' ');
-   if(!nearby.includes(mark.text))return
-  }
   const target=layoutLine(line);
   if(target?.offsetHeight)return target
  }
@@ -70,7 +81,10 @@ function setupBookmark(menu,items){
    resume.querySelector('bdi').textContent=(target?'חזרה ל':'סימנייה · ')+item.title;
    resume.querySelector('span').textContent=target?(target===item.h?'':target.textContent.trim()):
     item.h.classList.contains('userHidden')?'הקטע מוסתר':'הקטע אינו מוצג כעת';
-   if(here&&target&&here.id===mark.id&&here.block===mark.block&&here.row===mark.row)save.hidden=true;
+   if(here&&target&&here.id===mark.id){
+    const block=blocks(item)[here.block];
+    save.hidden=target===(here.row===-1?block:block.querySelectorAll(selector)[here.row])
+   }
   }
   status.textContent=temporary?'השינוי יישמר עד לרענון בלבד':''
  }

@@ -24,13 +24,21 @@ for section in analysed:
         assert 'seal' in parts, section['id']
     if not section['id'].startswith('s8_'):
         assert any('<aside' in b.get('html','') for b in section['blocks']), section['id']
-    old = False
-    for b in section['blocks']:
+    # Moving a line break must preserve even the vowels, cantillation and maqaf.
+    mode = None
+    lines = {}
+    for i,b in enumerate(section['blocks']):
         if b['type']=='layout':
-            old = b['mode']=='old'
-        elif '</div>' in b.get('html',''):
-            old = False
-        if old:
+            mode = b['mode']
+            lines[mode] = []
+        elif mode and b['type']=='line':
+            lines[mode].extend(plain(b['text']).split())
+        elif mode and '</div>' in b.get('html',''):
+            if mode=='old':
+                assert lines['deep']==lines['old'], (section['id'],i)
+                lines.clear()
+            mode = None
+        if mode=='old':
             assert 'parallel' not in b and 'part' not in b, section['id']
 
 line = lambda text, **extra: {'type':'line','text':text,**extra}

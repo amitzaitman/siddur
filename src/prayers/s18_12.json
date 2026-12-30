@@ -292,8 +292,43 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">יְהֵא</span> לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא חִנָּא וְחִסְדָּא וְרַחֲמִין וְחַיִּין אֲרִיכִין וּמְזוֹנָא רְוִיחֵי וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא וְאַרְעָא",
-      "indent": 1
+      "text": "<span class=\"request\">יְהֵא</span> לְהוֹן וּלְכוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שְׁלָמָא רַבָּא",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "חִנָּא וְחִסְדָּא וְרַחֲמִין",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְחַיִּין אֲרִיכִין",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמְזוֹנָא רְוִיחֵי",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּפוּרְקָנָא",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא וְאַרְעָא",
+      "indent": 0
     },
     {
       "type": "line",

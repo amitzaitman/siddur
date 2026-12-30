@@ -37,6 +37,32 @@ with sync_playwright() as api:
         menu.click()
         assert not page.locator('.bookmark').is_visible()
         close.click()
+        # A bookmark from the former layout starts on the last word of
+        # "honor your father and mother" and continues across eight new rows.
+        if width == 390:
+            list_rows = page.locator('#s1_0 ~ .deep').nth(6).locator('.l')
+            parent = list_rows.nth(9)
+            parent.evaluate('e=>scrollBy(0,e.getBoundingClientRect().top-102)')
+            menu.click()
+            save.click()
+            close.click()
+            previous = list_rows.all_text_contents()
+            phrase = ' '.join([previous[9].split()[-1], *previous[10:18]])
+            page.evaluate('''text=>{
+                const key='siddur-bookmark-v1',data=JSON.parse(localStorage.getItem(key));
+                localStorage.setItem(key,JSON.stringify({...data,row:5,text}))
+            }''',phrase)
+            page.reload()
+            ready()
+            menu.click()
+            resume.click()
+            assert abs(parent.bounding_box()['y']-102)<2
+            menu.click()
+            edit.click()
+            assert not save.is_visible()
+            clear.click()
+            close.click()
+
         # Save well inside a prayer, then open the book again from the top.
         row = page.locator('#s8_1 + aside + .deep .l').nth(5)
         row.evaluate('e=>scrollBy(0,e.getBoundingClientRect().top-102)')

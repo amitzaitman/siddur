@@ -430,13 +430,38 @@
     },
     {
       "type": "line",
-      "text": "אֵֽלּוּ דְבָרִים שֶׁאֵין לָהֶם שִׁעוּר הַפֵּאָה",
+      "text": "אֵֽלּוּ דְבָרִים שֶׁאֵין לָהֶם שִׁעוּר",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "וְהַבִּכּוּרִים וְהָרְ֒אָיוֹן וּגְמִילוּת <em>חֲסָדִים</em> וְתַלְמוּד תּוֹרָה:",
-      "indent": 1
+      "text": "הַפֵּאָה",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְהַבִּכּוּרִים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְהָרְ֒אָיוֹן",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּגְמִילוּת <em>חֲסָדִים</em>",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְתַלְמוּד תּוֹרָה:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -453,18 +478,79 @@
     },
     {
       "type": "line",
-      "text": "וְאֵֽלּוּ הֵן כִּבּוּד אָב",
-      "indent": 1
+      "text": "וְאֵֽלּוּ הֵן",
+      "indent": 0
     },
     {
       "type": "line",
-      "text": "וָאֵם וּגְמִילוּת <em>חֲסָדִים</em> וְהַשְׁכָּמַת בֵּית הַמִּדְרָשׁ שַׁחֲרִית וְעַרְבִית וְהַכְנָסַת אוֹרְ֒חִים וּבִקּוּר חוֹלִים וְהַכְנָסַת כַּלָּה וּלְוָיַת הַמֵּת וְעִיּוּן תְּפִלָּה וַהֲבָאַת שָׁלוֹם",
-      "indent": 2
+      "text": "כִּבּוּד אָב וָאֵם",
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "בֵּין אָדָם לַחֲבֵרוֹ ובֵין אִישׁ לְאִשְׁתּוֹ וְתַלְמוּד תּוֹרָה כְּנֶֽגֶד כֻּלָּם:",
-      "indent": 2
+      "text": "וּגְמִילוּת <em>חֲסָדִים</em>",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְהַשְׁכָּמַת בֵּית הַמִּדְרָשׁ שַׁחֲרִית וְעַרְבִית",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְהַכְנָסַת אוֹרְ֒חִים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּבִקּוּר חוֹלִים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְהַכְנָסַת כַּלָּה",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּלְוָיַת הַמֵּת",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְעִיּוּן תְּפִלָּה",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וַהֲבָאַת שָׁלוֹם",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין אָדָם לַחֲבֵרוֹ",
+      "indent": 2,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "ובֵין אִישׁ לְאִשְׁתּוֹ",
+      "indent": 2,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְתַלְמוּד תּוֹרָה כְּנֶֽגֶד כֻּלָּם:",
+      "indent": 0
     },
     {
       "type": "markup",
