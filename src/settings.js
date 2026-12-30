@@ -42,6 +42,25 @@ try{const n=Number(localStorage.getItem('siddur-size'));if(n>=18&&n<=39)document
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
 // On a phone a single layout block can span many screens. Find the same
 // passage by counting letters, since line breaks differ between layouts.
+function layoutLine(line){
+ const block=line.closest('.deep,.old');
+ if(!block||block.offsetHeight)return line;
+ const other=block.matches('.deep')?block.nextElementSibling:block.previousElementSibling;
+ if(!other?.matches('.old,.deep'))return;
+ const length=el=>el.textContent.replace(/[^א-ת]/g,'').length;
+ let offset=0;
+ for(const row of block.querySelectorAll('.l')){
+  if(row===line)break;
+  offset+=length(row)
+ }
+ let target;
+ for(const row of other.querySelectorAll('.l')){
+  target=row;
+  offset-=length(row);
+  if(offset<0)break
+ }
+ return target
+}
 function phonePosition(){
  if(!getComputedStyle(document.body).getPropertyValue('--phone'))return;
  const edge=document.querySelector('header').getBoundingClientRect().bottom;
@@ -49,25 +68,9 @@ function phonePosition(){
   .find(el=>el.getBoundingClientRect().bottom>edge);
  if(!line)return;
  const top=line.getBoundingClientRect().top;
- const block=line.closest('.deep,.old');
  return ()=>{
-  let target=line;
-  if(block&&!block.offsetHeight){
-   const other=block.matches('.deep')?block.nextElementSibling:block.previousElementSibling;
-   if(!other?.matches('.old,.deep'))return;
-   const length=el=>el.textContent.replace(/[^א-ת]/g,'').length;
-   let offset=0;
-   for(const row of block.querySelectorAll('.l')){
-    if(row===line)break;
-    offset+=length(row)
-   }
-   for(const row of other.querySelectorAll('.l')){
-    target=row;
-    offset-=length(row);
-    if(offset<0)break
-   }
-  }
-  if(target.offsetHeight)scrollBy(0,target.getBoundingClientRect().top-top)
+  const target=layoutLine(line);
+  if(target?.offsetHeight)scrollBy(0,target.getBoundingClientRect().top-top)
  }
 }
 function switchDepth(){

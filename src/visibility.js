@@ -44,6 +44,7 @@ function setupVisibility(){
  }
  const shortcuts=[...document.querySelectorAll('header a[href^="#"],main a[href^="#"]')];
  const refreshSearch=setupPrayerSearch(menu,groups,x=>change([x],false));
+ const refreshBookmark=setupBookmark(menu,items);
  function render(){
   for(const x of items){
    const off=hidden.has(x.id);
@@ -64,7 +65,7 @@ function setupVisibility(){
   count.textContent=(hidden.size?hidden.size===1?'הוסתר קטע אחד':'הוסתרו '+hidden.size+' קטעים':'אין הסתרות אישיות')+(stored?'':' · השמירה זמינה רק עד לרענון');
   reset.hidden=!hidden.size;
   if(location.hash&&byId(location.hash.slice(1))?.classList.contains('userHidden'))history.replaceState(null,'',location.pathname+location.search);
-  refreshSearch();
+  refreshSearch();refreshBookmark();
   active()
  }
  function change(list,off){

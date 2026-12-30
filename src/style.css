@@ -427,3 +427,17 @@ header:has([name=textSize][value=larger]:checked)~main{--size:35px}
 header:has([name=typeface][value=keter]:checked)~main{--face:Keter;--scale:1.12;--line-base:1.3}
 header:has([name=typeface][value=shofar]:checked)~main{--face:Shofar;--scale:1.12;--line-base:1.44}
 header:has(#basicSpace:checked)~main{--leading:1.3}
+
+/* Personal reading bookmark in the order dialog. */
+.searching .bookmark{display:none}
+.bookmark{margin-top:10px;border-radius:12px;background:var(--hint);color:var(--accent)}
+.bookmark button{font:15px/1.35 Arial,sans-serif;min-height:44px;border-radius:10px}
+.bookmark button:disabled{cursor:default;color:var(--caption)}
+.bookmark .resume{display:block;width:100%;padding:11px 12px 6px;text-align:start}
+.resume bdi{font-weight:bold}
+.resume span{display:block;color:var(--caption);margin-top:3px}
+.resume:enabled span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:19px/1.5 prayer,serif}
+.bookmark [role=status]:not(:empty){padding:6px 12px;color:var(--caption);font:14px/1.4 Arial}
+.markActions,.saveMark{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px}
+.markActions button{flex:auto}
+.markActions .clearMark{color:var(--caption);font-size:14px}
