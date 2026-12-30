@@ -1,3 +1,7 @@
 Shacharit.html
 __pycache__/
 .venv/
+ios/Shacharit/Reader/
+ios/Shacharit-iPhone.zip
+xcuserdata/
+*.xcuserstate
