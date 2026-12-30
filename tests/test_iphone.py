@@ -41,6 +41,9 @@ with TemporaryDirectory() as temp, ZipFile(ios / 'Shacharit-iPhone.zip') as arch
         page.goto(book.as_uri())
         page.evaluate('document.fonts.ready.then(()=>true)')
         assert page.locator('#dateLine').inner_text() != 'לוח התפילה'
+        assert not page.locator('#basicDisplay').is_visible()
+        page.tap('.displayBtn')
+        page.tap('#options nav button')
         page.tap('header nav button')
         page.get_by_role('searchbox').fill('קריאת שמע')
         page.locator('.searchResults a').first.tap()
@@ -52,6 +55,34 @@ with TemporaryDirectory() as temp, ZipFile(ios / 'Shacharit-iPhone.zip') as arch
         for w, h in [(375, 667), (430, 932), (844, 390)]:
             page.set_viewport_size(dict(width=w, height=h))
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        # Some iPhone file viewers render local HTML with scripts disabled.
+        preview = browser.new_page(**api.devices['iPhone 14'], java_script_enabled=False)
+        preview.set_default_timeout(10000)
+        preview.route('http{,s}://**/*', reject)
+        preview.goto(book.as_uri())
+        assert preview.locator('#todayBox .basic').is_visible()
+        assert not preview.locator('.displayBtn').is_visible()
+        preview.tap('#basicDisplay summary')
+        assert preview.locator('.basicPanel').is_visible()
+        preview.tap('label:has([value=large])')
+        preview.tap('label:has([value=shofar])')
+        preview.tap('#basicSpace')
+        preview.tap('#basicNight')
+        preview.tap('#basicDisplay summary')
+        assert not preview.locator('.basicPanel').is_visible()
+        assert preview.evaluate("""()=>{
+            const s=getComputedStyle(document.querySelector('main'));
+            return parseFloat(s.fontSize)>30 && s.fontFamily.includes('Shofar') &&
+                parseFloat(s.lineHeight)>55 && s.backgroundColor==='rgb(32, 41, 60)'
+        }""")
+        preview.tap('header a[href="#s7_16"]')
+        preview.tap('#basicDisplay summary')
+        assert preview.locator('#basicNight').is_checked()
+        preview.tap('#basicDisplay summary')
+        preview.tap('header a[href="#order"]')
+        assert preview.locator('#order').is_visible()
+        preview.tap('#order nav a')
+        assert not preview.locator('#order').is_visible()
         assert not errors, errors
         browser.close()
     print('iPhone project contents and local reader in WebKit OK')

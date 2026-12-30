@@ -74,7 +74,7 @@ header .brand b,dialog nav b{font-size:18px}
 body,[data-skin]{--bar:#12393e;--sun:#efca8e;--edge:#edece5;--hint:#f6f0e3;--caption:#536766;--accent:#945522;--rule:#b98c51;--head:SiddurHeading;--mark:#e5efea;--markText:#154d47;--paper:#fffcf5;--ink:#16363c;--line:#e3d8c5}
 [data-skin="dawn"]{--bar:#263655;--sun:#ffcf8e;--paper:#fffaf1;--edge:#ede6d9;--ink:#1e2d49;--accent:#993951;--caption:#565d70;--rule:#c28e53;--hint:#f8eddf;--mark:#f6e3e4;--markText:#872d45;--head:Frank;--line:#e5d4bd}
 [data-skin="olive"]{--bar:#274539;--sun:#f8dc9c;--paper:#f9faf2;--edge:#e1e6da;--ink:#243b32;--accent:#93502c;--rule:#a78f50;--caption:#526151;--hint:#f1efdc;--mark:#dee9db;--markText:#284d36;--line:#d8decc}
-[data-skin="night"]{--bar:#161e31;--sun:#f4c98e;--paper:#20293c;--edge:#151c2b;--ink:#f7efe2;--accent:#ffcb8d;--rule:#bd925e;--caption:#c0cbdc;--hint:#2b374c;--mark:#34465d;--markText:#ffe3b8;--head:Frank;--line:#46546b;color-scheme:dark}
+[data-skin="night"],html:not(.interactive) body:has(#basicNight:checked){--bar:#161e31;--sun:#f4c98e;--paper:#20293c;--edge:#151c2b;--ink:#f7efe2;--accent:#ffcb8d;--rule:#bd925e;--caption:#c0cbdc;--hint:#2b374c;--mark:#34465d;--markText:#ffe3b8;--head:Frank;--line:#46546b;color-scheme:dark}
 body{--gold:var(--accent);color:var(--ink);background:var(--edge)}
 main{background:var(--paper);font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",var(--face),prayer,serif;line-height:1.65}
 body[data-skin=dawn] main{font-size:calc(var(--size) * 1.1);line-height:1.53}
@@ -112,7 +112,7 @@ body main .l.seal-start{margin-top:.42em}
 .deep .l.seal-end:before{display:none}
 body[data-skin="dawn"]{--name:#056763;--request:#644598;--closing:#914019}
 body[data-skin="olive"]{--name:#27578a;--request:#804264;--closing:#6e520b}
-body[data-skin="night"]{--name:#85dfd1;--request:#d6bbff;--closing:#ffaead}
+body[data-skin="night"],html:not(.interactive) body:has(#basicNight:checked){--name:#85dfd1;--request:#d6bbff;--closing:#ffaead}
 body[data-skin="original"]{--name:#24647b;--request:#73427a;--closing:#8c3241}
 body:not(.quiet) main .name{color:var(--name)}
 body:not(.quiet) main .request{color:var(--request)}
@@ -258,7 +258,7 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
   --hint:#fbefdd;--accent:#904322;--mark:#f6e9d8;--markText:#773d21;
   --caption:#536278;--ridge:#496480;--sunrise:#efaf50;--rule:#bd8a49;
  }
- body[data-skin=night]{--ridge:#9eacc9;--sunrise:#ffdc9d}
+ body[data-skin=night],html:not(.interactive) body:has(#basicNight:checked){--ridge:#9eacc9;--sunrise:#ffdc9d}
  body:not(.classic){--step:min(1.24em,5.6vw)}
  main{padding-inline:var(--gutter);overflow-wrap:anywhere}
  body>header nav,body>header section{padding-inline:max(8px,env(safe-area-inset-right),env(safe-area-inset-left))}
@@ -383,3 +383,39 @@ body[data-face=hadasim] :is(main .l.taam,#weekly .l){font-family:PersonalSiddur,
 main>:is(.deep,.old,article){contain-intrinsic-size:auto 400px}
 main>.later{content-visibility:auto}
 .settling{overflow-anchor:none}
+
+/* Local HTML previews can disable scripts. Native disclosure and form controls
+   still work there, without a server or persistent storage. */
+html:not(.interactive) :is(.displayBtn,header button[aria-controls=order],#dayPanel,#order nav button){display:none}
+html:not(.interactive) header .brand{pointer-events:none}
+html:not(.interactive) #order .chapter summary{min-height:44px}
+html:not(.interactive) #order:target{display:block;position:fixed;inset:0;margin:auto;z-index:6;overflow:auto}
+header nav>a.basic,#basicDisplay summary{
+ display:flex;align-items:center;gap:6px;font:15px Arial,sans-serif;min-height:44px;padding:0 5px;cursor:pointer
+}
+#basicDisplay{justify-self:end}
+#basicDisplay summary::-webkit-details-marker{display:none}
+#basicDisplay[open] summary{color:var(--sun)}
+#basicDisplay[open] summary:after{content:'×';font-size:20px}
+#basicDisplay[open] svg{display:none}
+.basicPanel{
+ position:absolute;top:48px;inset-inline:0;margin:auto;z-index:2;
+ width:min(100%,410px);max-height:calc(100dvh - 60px);overflow:auto;overscroll-behavior:contain;
+ padding:14px 16px;background:var(--paper);color:var(--ink);border-radius:0 0 18px 18px;
+ box-shadow:0 12px 36px #17263740;accent-color:var(--accent)
+}
+.basicPanel fieldset{border:none;padding:0;margin:0 0 12px;min-width:0}
+.basicPanel legend{font:16px SiddurHeading,Arial;margin-bottom:6px}
+.basicPanel fieldset div{display:flex;gap:6px;flex-wrap:wrap}
+.basicPanel label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}
+.basicPanel fieldset label{flex:1;justify-content:center;min-width:60px;border:1px solid var(--line);border-radius:10px}
+.basicPanel label:has(:checked){color:var(--markText)}
+.basicPanel fieldset label:has(:checked){background:var(--mark);border-color:var(--rule)}
+.basicPanel input{margin:0;width:16px;height:16px}
+.basicPanel small{margin-bottom:0}
+header:has([name=textSize][value=small]:checked)~main{--size:18px}
+header:has([name=textSize][value=large]:checked)~main{--size:29px}
+header:has([name=textSize][value=larger]:checked)~main{--size:35px}
+header:has([name=typeface][value=keter]:checked)~main{--face:Keter;--scale:1.12;--line-base:1.3}
+header:has([name=typeface][value=shofar]:checked)~main{--face:Shofar;--scale:1.12;--line-base:1.44}
+header:has(#basicSpace:checked)~main{--leading:1.3}

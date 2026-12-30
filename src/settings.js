@@ -189,6 +189,11 @@ function textFonts(){
  return Promise.allSettled([face,'prayer','Frank',...(face==='Hadasim'?['Keter']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
   .concat(document.fonts.load('700 24px SiddurHeading','א')))
 }
+// Keep native HTML controls available in file previews that do not run scripts.
+if(typeof document.getElementById('options').showModal==='function'){
+ document.documentElement.classList.add('interactive');
+ document.querySelectorAll('.basic').forEach(el=>el.remove())
+}
 setupToday();setupVisibility();
 Promise.allSettled([initFace(),textFonts()]).then(()=>{
  const target=document.getElementById(location.hash.slice(1));
