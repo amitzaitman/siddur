@@ -1,7 +1,27 @@
 {
   "id": "s3_0",
   "title": "קרבנות",
+  "leadWords": [
+    {
+      "root": "ר־ח־ץ",
+      "forms": [
+        "ורחצו",
+        "לרחצה",
+        "ירחצו"
+      ]
+    },
+    {
+      "root": "מים",
+      "forms": [
+        "מים"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״ורחצו״ חוזר לפני תיאור הכניסה לאוהל והגישה למזבח ואחריו. בשני המקרים נזכרים גם הידיים וגם הרגליים.</aside>"
+    },
     {
       "type": "markup",
       "html": "<details class=\"explain\"><summary>אמרו חכמים (מנחות קי.) מאי דכתיב…</summary>"
@@ -46,12 +66,14 @@
     {
       "type": "line",
       "text": "וְנָתַתָּ אֹתוֹ בֵּין־אֹֽהֶל מוֹעֵד וּבֵין הַמִּזְבֵּֽחַ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְנָתַתָּ שָֽׁמָּה מָֽיִם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -72,22 +94,26 @@
     {
       "type": "line",
       "text": "בְּבֹאָם אֶל־אֹֽהֶל מוֹעֵד יִרְחֲצוּ־מַֽיִם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֹא יָמֻֽתוּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "אוֹ בְגִשְׁתָּם אֶל־הַמִּזְבֵּֽחַ לְשָׁרֵת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "לְהַקְטִיר אִשֶּׁה לַיהוָֹה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"

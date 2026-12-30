@@ -23,6 +23,10 @@
   ],
   "blocks": [
     {
+      "type": "markup",
+      "html": "<aside class=\"study\">״בערב״ מול ״לבוקר״, ו״מספדי״ מול ״מחול״. הניגוד בין זמנים נהפך לניגוד בין רגשות.</aside>"
+    },
+    {
       "type": "layout",
       "mode": "deep"
     },

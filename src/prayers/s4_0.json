@@ -1,6 +1,26 @@
 {
   "id": "s4_0",
   "title": "ברייתא דר' ישמעאל",
+  "leadWords": [
+    {
+      "root": "כלל",
+      "forms": [
+        "כלל",
+        "מכלל",
+        "וכלל",
+        "בכלל",
+        "הכלל"
+      ]
+    },
+    {
+      "root": "פרט",
+      "forms": [
+        "ומפרט",
+        "ופרט",
+        "לפרט"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -28,32 +48,38 @@
     {
       "type": "line",
       "text": "מִקַּל וָחֹֽמֶר,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִגְּ֒זֵרָה שָׁוָה,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מִבִּנְיַן אָב מִכָּתוּב אֶחָד,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִבִּנְיַן אָב מִשְּׁ֒נֵי כְתוּבִים,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "מִכְּ֒לָל וּפְרָט,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִפְּ֒רָט וּכְלָל,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -73,42 +99,50 @@
     {
       "type": "line",
       "text": "כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא מִן הַכְּ֒לָל לְלַמֵּד לֹא לְלַמֵּד עַל עַצְמוֹ יָצָא",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "אֶלָּא לְלַמֵּד עַל הַכְּ֒לָל כֻּלּוֹ יָצָא,",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אֶחָד שֶׁהוּא כְעִנְיָנוֹ יָצָא לְהָקֵל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְלֹא לְהַחֲמִיר,",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אַחֵר",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "שֶׁלֹּא כְעִנְיָנוֹ יָצָא לְהָקֵל וּלְהַחֲמִיר,",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "כָּל דָּבָר שֶׁהָיָה בִּכְלָל",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְיָצָא לִדּוֹן בַּדָּבָר הֶחָדָשׁ אִי אַתָּה יָכוֹל לְהַחֲזִירוֹ לִכְלָלוֹ עַד שֶׁיַּחֲזִירֶֽנּוּ הַכָּתוּב לִכְלָלוֹ בְּפֵרוּשׁ,",
-      "indent": 2
+      "indent": 2,
+      "parallel": "inside"
     },
     {
       "type": "line",
@@ -231,7 +265,8 @@
     {
       "type": "line",
       "text": "יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",

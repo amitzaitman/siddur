@@ -1,7 +1,26 @@
 {
   "id": "s18_0",
   "title": "קוה אל ה׳",
+  "leadWords": [
+    {
+      "root": "ק־ו־ה",
+      "forms": [
+        "קוה",
+        "וקוה"
+      ]
+    },
+    {
+      "root": "אין",
+      "forms": [
+        "אין"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״קוה אל ה׳״ נאמר לפני הקריאה להתחזק ואחריה. אותה שורה היא גם פתיחה וגם סיום.</aside>"
+    },
     {
       "type": "layout",
       "mode": "deep"
@@ -16,17 +35,20 @@
     {
       "type": "line",
       "text": "קַוֵּה אֶל <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "חֲזַק וְיַאֲמֵץ לִבֶּךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "וְקַוֵּה אֶל <span class=\"name\">יְהֹוָה</span>:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -34,17 +56,20 @@
     {
       "type": "line",
       "text": "אֵין קָדוֹשׁ כַּיהֹוָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כִּי אֵין בִּלְתֶּךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "וְאֵין צוּר כֵּאלֹהֵינוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -52,12 +77,14 @@
     {
       "type": "line",
       "text": "כִּי מִי אֱלוֹהַּ מִבַּלְעֲדֵי <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִי צוּר זוּלָתִי אֱלֹהֵינוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

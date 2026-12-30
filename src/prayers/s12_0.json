@@ -2,7 +2,26 @@
   "id": "s12_0",
   "title": "קריאת התורה",
   "when": "torahReading",
+  "leadWords": [
+    {
+      "root": "קושט",
+      "forms": [
+        "קשוט"
+      ]
+    },
+    {
+      "root": "ר־ו־ם",
+      "forms": [
+        "רוממו",
+        "ונרוממה"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">ב״בריך שמיה״ שלוש אמירות הפותחות ב״אנת״ מקדימות את ״אנא״. מתיאור מעשיו של האל עובר המתפלל לדבר על עצמו.</aside>"
+    },
     {
       "type": "markup",
       "html": "<nav class=\"jump\"><a href=\"#s13_0\">ביום ללא קריאה · לאשרי</a></nav>"
@@ -31,7 +50,8 @@
     {
       "type": "line",
       "text": "אֵל אֶֽרֶךְ אַפַּֽיִם וּמָלֵא רַחֲמִים,",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -43,8 +63,9 @@
     },
     {
       "type": "line",
-      "text": "חֽוּסָה <span class=\"name\">יְהֹוָה</span> עַל־יִשְׂרָאֵל עַמֶּֽךָ וְהַצִּילֵֽנוּ מִכָּל־רָע:",
-      "indent": 0
+      "text": "<span class=\"request\">חֽוּסָה</span> <span class=\"name\">יְהֹוָה</span> עַל־יִשְׂרָאֵל עַמֶּֽךָ וְהַצִּילֵֽנוּ מִכָּל־רָע:",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "paragraph"
@@ -57,7 +78,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">סְלַח</span> נָא כְּרוֹב רַחֲמֶֽיךָ אֵל:",
-      "indent": 1
+      "indent": 1,
+      "part": "request"
     },
     {
       "type": "markup",
@@ -103,12 +125,14 @@
     {
       "type": "line",
       "text": "קוּמָה <span class=\"name\">יְהֹוָה</span> וְיָפֻֽצוּ אֹיְ֒בֶֽיךָ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְיָנֻֽסוּ מְשַׂנְאֶֽיךָ מִפָּנֶֽיךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -184,27 +208,33 @@
     {
       "type": "line",
       "text": "בְּרִיךְ שְׁמֵהּ דְּמָרֵא עָלְ֒מָא בְּרִיךְ כִּתְרָךְ וְאַתְרָךְ,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
       "text": "יְהֵא רְעוּתָךְ עִם עַמָּךְ יִשְׂרָאֵל לְעָלָם,",
-      "indent": 1
+      "indent": 1,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּפֻרְקַן יְמִינָךְ אַחֲזֵי לְעַמָּךְ בְּבֵית מַקְדְּ֒שָׁךְ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּלְ֒אַמְטוּיֵי לָנָא מִטּוּב נְהוֹרָךְ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּלְ֒קַבֵּל צְלוֹתָֽנָא בְּרַחֲמִין,",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -234,17 +264,21 @@
     {
       "type": "line",
       "text": "אַנְתְּ הוּא זָן לְכֹלָּא וּמְ֒פַרְנֵס לְכֹלָּא,",
-      "indent": 1
+      "indent": 1,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "אַנְתְּ הוּא שַׁלִּיט עַל כֹּלָּא,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אַנְתְּ הוּא דְּשַׁלִּיט עַל מַלְ֒כַיָּא וּמַלְכוּתָא דִּילָךְ הִיא,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -259,12 +293,14 @@
     {
       "type": "line",
       "text": "לָא עַל אֱנָשׁ רָחִיצְנָא,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלָא עַל בַּר אֱלָהִין סָמִיכְנָא,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -274,17 +310,20 @@
     {
       "type": "line",
       "text": "דְּהוּא אֱלָהָא קְשׁוֹט,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאוֹרַיְ֒תֵהּ קְשׁוֹט,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וּנְ֒בִיאוֹהִי קְשׁוֹט,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -299,17 +338,20 @@
     {
       "type": "line",
       "text": "יְהֵא רַעֲוָא קֳדָמָךְ דְּתִפְתַּח לִבָּאִי בְּאוֹרַיְתָא,",
-      "indent": 1
+      "indent": 1,
+      "part": "request"
     },
     {
       "type": "line",
       "text": "וְתַשְׁלִים מִשְׁאֲלִין דְּלִבָּאִי,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלִבָּא דְכָל עַמָּךְ יִשְׂרָאֵל,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -463,12 +505,15 @@
     {
       "type": "line",
       "text": "גַּדְּ֒לוּ לַיהוָֹה אִתִּי",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּנְ֒רוֹמְ֒מָה שְׁמוֹ יַחְדָּו:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -512,22 +557,27 @@
     {
       "type": "line",
       "text": "לְךָ <span class=\"name\">יְהֹוָה</span> הַגְּ֒דֻלָּה וְהַגְּ֒בוּרָה וְהַתִּפְאֶֽרֶת וְהַנֵּֽצַח וְהַהוֹד",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כִּי כֹל בַּשָּׁמַֽיִם וּבָאָֽרֶץ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "לְךָ <span class=\"name\">יְהֹוָה</span> הַמַּמְלָכָה",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -615,32 +665,38 @@
     {
       "type": "line",
       "text": "אָב הָרַחֲמִים הוּא יְרַחֵם עַם עֲמוּסִים,",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
-      "text": "וְיִזְכֹּר בְּרִית אֵיתָנִים,",
-      "indent": 1
+      "text": "<span class=\"request\">וְיִזְכֹּר</span> בְּרִית אֵיתָנִים,",
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וְיַצִּיל נַפְ֒שׁוֹתֵֽינוּ מִן הַשָּׁעוֹת הָרָעוֹת,",
-      "indent": 1
+      "text": "<span class=\"request\">וְיַצִּיל</span> נַפְ֒שׁוֹתֵֽינוּ מִן הַשָּׁעוֹת הָרָעוֹת,",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
-      "text": "וְיִגְעַר בְּיֵֽצֶר הָרָע מִן הַנְּ֒שׂוּאִים,",
-      "indent": 1
+      "text": "<span class=\"request\">וְיִגְעַר</span> בְּיֵֽצֶר הָרָע מִן הַנְּ֒שׂוּאִים,",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
-      "text": "וְיָחוֹן אוֹתָֽנוּ לִפְ֒לֵטַת עוֹלָמִים,",
-      "indent": 1
+      "text": "<span class=\"request\">וְיָחוֹן</span> אוֹתָֽנוּ לִפְ֒לֵטַת עוֹלָמִים,",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
-      "text": "וִימַלֵּא מִשְׁאֲלוֹתֵֽינוּ בְּמִדָּה טוֹבָה יְשׁוּעָה וְרַחֲמִים:",
-      "indent": 1
+      "text": "<span class=\"request\">וִימַלֵּא</span> מִשְׁאֲלוֹתֵֽינוּ בְּמִדָּה טוֹבָה יְשׁוּעָה וְרַחֲמִים:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -668,7 +724,7 @@
     },
     {
       "type": "line",
-      "text": "עָלֵֽינוּ בִּזְ֒מַן קָרוֹב וְיָחוֹן פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן וְנֹאמַר אָמֵן,",
+      "text": "עָלֵֽינוּ בִּזְ֒מַן קָרוֹב <span class=\"request\">וְיָחוֹן</span> פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן וְנֹאמַר אָמֵן,",
       "indent": 1
     },
     {
@@ -708,7 +764,7 @@
     },
     {
       "type": "line",
-      "text": "וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵֽינוּ בִּזְ֒מַן קָרוֹב וְיָחוֹן פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן וְנֹאמַר אָמֵן,",
+      "text": "וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵֽינוּ בִּזְ֒מַן קָרוֹב <span class=\"request\">וְיָחוֹן</span> פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן וְנֹאמַר אָמֵן,",
       "indent": 0
     },
     {

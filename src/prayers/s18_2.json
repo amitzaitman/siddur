@@ -1,7 +1,25 @@
 {
   "id": "s18_2",
   "title": "פיטום הקטורת",
+  "leadWords": [
+    {
+      "root": "דק",
+      "forms": [
+        "הדק"
+      ]
+    },
+    {
+      "root": "ש־ל־ם",
+      "forms": [
+        "שלום"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״הליכות״ נקראת כאן גם ״הלכות״, ו״בניך״ גם ״בוניך״. בשתי הדרשות שינוי בתנועות יוצר קריאה נוספת.</aside>"
+    },
     {
       "type": "layout",
       "mode": "deep"
@@ -16,12 +34,14 @@
     {
       "type": "line",
       "text": "פִּטּוּם הַקְּ֒טֺרֶת הַצֳּרִי וְהַצִּפֹּרֶן הַחֶלְ֒בְּנָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְהַלְּבוֹנָה מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנָה.",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -29,12 +49,14 @@
     {
       "type": "line",
       "text": "מוֹר וּקְ֒צִיעָה שִׁבֹּלֶת נֵרְדְּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְכַרְכֹּם מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה.",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -98,12 +120,14 @@
     {
       "type": "line",
       "text": "וְאִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאִם חִסַּר אַחַת מִכָּל סַמָּנֶיהָ חַיָּב מִיתָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -351,12 +375,14 @@
     {
       "type": "line",
       "text": "אִם כְּמִדָּתָהּ כְּשֵׁרָה לַחֲצָאִין",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאִם חִסַּר אַחַת מִכָּל סַמָּנֶֽיהָ חַיָּב מִיתָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -484,12 +510,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> צְבָאוֹת עִמָּֽנוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מִשְׂגַּב־לָֽנוּ <em>אֱלֹהֵי</em> יַעֲקֹב סֶֽלָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -497,12 +525,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> צְבָאוֹת",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "<em>אַשְׁרֵי</em> אָדָם בֹּטֵֽחַ בָּךְ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -510,12 +540,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִֽׁיעָה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "markup",
@@ -593,8 +625,9 @@
     },
     {
       "type": "line",
-      "text": "וְעָרְ֒בָה לַיהוָֹה מִנְחַת יְהוּדָה",
-      "indent": 0
+      "text": "<span class=\"request\">וְעָרְ֒בָה</span> לַיהוָֹה מִנְחַת יְהוּדָה",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -626,7 +659,7 @@
     },
     {
       "type": "line",
-      "text": "וְעָרְ֒בָה לַיהוָֹה מִנְחַת יְהוּדָה וִירוּשָׁלָֽםִ כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמֹנִיּוֹת:",
+      "text": "<span class=\"request\">וְעָרְ֒בָה</span> לַיהוָֹה מִנְחַת יְהוּדָה וִירוּשָׁלָֽםִ כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמֹנִיּוֹת:",
       "indent": 0
     },
     {
@@ -729,12 +762,14 @@
     {
       "type": "line",
       "text": "שָׁלוֹם רָב לְאֹהֲבֵי תוֹרָתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאֵין לָֽמוֹ מִכְשׁוֹל:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -747,7 +782,8 @@
     {
       "type": "line",
       "text": "לְמַֽעַן אַחַי וְרֵעָי אֲדַבְּרָה נָא שָׁלוֹם בָּךְ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "paragraph"
@@ -755,12 +791,14 @@
     {
       "type": "line",
       "text": "לְמַֽעַן בֵּית <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אֲבַקְ֒שָׁה טוֹב לָךְ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -768,12 +806,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> עֹז לְעַמּוֹ יִתֵּן",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> יְבָרֵךְ אֶת עַמּוֹ בַשָּׁלוֹם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

@@ -1,6 +1,8 @@
 // Store a position within a prayer, independent of the date, font and screen size.
 function setupBookmark(menu,items){
  const key='siddur-bookmark-v1',selector='.l,h2,h3';
+ // Exclude new study notes from the block numbers stored by earlier editions.
+ const blocks=item=>item.nodes?.filter(node=>!node.matches('aside.study'));
  const panel=document.createElement('div');
  panel.className='bookmark';
  panel.innerHTML=`
@@ -28,15 +30,23 @@ function setupBookmark(menu,items){
   while(block.parentElement!==book)block=block.parentElement;
   const item=items.find(x=>x.nodes?.includes(block));
   if(!item)return;
-  return {id:item.id,block:item.nodes.indexOf(block),row:block===line?-1:[...block.querySelectorAll(selector)].indexOf(line),
+  return {id:item.id,block:blocks(item).indexOf(block),row:block===line?-1:[...block.querySelectorAll(selector)].indexOf(line),
    text:line.textContent.trim(),portion:block===weekly?portion.value:null}
  }
  function destination(item){
-  const block=item.nodes?.[mark.block];
+  const block=blocks(item)?.[mark.block];
   if(!block||!item.h.offsetHeight||block.closest('.omitted,.userHidden'))return;
   if(block===weekly&&mark.portion!==portion.value)return;
   const line=mark.row===-1?block:block.querySelectorAll(selector)[mark.row];
-  if(!line||line.textContent.trim()!==mark.text||line.closest('.omitted,.userHidden'))return;
+  if(!line||line.closest('.omitted,.userHidden'))return;
+  if(line.textContent.trim()!==mark.text){
+   // Some phrases moved across a line break. Accept the old wording only
+   // within this row and its immediate neighbors in the same passage.
+   if(mark.row<0||!mark.text||typeof mark.text!=='string')return;
+   const rows=[...block.querySelectorAll(selector)];
+   const nearby=rows.slice(Math.max(0,mark.row-1),mark.row+2).map(e=>e.textContent.trim()).join(' ');
+   if(!nearby.includes(mark.text))return
+  }
   const target=layoutLine(line);
   if(target?.offsetHeight)return target
  }

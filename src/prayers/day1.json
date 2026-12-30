@@ -9,7 +9,25 @@
       "text": "בראשון בשבת:"
     }
   ],
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "מלך"
+      ]
+    },
+    {
+      "root": "כבוד",
+      "forms": [
+        "הכבוד"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">תחילה שואלים מי יעלה ומי יקום במקום הקודש. כשהשערים נפתחים השאלה היא מיהו מלך הכבוד.</aside>"
+    },
     {
       "type": "markup",
       "html": "<article>"
@@ -45,12 +63,14 @@
     {
       "type": "line",
       "text": "לַיהוָֹה הָאָֽרֶץ וּמְ֒לוֹאָהּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "תֵּבֵל וְיֽשְׁ֒בֵי בָהּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -58,12 +78,14 @@
     {
       "type": "line",
       "text": "כִּי הוּא עַל יַמִּים יְסָדָהּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל נְהָרוֹת יְכוֹנְ֒נֶֽהָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -71,12 +93,14 @@
     {
       "type": "line",
       "text": "מִי יַעֲלֶה בְהַר <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִי יָקוּם בִּמְ֒קוֹם קָדְשׁוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -89,12 +113,14 @@
     {
       "type": "line",
       "text": "אֲשֶׁר לֺא נָשָׂא לַשָּׁוְא נַפְשִׁי",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֺא נִשְׁבַּע לְמִרְמָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -102,12 +128,14 @@
     {
       "type": "line",
       "text": "יִשָּׂא בְרָכָה מֵאֵת <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּצְ֒דָקָה מֵאֱלֺהֵי יִשְׁעוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -123,12 +151,14 @@
     {
       "type": "line",
       "text": "שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְהִנָּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -146,12 +176,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> עִזּוּז וְגִבּוֹר",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> גִּבּוֹר מִלְחָמָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -182,12 +214,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> צְבָאוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

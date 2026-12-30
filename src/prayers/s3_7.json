@@ -1,7 +1,28 @@
 {
   "id": "s3_7",
   "title": "פרשת התמיד",
+  "leadWords": [
+    {
+      "root": "כבש",
+      "forms": [
+        "הכבש",
+        "לכבש",
+        "כבשים"
+      ]
+    },
+    {
+      "root": "תמיד",
+      "forms": [
+        "התמיד",
+        "תמיד"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">הכבש האחד מול הכבש השני, הבוקר מול בין הערביים. המילה ״תמיד״ מחברת את שני הזמנים לעבודת יום אחת.</aside>"
+    },
     {
       "type": "layout",
       "mode": "deep"
@@ -75,17 +96,20 @@
     {
       "type": "line",
       "text": "אֶת־הַכֶּֽבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּֽקֶר",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאֵת הַכֶּֽבֶשׂ הַשֵּׁנִי",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "תַּעֲשֶׂה בֵּין הָעַרְבָּֽיִם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -305,7 +329,8 @@
     {
       "type": "line",
       "text": "יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ,",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -314,7 +339,7 @@
     },
     {
       "type": "line",
-      "text": "שֶׁתְּ֒הֵא אֲמִירָה זוּ,",
+      "text": "<span class=\"request\">שֶׁתְּ֒הֵא</span> אֲמִירָה זוּ,",
       "indent": 1
     },
     {

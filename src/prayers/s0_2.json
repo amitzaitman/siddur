@@ -1,6 +1,22 @@
 {
   "id": "s0_2",
   "title": "אלהי נשמה",
+  "leadWords": [
+    {
+      "root": "נשמה",
+      "forms": [
+        "נשמה",
+        "נשמות"
+      ]
+    },
+    {
+      "root": "ח־ז־ר",
+      "forms": [
+        "ולהחזירה",
+        "המחזיר"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,41 +36,47 @@
     {
       "type": "line",
       "text": "אֱלֹהַי,",
-      "indent": 0
+      "indent": 0,
+      "part": "opening"
     },
     {
       "type": "line",
       "text": "נְשָׁמָה שֶׁנָּתַֽתָּ בִּי טְהוֹרָה הִיא",
-      "indent": 1
+      "indent": 1,
+      "part": "praise"
     },
     {
       "type": "line",
       "text": "אַתָּה בְרָאתָהּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "אַתָּה יְצַרְתָּהּ",
-      "indent": 2
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אַתָּה נְפַחְתָּהּ בִּי",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה מְשַׁמְּ֒רָהּ בְּקִרְבִּי",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְאַתָּה עָתִיד לִטְּ֒לָהּ מִמֶּֽנִּי",
       "indent": 2
     },
     {
       "type": "line",
-      "text": "וְאַתָּה מְשַׁמְּ֒רָהּ בְּקִרְבִּי וְאַתָּה",
-      "indent": 2
-    },
-    {
-      "type": "line",
-      "text": "עָתִיד לִטְּ֒לָהּ מִמֶּֽנִּי וּלְהַחֲזִירָהּ",
-      "indent": 2
-    },
-    {
-      "type": "line",
-      "text": "בִּי לֶעָתִיד לָבֹא,",
+      "text": "וּלְהַחֲזִירָהּ בִּי לֶעָתִיד לָבֹא,",
       "indent": 2
     },
     {
@@ -65,16 +87,17 @@
     {
       "type": "line",
       "text": "מוֹדֶה אֲנִי לְפָנֶֽיךָ",
-      "indent": 1
+      "indent": 1,
+      "part": "thanks"
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> <em>אֱלֹהַי</em> <em>וֵאלֹהֵי</em> אֲבוֹתַי רִבּוֹן",
+      "text": "<span class=\"name\">יְהֹוָה</span> <em>אֱלֹהַי</em> <em>וֵאלֹהֵי</em> אֲבוֹתַי",
       "indent": 2
     },
     {
       "type": "line",
-      "text": "כָּל הַמַּעֲשִׂים אֲדוֹן כָּל הַנְּ֒שָׁמוֹת:",
+      "text": "רִבּוֹן כָּל הַמַּעֲשִׂים אֲדוֹן כָּל הַנְּ֒שָׁמוֹת:",
       "indent": 2
     },
     {
@@ -84,7 +107,8 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "part": "seal"
     },
     {
       "type": "line",

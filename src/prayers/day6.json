@@ -9,7 +9,26 @@
       "text": "בשישי בשבת:"
     }
   ],
+  "leadWords": [
+    {
+      "root": "נ־ש־א",
+      "forms": [
+        "נשאו",
+        "ישאו"
+      ]
+    },
+    {
+      "root": "נהר",
+      "forms": [
+        "נהרות"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">שלוש פעמים נזכרים הנהרות. אחרי ״נשאו״ ו״נשאו״ בא ״ישאו״, והקול מתגבר עד ״אדיר במרום״.</aside>"
+    },
     {
       "type": "markup",
       "html": "<article>"
@@ -40,12 +59,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> מָלָךְ גֵּאוּת לָבֵשׁ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "לָבֵשׁ <span class=\"name\">יְהֹוָה</span> עֹז הִתְאַזָּר",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -76,17 +97,20 @@
     {
       "type": "line",
       "text": "נָשְׂ֒אוּ נְהָרוֹת <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "נָשְׂ֒אוּ נְהָרוֹת קוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "יִשְׂ֒אוּ נְהָרוֹת דָּכְיָם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -94,17 +118,20 @@
     {
       "type": "line",
       "text": "מִקֹּלוֹת מַֽיִם רַבִּים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "אַדִּירִים מִשְׁבְּ֒רֵי יָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אַדִּיר בַּמָּרוֹם <span class=\"name\">יְהֹוָה</span>:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"

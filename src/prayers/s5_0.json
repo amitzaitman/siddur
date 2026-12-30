@@ -27,6 +27,10 @@
   "blocks": [
     {
       "type": "markup",
+      "html": "<aside class=\"study\">״הודו״ פותח פנייה לרבים. ״הודיעו״, ״שירו״ ו״ספרו״ מפרטים איך להפוך את ההודיה לסיפור הנשמע גם מחוץ לקהל.</aside>"
+    },
+    {
+      "type": "markup",
       "html": "<details class=\"explain\"><summary>דרש ר' שמלאי לעולם יסדר אדם…</summary>"
     },
     {

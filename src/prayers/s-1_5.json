@@ -1,6 +1,21 @@
 {
   "id": "s-1_5",
   "title": "אדון עולם",
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "מלך",
+        "ימלך"
+      ]
+    },
+    {
+      "root": "רוחי",
+      "forms": [
+        "רוחי"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -12,7 +27,8 @@
     {
       "type": "line",
       "text": "אֲדוֹן עוֹלָם אֲשֶׁר מָלַךְ,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -62,13 +78,15 @@
     },
     {
       "type": "line",
-      "text": "וְהוּא הָיָה וְהוּא הֹוֶה,",
-      "indent": 0
+      "text": "<em>וְהוּא</em> הָיָה <em>וְהוּא</em> הֹוֶה,",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וְהוּא יִהְיֶה בְּתִפְאָרָה:",
-      "indent": 1
+      "text": "<em>וְהוּא</em> יִהְיֶה בְּתִפְאָרָה:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -79,7 +97,7 @@
     },
     {
       "type": "line",
-      "text": "וְהוּא אֶחָד וְאֵין שֵׁנִי,",
+      "text": "<em>וְהוּא</em> אֶחָד וְאֵין שֵׁנִי,",
       "indent": 0
     },
     {
@@ -113,13 +131,16 @@
     },
     {
       "type": "line",
-      "text": "וְהוּא אֵלִי וְחַי גּוֹאֲלִי,",
-      "indent": 0
+      "text": "<em>וְהוּא</em> אֵלִי וְחַי גּוֹאֲלִי,",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְצוּר חֶבְלִי בְּעֵת צָרָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -130,13 +151,15 @@
     },
     {
       "type": "line",
-      "text": "וְהוּא נִסִּי וּמָנוֹס לִי,",
-      "indent": 0
+      "text": "<em>וְהוּא</em> נִסִּי וּמָנוֹס לִי,",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מְנָת כּוֹסִי בְּיוֹם אֶקְרָא:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -148,7 +171,8 @@
     {
       "type": "line",
       "text": "בְּיָדוֹ אַפְקִיד רוּחִי,",
-      "indent": 0
+      "indent": 0,
+      "part": "summary"
     },
     {
       "type": "line",

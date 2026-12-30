@@ -2,7 +2,27 @@
   "id": "kohanim",
   "title": "ברכת כהנים",
   "level": 3,
+  "leadWords": [
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "ברכנו",
+        "בברכה",
+        "יברכך"
+      ]
+    },
+    {
+      "root": "פנים",
+      "forms": [
+        "פניו"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">שלוש הברכות בנות שלוש, חמש ושבע מילים. בכל אחת מהן שם ה׳ הוא המילה השנייה, והמילה החותמת את הברכה השלישית היא ״שלום״.</aside>"
+    },
     {
       "type": "note",
       "text": "שליח ציבור:"
@@ -17,7 +37,8 @@
     {
       "type": "line",
       "text": "אֱלֹהֵֽינוּ <em>וֵאלֹהֵי</em> אֲבוֹתֵֽינוּ <span class=\"request\">בָּרְ֒כֵֽנוּ</span> בַבְּ֒רָכָה הַמְּ֒שֻׁלֶּֽשֶׁת בַּתּוֹרָה הַכְּ֒תוּבָה עַל יְדֵי משֶׁה עַבְדֶּֽךָ,",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -74,12 +95,14 @@
     {
       "type": "line",
       "text": "יִשָּׂא <span class=\"name\">יְהֹוָה</span> פָּנָיו אֵלֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְיָשֵׂם לְךָ שָׁלוֹם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

@@ -1,7 +1,26 @@
 {
   "id": "s-1_17",
   "title": "יגדל",
+  "leadWords": [
+    {
+      "root": "אין",
+      "forms": [
+        "אין",
+        "ואין"
+      ]
+    },
+    {
+      "root": "דבר",
+      "forms": [
+        "דבר"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">ארבעת הבתים הראשונים מגדירים גם בדרך השלילה. ״אין״ חוזר כשמדובר בזמן, בדמיון ובגוף.</aside>"
+    },
     {
       "type": "markup",
       "html": "<article>"
@@ -12,7 +31,8 @@
     {
       "type": "line",
       "text": "יִגְדַּל אֱלֹהִים חַי וְיִשְׁתַּבַּח,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -216,12 +236,15 @@
     {
       "type": "line",
       "text": "לֹא יַחֲלִיף הָאֵל",
-      "indent": 0
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֹא יָמִיר דָּתוֹ,",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -271,7 +294,8 @@
     {
       "type": "line",
       "text": "צוֹפֶה וְיוֹדֵֽעַ סְתָרֵֽינוּ,",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -296,12 +320,14 @@
     {
       "type": "line",
       "text": "גּוֹמֵל לְאִישׁ חֶֽסֶד כְּמִפְעָלוֹ,",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "נוֹתֵן לְרָשָׁע רָע כְּרִשְׁעָתוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

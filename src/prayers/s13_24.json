@@ -8,7 +8,25 @@
       "text": "בשני ובחמישי ושאר ימים שמוציאין ספר תורה אומרים יהללו כשמחזירים הס\"ת למקומו. ואומר החזן:"
     }
   ],
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "מלך"
+      ]
+    },
+    {
+      "root": "כבוד",
+      "forms": [
+        "הכבוד"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״קומה״ נאמר בהוצאת הספר וגם בהחזרתו. בתחילה האויבים נפוצים, ובסיום התנועה היא אל המנוחה.</aside>"
+    },
     {
       "type": "markup",
       "html": "<nav class=\"jump\"><a href=\"#s14_0\">המשך לבית יעקב</a></nav>"
@@ -113,12 +131,14 @@
     {
       "type": "line",
       "text": "לַיהוָֹה הָאָֽרֶץ וּמְ֒לוֹאָהּ",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "תֵּבֵל וְיֽשְׁ֒בֵי בָהּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -126,12 +146,14 @@
     {
       "type": "line",
       "text": "כִּי־הוּא עַל־יַמִּים יְסָדָהּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל־נְהָרוֹת יְכוֹנְ֒נֶֽהָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -139,12 +161,14 @@
     {
       "type": "line",
       "text": "מִי־יַעֲלֶה בְהַר־<span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִי יָקוּם בִּמְ֒קוֹם קָדְשׁוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -157,12 +181,14 @@
     {
       "type": "line",
       "text": "אֲשֶׁר לֺא־נָשָׂא לַשָּׁוְא נַפְשִׁי",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֺא נִשְׁבַּע לְמִרְמָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -170,12 +196,14 @@
     {
       "type": "line",
       "text": "יִשָּׂא בְרָכָה מֵאֵת <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּצְ֒דָקָה מֵאֱלֺהֵי יִשְׁעוֹ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -191,12 +219,14 @@
     {
       "type": "line",
       "text": "שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְהִנָּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
@@ -214,12 +244,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> עִזּוּז וְגִבּוֹר",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> גִּבּוֹר מִלְחָמָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -250,12 +282,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> צְבָאוֹת",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -375,7 +409,7 @@
     },
     {
       "type": "line",
-      "text": "שׁוּבָה <span class=\"name\">יְהֹוָה</span> רִבְ֒בוֹת אַלְ֒פֵי יִשְׂרָאֵל:",
+      "text": "<span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> רִבְ֒בוֹת אַלְ֒פֵי יִשְׂרָאֵל:",
       "indent": 1
     },
     {
@@ -383,7 +417,7 @@
     },
     {
       "type": "line",
-      "text": "קוּמָה <span class=\"name\">יְהֹוָה</span> לִמְ֒נוּחָתֶֽךָ",
+      "text": "<span class=\"request\">קוּמָה</span> <span class=\"name\">יְהֹוָה</span> לִמְ֒נוּחָתֶֽךָ",
       "indent": 0
     },
     {
@@ -397,12 +431,14 @@
     {
       "type": "line",
       "text": "כֹּהֲנֶֽיךָ יִלְבְּ֒שׁוּ צֶֽדֶק",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וַחֲסִידֶֽיךָ יְרַנֵּֽנוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -439,19 +475,21 @@
     {
       "type": "line",
       "text": "דְּרָכֶֽיהָ דַּרְ֒כֵי נֹֽעַם",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְכָל נְתִיבוֹתֶֽיהָ שָׁלוֹם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">הֲשִׁיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֵלֶֽיךָ וְנָשׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם:",
+      "text": "<span class=\"request\">הֲשִׁיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֵלֶֽיךָ וְנָשׁוּבָה <span class=\"request\">חַדֵּשׁ</span> יָמֵֽינוּ כְּקֶֽדֶם:",
       "indent": 0
     },
     {
@@ -471,7 +509,7 @@
     },
     {
       "type": "line",
-      "text": "וּבְ֒נֻחֹה יֹאמַר שׁוּבָה <span class=\"name\">יְהֹוָה</span> רִבְ֒בוֹת אַלְ֒פֵי יִשְׂרָאֵל:",
+      "text": "וּבְ֒נֻחֹה יֹאמַר <span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> רִבְ֒בוֹת אַלְ֒פֵי יִשְׂרָאֵל:",
       "indent": 0
     },
     {
@@ -479,7 +517,7 @@
     },
     {
       "type": "line",
-      "text": "קוּמָה <span class=\"name\">יְהֹוָה</span> לִמְ֒נוּחָתֶֽךָ אַתָּה וַאֲרוֹן עֻזֶּֽךָ:",
+      "text": "<span class=\"request\">קוּמָה</span> <span class=\"name\">יְהֹוָה</span> לִמְ֒נוּחָתֶֽךָ אַתָּה וַאֲרוֹן עֻזֶּֽךָ:",
       "indent": 0
     },
     {
@@ -527,7 +565,7 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">הֲשִׁיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֵלֶֽיךָ וְנָשׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם:",
+      "text": "<span class=\"request\">הֲשִׁיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֵלֶֽיךָ וְנָשׁוּבָה <span class=\"request\">חַדֵּשׁ</span> יָמֵֽינוּ כְּקֶֽדֶם:",
       "indent": 0
     },
     {

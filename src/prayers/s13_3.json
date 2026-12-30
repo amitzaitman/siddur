@@ -16,7 +16,27 @@
       "html": "</details>"
     }
   ],
+  "leadWords": [
+    {
+      "root": "י־ש־ע",
+      "forms": [
+        "הושיע",
+        "ישע",
+        "הושיעה"
+      ]
+    },
+    {
+      "root": "מ־ל־א",
+      "forms": [
+        "ימלא"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״יענך״ פותח את הבקשה למען היחיד. ״יעננו״ שבסוף מצרף אליה את הציבור כולו.</aside>"
+    },
     {
       "type": "layout",
       "mode": "deep"
@@ -38,26 +58,30 @@
     },
     {
       "type": "line",
-      "text": "יַעַנְ֒ךָ <span class=\"name\">יְהֹוָה</span> בְּיוֹם צָרָה",
-      "indent": 0
+      "text": "<span class=\"request\">יַעַנְ֒ךָ</span> <span class=\"name\">יְהֹוָה</span> בְּיוֹם צָרָה",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "יְשַׂגֶּבְ֒ךָ שֵׁם <em>אֱלֺהֵי</em> יַעֲקֹב:",
-      "indent": 1
+      "text": "<span class=\"request\">יְשַׂגֶּבְ֒ךָ</span> שֵׁם <em>אֱלֺהֵי</em> יַעֲקֹב:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "יִשְׁלַח עֶזְרְךָ מִקֹּֽדֶשׁ",
-      "indent": 0
+      "text": "<span class=\"request\">יִשְׁלַח</span> עֶזְרְךָ מִקֹּֽדֶשׁ",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וּמִצִּיּוֹן יִסְעָדֶֽךָּ:",
-      "indent": 1
+      "text": "וּמִצִּיּוֹן <span class=\"request\">יִסְעָדֶֽךָּ</span>:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -72,13 +96,15 @@
     },
     {
       "type": "line",
-      "text": "יִתֶּן לְךָ כִלְ֒בָבֶֽךָ",
-      "indent": 0
+      "text": "<span class=\"request\">יִתֶּן</span> לְךָ כִלְ֒בָבֶֽךָ",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וְכָל עֲצָתְ֒ךָ יְמַלֵּא:",
-      "indent": 1
+      "text": "וְכָל עֲצָתְ֒ךָ <span class=\"request\">יְמַלֵּא</span>:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -90,7 +116,7 @@
     },
     {
       "type": "line",
-      "text": "יְמַלֵּא <span class=\"name\">יְהֹוָה</span> כָּל מִשְׁאֲלוֹתֶֽיךָ:",
+      "text": "<span class=\"request\">יְמַלֵּא</span> <span class=\"name\">יְהֹוָה</span> כָּל מִשְׁאֲלוֹתֶֽיךָ:",
       "indent": 1
     },
     {
@@ -107,17 +133,20 @@
     {
       "type": "line",
       "text": "אֵֽלֶּה בָרֶֽכֶב וְאֵֽלֶּה בַסּוּסִים",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וַאֲנַֽחְנוּ בְּשֵׁם <span class=\"name\">יְהֹוָה</span>",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "אֱלֺהֵֽינוּ נַזְכִּיר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"
@@ -125,25 +154,29 @@
     {
       "type": "line",
       "text": "הֵֽמָּה כָּרְ֒עוּ וְנָפָֽלוּ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וַאֲנַֽחְנוּ קַֽמְנוּ וַנִּתְעוֹדָד:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִׁיעָה",
-      "indent": 0
+      "text": "<span class=\"name\">יְהֹוָה</span> <span class=\"request\">הוֹשִׁיעָה</span>",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -170,7 +203,7 @@
     },
     {
       "type": "line",
-      "text": "יַעַנְ֒ךָ <span class=\"name\">יְהֹוָה</span> בְּיוֹם צָרָה יְשַׂגֶּבְ֒ךָ שֵׁם <em>אֱלֺהֵי</em> יַעֲקֹב:",
+      "text": "<span class=\"request\">יַעַנְ֒ךָ</span> <span class=\"name\">יְהֹוָה</span> בְּיוֹם צָרָה <span class=\"request\">יְשַׂגֶּבְ֒ךָ</span> שֵׁם <em>אֱלֺהֵי</em> יַעֲקֹב:",
       "indent": 0
     },
     {
@@ -178,7 +211,7 @@
     },
     {
       "type": "line",
-      "text": "יִשְׁלַח עֶזְרְךָ מִקֹּֽדֶשׁ וּמִצִּיּוֹן יִסְעָדֶֽךָּ:",
+      "text": "<span class=\"request\">יִשְׁלַח</span> עֶזְרְךָ מִקֹּֽדֶשׁ וּמִצִּיּוֹן <span class=\"request\">יִסְעָדֶֽךָּ</span>:",
       "indent": 0
     },
     {
@@ -194,7 +227,7 @@
     },
     {
       "type": "line",
-      "text": "יִתֶּן לְךָ כִלְ֒בָבֶֽךָ וְכָל עֲצָתְ֒ךָ יְמַלֵּא:",
+      "text": "<span class=\"request\">יִתֶּן</span> לְךָ כִלְ֒בָבֶֽךָ וְכָל עֲצָתְ֒ךָ <span class=\"request\">יְמַלֵּא</span>:",
       "indent": 0
     },
     {
@@ -202,7 +235,7 @@
     },
     {
       "type": "line",
-      "text": "נְרַנְּ֒נָה בִּישׁוּעָתֶֽךָ וּבְ֒שֵׁם אֱלֺהֵֽינוּ נִדְגֹּל יְמַלֵּא <span class=\"name\">יְהֹוָה</span> כָּל מִשְׁאֲלוֹתֶֽיךָ:",
+      "text": "נְרַנְּ֒נָה בִּישׁוּעָתֶֽךָ וּבְ֒שֵׁם אֱלֺהֵֽינוּ נִדְגֹּל <span class=\"request\">יְמַלֵּא</span> <span class=\"name\">יְהֹוָה</span> כָּל מִשְׁאֲלוֹתֶֽיךָ:",
       "indent": 0
     },
     {
@@ -234,7 +267,7 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"name\">יְהֹוָה</span> הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:",
+      "text": "<span class=\"name\">יְהֹוָה</span> <span class=\"request\">הוֹשִׁיעָה</span> הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:",
       "indent": 0
     },
     {

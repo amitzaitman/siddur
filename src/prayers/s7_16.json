@@ -1,7 +1,20 @@
 {
   "id": "s7_16",
   "title": "קריאת שמע",
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "מלך",
+        "מלכותו"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">אחרי הפנייה ״שמע ישראל״ באות שתי צלעות הפותחות בשם ה׳. הראשונה מסתיימת ב״אלהינו״ והשנייה ב״אחד״.</aside>"
+    },
     {
       "type": "markup",
       "html": "<details class=\"explain\"><summary>ואומר שמע ישראל. ונהגו לאומרו בקול…</summary>"
@@ -44,13 +57,15 @@
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָ֥ה</span> אֱלֹהֵ֖ינוּ",
       "indent": 1,
-      "cantillated": true
+      "cantillated": true,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָ֥ה</span> ׀ אֶחָֽד:",
       "indent": 1,
-      "cantillated": true
+      "cantillated": true,
+      "parallel": "next"
     },
     {
       "type": "note",

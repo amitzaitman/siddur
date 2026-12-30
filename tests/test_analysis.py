@@ -8,16 +8,42 @@ sys.path.insert(0,str(root))
 import build
 
 plain = lambda html: re.sub(r'<[^>]+>','',html)
-analysed = [s for s in build.load_sections() if s.get('leadWords')]
-assert len(analysed) == 40
+sections = build.load_sections()
+analysed = [s for s in sections if any(b['type']=='line' for b in s['blocks'])]
+# The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
+assert {s['id'] for s in sections if s not in analysed} == {'s15_0'}
+assert {s['id'] for s in analysed if not s.get('leadWords')} == {'s8_0'}
+readings = [b for s in sections for b in s['blocks'] if b.get('html','').startswith('<template ')]
+assert len(readings)==56 and all(b.get('leadWords') for b in readings)
 for section in analysed:
     # The analysis only adds classes and spans: the words stay exactly as written.
     assert ''.join(map(plain,map(build.render,build.analyse(section)))) == ''.join(map(plain,map(build.render,section['blocks']))), section['id']
     parts = [b['part'] for b in section['blocks'] if 'part' in b]
-    assert not parts or 'seal' in parts, section['id']
+    assert parts or section.get('leadWords') or any('parallel' in b for b in section['blocks']), section['id']
+    if any(b.get('role')=='closing' for b in section['blocks']):
+        assert 'seal' in parts, section['id']
+    if not section['id'].startswith('s8_'):
+        assert any('<aside' in b.get('html','') for b in section['blocks']), section['id']
+    old = False
+    for b in section['blocks']:
+        if b['type']=='layout':
+            old = b['mode']=='old'
+        elif '</div>' in b.get('html',''):
+            old = False
+        if old:
+            assert 'parallel' not in b and 'part' not in b, section['id']
 
 line = lambda text, **extra: {'type':'line','text':text,**extra}
-for bad in ({'blocks':[line('א',part='other')]}, {'blocks':[line('א',parallel='next')]},
+# A reader can swap passages without borrowing motifs from the surrounding blessings.
+template = {'type':'markup','html':'<template id="reading1">','leadWords':[{'root':'ב','forms':['ב']}]}
+end = {'type':'markup','html':'</template>'}
+section = {'leadWords':[{'root':'א','forms':['א']}],
+           'blocks':[line('א ב'),template,line('א ב'),end,line('א ב')]}
+before,_,during,_,after = build.analyse(section)
+assert before['text']==after['text']=='<span class="lead lead1">א</span> ב'
+assert during['text']=='א <span class="lead lead1">ב</span>'
+for bad in ({'blocks':[template,line('א'),end,line('ב')]},
+            {'blocks':[line('א',part='other')]}, {'blocks':[line('א',parallel='next')]},
             {'blocks':[line('א',parallel='first'),line('ב')]},
             {'blocks':[line('א')],'leadWords':[{'root':'ב','forms':['ב']}]},
             {'blocks':[{'type':'note','text':'א','part':'seal'}]}):
@@ -51,6 +77,16 @@ with sync_playwright() as api:
         assert page.evaluate("document.querySelector('main').textContent") == text
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert page.evaluate("[...document.querySelectorAll('.toggles button')].every(b=>b.scrollWidth<=b.clientWidth)"), width
+        # Reach the new layers on both sides of the Amidah and inside a selected reading.
+        assert page.evaluate('''()=>{
+            const first=document.querySelector('#s0_1 ~ .deep');
+            const hymn=document.querySelector('.litany');
+            const reading=document.querySelector('#reading106').content;
+            return first.querySelector('.part-seal') && first.querySelector('.par-next') &&
+              first.querySelector('.lead2') && hymn.querySelectorAll('.par-first').length>=5 &&
+              document.querySelectorAll('.confession strong').length===24 &&
+              !!reading.querySelector('.par-next') && !!reading.querySelector('.lead1')
+        }''')
         # Without the deep layout only the leading words can be shown.
         page.click('#depth')
         assert page.is_disabled('[data-layer=structure]') and page.is_disabled('[data-layer=parallels]')

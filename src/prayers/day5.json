@@ -9,7 +9,25 @@
       "text": "בחמישי בשבת:"
     }
   ],
+  "leadWords": [
+    {
+      "root": "ש־מ־ע",
+      "forms": [
+        "שמע"
+      ]
+    },
+    {
+      "root": "עם",
+      "forms": [
+        "עמי"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">אחרי קולות השירה והשופר מתהפכים התפקידים. ה׳ מדבר ומבקש ״שמע עמי״, ואחר כך מצטער ״ולא שמע עמי״.</aside>"
+    },
     {
       "type": "markup",
       "html": "<article>"
@@ -82,12 +100,14 @@
     {
       "type": "line",
       "text": "כִּי חֹק לְיִשְׂרָאֵל הוּא",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מִשְׁפָּט לֵאלֺהֵי יַעֲקֹב:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -113,12 +133,14 @@
     {
       "type": "line",
       "text": "הֲסִירֽוֹתִי מִסֵּֽבֶל שִׁכְמוֹ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כַּפָּיו מִדּוּד תַּעֲבֹֽרְ֒נָה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -149,12 +171,14 @@
     {
       "type": "line",
       "text": "שְׁמַע עַמִּי וְאָעִֽידָה בָּךְ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יִשְׂרָאֵל אִם תִּשְׁמַע לִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -162,12 +186,14 @@
     {
       "type": "line",
       "text": "לֺא יִהְיֶה בְךָ אֵל זָר",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֺא תִשְׁתַּחֲוֶה לְאֵל נֵכָר:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -193,12 +219,14 @@
     {
       "type": "line",
       "text": "וְלֺא שָׁמַע עַמִּי לְקוֹלִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְיִשְׂרָאֵל לֺא אָֽבָה לִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -219,12 +247,14 @@
     {
       "type": "line",
       "text": "לוּ עַמִּי שֹׁמֵֽעַ לִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יִשְׂרָאֵל בִּדְ֒רָכַי יְהַלֵּֽכוּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -232,12 +262,14 @@
     {
       "type": "line",
       "text": "כִּמְ֒עַט אוֹיְ֒בֵיהֶם אַכְנִֽיעַ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְעַל צָרֵיהֶם אָשִׁיב יָדִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -258,12 +290,14 @@
     {
       "type": "line",
       "text": "וַיַּאֲכִילֵֽהוּ מֵחֵֽלֶב חִטָּה",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמִצּוּר דְּבַשׁ אַשְׂבִּיעֶֽךָּ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",

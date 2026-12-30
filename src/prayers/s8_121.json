@@ -1,6 +1,21 @@
 {
   "id": "s8_121",
   "title": "אלהי נצור",
+  "leadWords": [
+    {
+      "root": "ע־ש־ה",
+      "forms": [
+        "עשה"
+      ]
+    },
+    {
+      "root": "ר־צ־ה",
+      "forms": [
+        "לרצון",
+        "רצון"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "layout",
@@ -16,7 +31,8 @@
     {
       "type": "line",
       "text": "יִהְיוּ לְרָצוֹן אִמְ֒רֵי פִי",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -65,9 +81,10 @@
     },
     {
       "type": "line",
-      "text": "<em>אֱלֹהַי</em> נְצוֹר לְשׁוֹנִי מֵרָע",
+      "text": "<em>אֱלֹהַי</em> <span class=\"request\">נְצוֹר</span> לְשׁוֹנִי מֵרָע",
       "indent": 0,
-      "parallel": "first"
+      "parallel": "first",
+      "part": "request"
     },
     {
       "type": "line",
@@ -89,7 +106,7 @@
     },
     {
       "type": "line",
-      "text": "פְּתַח לִבִּי בְּתוֹרָתֶֽךָ",
+      "text": "<span class=\"request\">פְּתַח</span> לִבִּי בְּתוֹרָתֶֽךָ",
       "indent": 0,
       "parallel": "first"
     },
@@ -122,7 +139,8 @@
     {
       "type": "line",
       "text": "(יְהִי רָצוֹן מִלְפָנֶיךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -169,7 +187,8 @@
     {
       "type": "line",
       "text": "מַלְכֵּֽנוּ וֵאלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -179,19 +198,19 @@
     },
     {
       "type": "line",
-      "text": "בְּנֵה עִירְ֒ךָ,",
+      "text": "<span class=\"request\">בְּנֵה</span> עִירְ֒ךָ,",
       "indent": 1,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "יַסֵּד בֵּיתֶֽךָ,",
+      "text": "<span class=\"request\">יַסֵּד</span> בֵּיתֶֽךָ,",
       "indent": 1,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "וְשַׁכְלֵל הֵיכָלֶֽךָ.",
+      "text": "<span class=\"request\">וְשַׁכְלֵל</span> הֵיכָלֶֽךָ.",
       "indent": 1,
       "parallel": "next"
     },
@@ -200,43 +219,43 @@
     },
     {
       "type": "line",
-      "text": "וְקַבֵּץ קִבּוּץ גָּלֻיּוֹת,",
+      "text": "<span class=\"request\">וְקַבֵּץ</span> קִבּוּץ גָּלֻיּוֹת,",
       "indent": 0,
       "parallel": "first"
     },
     {
       "type": "line",
-      "text": "וּפְדֵה צֺאנֶֽךָ",
+      "text": "<span class=\"request\">וּפְדֵה</span> צֺאנֶֽךָ",
       "indent": 0,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "וְשַׂמַּח עֲדָתֶֽךָ.)",
+      "text": "<span class=\"request\">וְשַׂמַּח</span> עֲדָתֶֽךָ.)",
       "indent": 0,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ,",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן שְׁמֶֽךָ,",
       "indent": 0,
       "parallel": "first"
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ,",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן יְמִינֶֽךָ,",
       "indent": 0,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ,",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן תּוֹרָתֶֽךָ,",
       "indent": 0,
       "parallel": "next"
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ.",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן קְדֻשָּׁתֶֽךָ.",
       "indent": 0,
       "parallel": "next"
     },
@@ -288,7 +307,7 @@
     },
     {
       "type": "line",
-      "text": "<em>אֱלֹהַי</em> נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה וְלִמְקַלְ֒לַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדּוֹף נַפְשִׁי וְכָל הַקָמִים וְהַחוֹשְׁ֒בִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם:",
+      "text": "<em>אֱלֹהַי</em> <span class=\"request\">נְצוֹר</span> לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה וְלִמְקַלְ֒לַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה <span class=\"request\">פְּתַח</span> לִבִּי בְּתוֹרָתֶֽךָ וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדּוֹף נַפְשִׁי וְכָל הַקָמִים וְהַחוֹשְׁ֒בִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם:",
       "indent": 0
     },
     {
@@ -309,17 +328,17 @@
     },
     {
       "type": "line",
-      "text": "בְּנֵה עִירְ֒ךָ,",
+      "text": "<span class=\"request\">בְּנֵה</span> עִירְ֒ךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "יַסֵּד בֵּיתֶֽךָ,",
+      "text": "<span class=\"request\">יַסֵּד</span> בֵּיתֶֽךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "וְשַׁכְלֵל הֵיכָלֶֽךָ.",
+      "text": "<span class=\"request\">וְשַׁכְלֵל</span> הֵיכָלֶֽךָ.",
       "indent": 1
     },
     {
@@ -327,27 +346,27 @@
     },
     {
       "type": "line",
-      "text": "וְקַבֵּץ קִבּוּץ גָּלֻיּוֹת,",
+      "text": "<span class=\"request\">וְקַבֵּץ</span> קִבּוּץ גָּלֻיּוֹת,",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "וּפְדֵה צֺאנֶֽךָ וְשַׂמַּח עֲדָתֶֽךָ.) עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ,",
+      "text": "<span class=\"request\">וּפְדֵה</span> צֺאנֶֽךָ <span class=\"request\">וְשַׂמַּח</span> עֲדָתֶֽךָ.) <span class=\"request\">עֲשֵׂה</span> לְמַֽעַן שְׁמֶֽךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ,",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן יְמִינֶֽךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ,",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן תּוֹרָתֶֽךָ,",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ.",
+      "text": "<span class=\"request\">עֲשֵׂה</span> לְמַֽעַן קְדֻשָּׁתֶֽךָ.",
       "indent": 1
     },
     {
@@ -383,8 +402,9 @@
     },
     {
       "type": "line",
-      "text": "עֹשֶׂה (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו",
-      "indent": 0
+      "text": "<span class=\"request\">עֹשֶׂה</span> (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -418,7 +438,7 @@
     },
     {
       "type": "line",
-      "text": "עֹשֶׂה (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן:",
+      "text": "<span class=\"request\">עֹשֶׂה</span> (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן:",
       "indent": 0
     },
     {
@@ -439,7 +459,8 @@
     {
       "type": "line",
       "text": "יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",

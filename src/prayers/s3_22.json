@@ -1,6 +1,22 @@
 {
   "id": "s3_22",
   "title": "אנא בכח",
+  "leadWords": [
+    {
+      "root": "ק־ב־ל",
+      "forms": [
+        "קבל",
+        "ומקבל"
+      ]
+    },
+    {
+      "root": "תמיד",
+      "forms": [
+        "התמיד",
+        "תמיד"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -20,11 +36,12 @@
     {
       "type": "line",
       "text": "אָֽנָּא בְּכֹֽחַ גְּדֻלַּת יְמִינְ֒ךָ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
-      "text": "תַּתִּיר צְרוּרָה:",
+      "text": "<span class=\"request\">תַּתִּיר</span> צְרוּרָה:",
       "indent": 1
     },
     {
@@ -32,12 +49,12 @@
     },
     {
       "type": "line",
-      "text": "קַבֵּל רִנַּת עַמְּ֒ךָ",
+      "text": "<span class=\"request\">קַבֵּל</span> רִנַּת עַמְּ֒ךָ",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "שַׂגְּ֒בֵֽנוּ טַהֲרֵֽנוּ נוֹרָא:",
+      "text": "<span class=\"request\">שַׂגְּ֒בֵֽנוּ</span> <span class=\"request\">טַהֲרֵֽנוּ</span> נוֹרָא:",
       "indent": 1
     },
     {
@@ -50,7 +67,7 @@
     },
     {
       "type": "line",
-      "text": "כְּבָבַת שָׁמְ֒רֵם:",
+      "text": "כְּבָבַת <span class=\"request\">שָׁמְ֒רֵם</span>:",
       "indent": 1
     },
     {
@@ -58,7 +75,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרְ֒כֵם טַהֲרֵם רַחֲמֵם",
+      "text": "<span class=\"request\">בָּרְ֒כֵם</span> <span class=\"request\">טַהֲרֵם</span> רַחֲמֵם",
       "indent": 0
     },
     {
@@ -76,7 +93,7 @@
     },
     {
       "type": "line",
-      "text": "נַהֵל עֲדָתֶֽךָ:",
+      "text": "<span class=\"request\">נַהֵל</span> עֲדָתֶֽךָ:",
       "indent": 1
     },
     {
@@ -97,7 +114,7 @@
     },
     {
       "type": "line",
-      "text": "שַׁוְעָתֵֽנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵֽנוּ",
+      "text": "שַׁוְעָתֵֽנוּ <span class=\"request\">קַבֵּל</span> <span class=\"request\">וּשְׁמַע</span> צַעֲקָתֵֽנוּ",
       "indent": 0
     },
     {
@@ -111,7 +128,8 @@
     {
       "type": "line",
       "text": "בָּרוּךְ שֵׁם כְּבוֹד",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "line",
@@ -135,7 +153,7 @@
     },
     {
       "type": "line",
-      "text": "אָֽנָּא בְּכֹֽחַ גְּדֻלַּת יְמִינְ֒ךָ תַּתִּיר צְרוּרָה:",
+      "text": "אָֽנָּא בְּכֹֽחַ גְּדֻלַּת יְמִינְ֒ךָ <span class=\"request\">תַּתִּיר</span> צְרוּרָה:",
       "indent": 0
     },
     {
@@ -143,7 +161,7 @@
     },
     {
       "type": "line",
-      "text": "קַבֵּל רִנַּת עַמְּ֒ךָ שַׂגְּ֒בֵֽנוּ טַהֲרֵֽנוּ נוֹרָא:",
+      "text": "<span class=\"request\">קַבֵּל</span> רִנַּת עַמְּ֒ךָ <span class=\"request\">שַׂגְּ֒בֵֽנוּ</span> <span class=\"request\">טַהֲרֵֽנוּ</span> נוֹרָא:",
       "indent": 0
     },
     {
@@ -151,7 +169,7 @@
     },
     {
       "type": "line",
-      "text": "נָא גִבּוֹר דּוֹרְ֒שֵׁי יִחוּדְ֒ךָ כְּבָבַת שָׁמְ֒רֵם:",
+      "text": "נָא גִבּוֹר דּוֹרְ֒שֵׁי יִחוּדְ֒ךָ כְּבָבַת <span class=\"request\">שָׁמְ֒רֵם</span>:",
       "indent": 0
     },
     {
@@ -159,7 +177,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרְ֒כֵם טַהֲרֵם רַחֲמֵם צִדְקָתְ֒ךָ תָּמִיד גָּמְ֒לֵם:",
+      "text": "<span class=\"request\">בָּרְ֒כֵם</span> <span class=\"request\">טַהֲרֵם</span> רַחֲמֵם צִדְקָתְ֒ךָ תָּמִיד גָּמְ֒לֵם:",
       "indent": 0
     },
     {
@@ -167,7 +185,7 @@
     },
     {
       "type": "line",
-      "text": "חֲסִין קָדוֹשׁ בְּרֹב טוּבְ֒ךָ נַהֵל עֲדָתֶֽךָ:",
+      "text": "חֲסִין קָדוֹשׁ בְּרֹב טוּבְ֒ךָ <span class=\"request\">נַהֵל</span> עֲדָתֶֽךָ:",
       "indent": 0
     },
     {
@@ -188,7 +206,7 @@
     },
     {
       "type": "line",
-      "text": "שַׁוְעָתֵֽנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵֽנוּ יוֹדֵֽעַ תַּעֲלוּמוֹת:",
+      "text": "שַׁוְעָתֵֽנוּ <span class=\"request\">קַבֵּל</span> <span class=\"request\">וּשְׁמַע</span> צַעֲקָתֵֽנוּ יוֹדֵֽעַ תַּעֲלוּמוֹת:",
       "indent": 0
     },
     {
@@ -217,7 +235,8 @@
     {
       "type": "line",
       "text": "רִבּוֹן הָעוֹלָמִים אַתָּה צִוִּיתָֽנוּ לְהַקְרִיב קָרְבַּן הַתָּמִיד בְּמוֹעֲדוֹ",
-      "indent": 0
+      "indent": 0,
+      "part": "opening"
     },
     {
       "type": "line",
@@ -227,22 +246,26 @@
     {
       "type": "line",
       "text": "וְעַתָּה בַּעֲוֹנוֹתֵֽינוּ חָרַב בֵּית הַמִּקְדָּשׁ וּבֻטַּל הַתָּמִיד",
-      "indent": 1
+      "indent": 1,
+      "part": "reason"
     },
     {
       "type": "line",
       "text": "וְאֵין לָֽנוּ לֹא כֹהֵן בַּעֲבוֹדָתוֹ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְלֹא לֵוִי בְּדוּכָנוֹ",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "וְלֹא יִשְׂרָאֵל בְּמַעֲמָדוֹ.",
-      "indent": 2
+      "indent": 2,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -250,7 +273,8 @@
     {
       "type": "line",
       "text": "לָכֵן יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -392,12 +416,14 @@
     {
       "type": "line",
       "text": "פָּרִים בְּנֵי־בָקָר שְׁנַֽיִם וְאַֽיִל אֶחָד",
-      "indent": 1
+      "indent": 1,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כְּבָשִׂים בְּנֵי־שָׁנָה שִׁבְעָה תְּמִימִם:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -405,22 +431,26 @@
     {
       "type": "line",
       "text": "וּשְׁלשָׁה עֶשְׂרֹנִים סֹֽלֶת מִנְחָה בְּלוּלָה בַשֶּֽׁמֶן",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "לַפָּר הָאֶחָד",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "line",
       "text": "וּשְׁ֒נֵי עֶשְׂרֹנִים סֹֽלֶת מִנְחָה בְּלוּלָה בַשֶּֽׁמֶן",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "line",
       "text": "לָאַֽיִל הָאֶחָד:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "inside"
     },
     {
       "type": "paragraph"

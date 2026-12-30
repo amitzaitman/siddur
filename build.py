@@ -28,16 +28,42 @@ def analyse(section):
     parallel: first, next or inside a member of a group of parallel lines.
     leadWords: roots that recur in the prayer, with their unpointed forms.
     """
-    forms = {form:i+1 for i,lead in enumerate(section.get('leadWords',[])) for form in lead['forms']}
-    if len(section.get('leadWords',[])) > 2:
-        raise ValueError('more than two leading roots')
-    found = {'deep':set(),'old':set(),None:set()}
+    def vocabulary(scope):
+        leads = scope.get('leadWords', [])
+        if len(leads) > 2:
+            raise ValueError('more than two leading roots')
+        return {form:i+1 for i,lead in enumerate(leads) for form in lead['forms']}, {'deep':set(),'old':set(),None:set()}
+
+    def check_forms():
+        if found['deep'] | found[None] != set(forms) or found['old'] != found['deep']:
+            raise ValueError('leading words are missing or differ between the layouts')
+
+    forms, found = vocabulary(section)
+    outer = None
     part = container = None
     blocks = section['blocks']
     result = []
+    def adjacent(index, step):
+        # Verse breaks can separate matching clauses, but never cross a layout or note.
+        j = index + step
+        if 0 <= j < len(blocks) and blocks[j]['type'] == 'paragraph':
+            j += step
+        return blocks[j].get('parallel') if 0 <= j < len(blocks) else None
+
     for i, source in enumerate(blocks):
         b = dict(source)
         result.append(b)
+        # Each selectable Torah reading has its own pair of motifs. The blessings
+        # before and after the reading share the section's vocabulary.
+        if 'leadWords' in b:
+            if outer or not b.get('html','').startswith('<template '):
+                raise ValueError('local leading words belong on a reading template')
+            outer = forms, found
+            forms, found = vocabulary(b)
+        if outer and '</template>' in b.get('html',''):
+            check_forms()
+            forms, found = outer
+            outer = None
         if b['type'] == 'layout':
             part, container = None, b['mode']
         elif b['type'] == 'note':
@@ -61,8 +87,7 @@ def analyse(section):
             classes.append('part-'+part)
         if 'parallel' in b:
             place = b['parallel']
-            before = blocks[i-1].get('parallel') if i else None
-            after = blocks[i+1].get('parallel') if i+1 < len(blocks) else None
+            before, after = adjacent(i, -1), adjacent(i, 1)
             if place not in ('first','next','inside') or place != 'first' and not before:
                 raise ValueError('a parallel group must begin with first')
             last = after not in ('next','inside')
@@ -81,8 +106,7 @@ def analyse(section):
             b['text'] = ''.join(piece if piece.startswith('<') else re.sub(HEBREW,mark,piece)
                                 for piece in re.split('(<[^>]*>)',b['text']))
         b['classes'] = classes
-    if found['deep'] | found[None] != set(forms) or found['old'] != found['deep']:
-        raise ValueError('leading words are missing or differ between the layouts')
+    check_forms()
     return result
 
 def render(b):

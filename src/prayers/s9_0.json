@@ -2,6 +2,23 @@
   "id": "s9_0",
   "title": "תחנון",
   "when": "tachanun",
+  "leadWords": [
+    {
+      "root": "ח־ט־א",
+      "forms": [
+        "חטאנו",
+        "וחטאה",
+        "ולחטאתנו"
+      ]
+    },
+    {
+      "root": "ס־ל־ח",
+      "forms": [
+        "וסלחת",
+        "סלח"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "note",
@@ -32,8 +49,9 @@
     },
     {
       "type": "line",
-      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ תָּבֹא לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
-      "indent": 0
+      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ <span class=\"request\">תָּבֹא</span> לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -62,7 +80,7 @@
     },
     {
       "type": "line",
-      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ תָּבֹא לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
+      "text": "אֱלֺהֵֽינוּ <em>וֵאלֺהֵי</em> אֲבוֹתֵֽינוּ <span class=\"request\">תָּבֹא</span> לְפָנֶֽיךָ תְּפִלָּֽתֵֽנוּ,",
       "indent": 0
     },
     {
@@ -80,14 +98,14 @@
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article class=\"confession\">"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אָשַֽׁמְנוּ.",
+      "text": "<strong>אָ</strong>שַֽׁמְנוּ.",
       "indent": 0
     },
     {
@@ -95,7 +113,7 @@
     },
     {
       "type": "line",
-      "text": "בָּגַֽדְנוּ.",
+      "text": "<strong>בָּ</strong>גַֽדְנוּ.",
       "indent": 0
     },
     {
@@ -103,7 +121,7 @@
     },
     {
       "type": "line",
-      "text": "גָּזַֽלְנוּ.",
+      "text": "<strong>גָּ</strong>זַֽלְנוּ.",
       "indent": 0
     },
     {
@@ -111,7 +129,7 @@
     },
     {
       "type": "line",
-      "text": "דִּבַּֽרְנוּ דֹּֽפִי.",
+      "text": "<strong>דִּ</strong>בַּֽרְנוּ דֹּֽפִי.",
       "indent": 0
     },
     {
@@ -119,7 +137,7 @@
     },
     {
       "type": "line",
-      "text": "הֶעֱוִֽינוּ.",
+      "text": "<strong>הֶ</strong>עֱוִֽינוּ.",
       "indent": 0
     },
     {
@@ -127,7 +145,7 @@
     },
     {
       "type": "line",
-      "text": "וְהִרְשַֽׁעְנוּ.",
+      "text": "<strong>וְ</strong>הִרְשַֽׁעְנוּ.",
       "indent": 0
     },
     {
@@ -135,7 +153,7 @@
     },
     {
       "type": "line",
-      "text": "זַֽדְנוּ.",
+      "text": "<strong>זַֽ</strong>דְנוּ.",
       "indent": 0
     },
     {
@@ -143,7 +161,7 @@
     },
     {
       "type": "line",
-      "text": "חָמַֽסְנוּ.",
+      "text": "<strong>חָ</strong>מַֽסְנוּ.",
       "indent": 0
     },
     {
@@ -151,7 +169,7 @@
     },
     {
       "type": "line",
-      "text": "טָפַֽלְנוּ שֶֽׁקֶר.",
+      "text": "<strong>טָ</strong>פַֽלְנוּ שֶֽׁקֶר.",
       "indent": 0
     },
     {
@@ -159,7 +177,7 @@
     },
     {
       "type": "line",
-      "text": "יָעַֽצְנוּ רָע.",
+      "text": "<strong>יָ</strong>עַֽצְנוּ רָע.",
       "indent": 0
     },
     {
@@ -167,7 +185,7 @@
     },
     {
       "type": "line",
-      "text": "כִּזַּֽבְנוּ.",
+      "text": "<strong>כִּ</strong>זַּֽבְנוּ.",
       "indent": 0
     },
     {
@@ -175,7 +193,7 @@
     },
     {
       "type": "line",
-      "text": "לַֽצְנוּ.",
+      "text": "<strong>לַֽ</strong>צְנוּ.",
       "indent": 0
     },
     {
@@ -183,7 +201,7 @@
     },
     {
       "type": "line",
-      "text": "מָרַֽדְנוּ.",
+      "text": "<strong>מָ</strong>רַֽדְנוּ.",
       "indent": 0
     },
     {
@@ -191,7 +209,7 @@
     },
     {
       "type": "line",
-      "text": "נִאַֽצְנוּ.",
+      "text": "<strong>נִ</strong>אַֽצְנוּ.",
       "indent": 0
     },
     {
@@ -199,7 +217,7 @@
     },
     {
       "type": "line",
-      "text": "סָרַֽרְנוּ.",
+      "text": "<strong>סָ</strong>רַֽרְנוּ.",
       "indent": 0
     },
     {
@@ -207,7 +225,7 @@
     },
     {
       "type": "line",
-      "text": "עָוִֽינוּ.",
+      "text": "<strong>עָ</strong>וִֽינוּ.",
       "indent": 0
     },
     {
@@ -215,7 +233,7 @@
     },
     {
       "type": "line",
-      "text": "פָּשַֽׁעְנוּ.",
+      "text": "<strong>פָּ</strong>שַֽׁעְנוּ.",
       "indent": 0
     },
     {
@@ -223,7 +241,7 @@
     },
     {
       "type": "line",
-      "text": "צָרַֽרְנוּ.",
+      "text": "<strong>צָ</strong>רַֽרְנוּ.",
       "indent": 0
     },
     {
@@ -231,7 +249,7 @@
     },
     {
       "type": "line",
-      "text": "קִשִּֽׁינוּ עֹֽרֶף.",
+      "text": "<strong>קִ</strong>שִּֽׁינוּ עֹֽרֶף.",
       "indent": 0
     },
     {
@@ -239,7 +257,7 @@
     },
     {
       "type": "line",
-      "text": "רָשַֽׁעְנוּ.",
+      "text": "<strong>רָ</strong>שַֽׁעְנוּ.",
       "indent": 0
     },
     {
@@ -247,7 +265,7 @@
     },
     {
       "type": "line",
-      "text": "שִׁחַֽתְנוּ.",
+      "text": "<strong>שִׁ</strong>חַֽתְנוּ.",
       "indent": 0
     },
     {
@@ -255,7 +273,7 @@
     },
     {
       "type": "line",
-      "text": "תִּעַֽבְנוּ.",
+      "text": "<strong>תִּ</strong>עַֽבְנוּ.",
       "indent": 0
     },
     {
@@ -263,7 +281,7 @@
     },
     {
       "type": "line",
-      "text": "תָּעִֽינוּ.",
+      "text": "<strong>תָּ</strong>עִֽינוּ.",
       "indent": 0
     },
     {
@@ -271,7 +289,7 @@
     },
     {
       "type": "line",
-      "text": "תִּעְתָּֽעְנוּ:",
+      "text": "<strong>תִּ</strong>עְתָּֽעְנוּ:",
       "indent": 0
     },
     {
@@ -305,7 +323,8 @@
     {
       "type": "line",
       "text": "וְאַתָּה צַדִּיק עַל כָּל הַבָּא עָלֵֽינוּ.",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "paragraph"
@@ -313,7 +332,8 @@
     {
       "type": "line",
       "text": "כִּי אֱמֶת עָשִֽׂיתָ וַאֲנַֽחְנוּ הִרְשָֽׁעְנוּ:",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "markup",
@@ -365,7 +385,8 @@
     {
       "type": "line",
       "text": "אֵל אֶֽרֶךְ־אַפַּֽיִם אַתָּה.",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "paragraph"
@@ -397,7 +418,8 @@
     {
       "type": "line",
       "text": "תִּזְכֺּר הַיּוֹם וּבְכָל־יוֹם לְזֶֽרַע יְדִידֶֽיךָ:",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "paragraph"
@@ -413,7 +435,8 @@
     {
       "type": "line",
       "text": "כִּי אַתָּה הוּא בַּֽעַל הָרַחֲמִים:",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "paragraph"
@@ -421,7 +444,8 @@
     {
       "type": "line",
       "text": "בְּתַחֲנוּן וּבִתְ֒פִלָּה פָּנֶֽיךָ נְקַדֵּם.",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "paragraph"
@@ -484,7 +508,7 @@
     },
     {
       "type": "line",
-      "text": "תַּאֲזִין שַׁוְעָתֵֽנוּ וְתַקְשִׁיב מֶֽנוּ מַאֲמַר.",
+      "text": "<span class=\"request\">תַּאֲזִין</span> שַׁוְעָתֵֽנוּ <span class=\"request\">וְתַקְשִׁיב</span> מֶֽנוּ מַאֲמַר.",
       "indent": 0
     },
     {
@@ -534,7 +558,8 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֺוָה</span> <span class=\"name\">יְהֺוָה</span> אֵל רַחוּם וְחַנּוּן אֶֽרֶךְ אַפַּֽיִם וְרַב־חֶֽסֶד וֶאֱמֶת:",
-      "indent": 0
+      "indent": 0,
+      "part": "praise"
     },
     {
       "type": "paragraph"
@@ -557,8 +582,9 @@
     },
     {
       "type": "line",
-      "text": "וְסָלַחְתָּ לַעֲוֺנֵֽנוּ וּלְ֒חַטָּאתֵֽנוּ וּנְ֒חַלְתָּֽנוּ:",
-      "indent": 0
+      "text": "<span class=\"request\">וְסָלַחְתָּ</span> לַעֲוֺנֵֽנוּ וּלְ֒חַטָּאתֵֽנוּ וּנְ֒חַלְתָּֽנוּ:",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "paragraph"
@@ -566,7 +592,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">סְלַח</span>־לָֽנוּ אָבִֽינוּ כִּי־חָטָֽאנוּ.",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "paragraph"
@@ -574,7 +601,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">מְחַל</span>־לָֽנוּ מַלְכֵּֽנוּ כִּי־פָשָֽׁעְנוּ:",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -582,7 +610,8 @@
     {
       "type": "line",
       "text": "כִּי־אַתָּה אֲדֺנָי טוֹב וְסַלָּח וְרַב־חֶֽסֶד לְכָל־קוֹרְ֒אֶֽיךָ:",
-      "indent": 0
+      "indent": 0,
+      "part": "reason"
     },
     {
       "type": "markup",

@@ -3,6 +3,10 @@
   "title": "עמידה",
   "blocks": [
     {
+      "type": "markup",
+      "html": "<aside class=\"study\">בצלע הראשונה ה׳ הוא הפותח את השפתיים. בשנייה הפה עצמו מגיד את התהילה.</aside>"
+    },
+    {
       "type": "layout",
       "mode": "deep"
     },
@@ -15,13 +19,16 @@
     },
     {
       "type": "line",
-      "text": "אֲדֹנָי שְׂפָתַי תִּפְתָּח",
-      "indent": 0
+      "text": "אֲדֹנָי שְׂפָתַי <span class=\"request\">תִּפְתָּח</span>",
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּפִי יַגִּיד תְּהִלָּתֶֽךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -40,7 +47,7 @@
     },
     {
       "type": "line",
-      "text": "אֲדֹנָי שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶֽךָ:",
+      "text": "אֲדֹנָי שְׂפָתַי <span class=\"request\">תִּפְתָּח</span> וּפִי יַגִּיד תְּהִלָּתֶֽךָ:",
       "indent": 0
     },
     {

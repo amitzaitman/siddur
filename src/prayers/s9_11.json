@@ -2,7 +2,25 @@
   "id": "s9_11",
   "title": "נפילת אפיים",
   "when": "tachanun",
+  "leadWords": [
+    {
+      "root": "ש־מ־ע",
+      "forms": [
+        "שמע"
+      ]
+    },
+    {
+      "root": "ב־ו־ש",
+      "forms": [
+        "יבשו"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">בפתיחה נשמעות בקשות, ״חנני״ ו״רפאני״. לקראת הסיום חוזר ״שמע״ פעמיים ומבטא ביטחון שהתפילה התקבלה.</aside>"
+    },
     {
       "type": "markup",
       "html": "<article>"
@@ -49,24 +67,26 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> אַל־בְּאַפְּ֒ךָ תוֹכִיחֵֽנִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וְאַל־בַּחֲמָתְ֒ךָ תְיַסְּ֒רֵֽנִי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "חָנֵּֽנִי <span class=\"name\">יְהֹוָה</span> כִּי אֻמְלַל",
+      "text": "<span class=\"request\">חָנֵּֽנִי</span> <span class=\"name\">יְהֹוָה</span> כִּי אֻמְלַל",
       "indent": 0
     },
     {
       "type": "line",
-      "text": "אָֽנִי רְפָאֵֽנִי <span class=\"name\">יְהֹוָה</span>",
+      "text": "אָֽנִי <span class=\"request\">רְפָאֵֽנִי</span> <span class=\"name\">יְהֹוָה</span>",
       "indent": 1
     },
     {
@@ -92,13 +112,15 @@
     },
     {
       "type": "line",
-      "text": "שׁוּבָה <span class=\"name\">יְהֹוָה</span> חַלְּ֒צָה נַפְשִׁי",
-      "indent": 0
+      "text": "<span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> חַלְּ֒צָה נַפְשִׁי",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
-      "text": "הוֹשִׁיעֵֽנִי לְמַֽעַן חַסְדֶּֽךָ:",
-      "indent": 1
+      "text": "<span class=\"request\">הוֹשִׁיעֵֽנִי</span> לְמַֽעַן חַסְדֶּֽךָ:",
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -106,12 +128,14 @@
     {
       "type": "line",
       "text": "כִּי אֵין בַּמָּֽוֶת זִכְרֶךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בִּשְׁ֒אוֹל מִי־יוֹדֶה לָּךְ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -119,12 +143,14 @@
     {
       "type": "line",
       "text": "יָגַֽעְתִּי־בְּאַנְחָתִי אַשְׂחֶה בְכָל־לַֽיְלָה מִטָּתִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "בְּדִמְעָתִי עַרְשִׂי אַמְסֶה:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -132,12 +158,14 @@
     {
       "type": "line",
       "text": "עָשְׁ֒שָׁה מִכַּֽעַס עֵינִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "עָתְ֒קָה בְּכָל־צוֹרְ֒רָי:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -158,12 +186,14 @@
     {
       "type": "line",
       "text": "שָׁמַע <span class=\"name\">יְהֹוָה</span> תְּחִנָּתִי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> תְּפִלָּתִי יִקָּח:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -171,12 +201,14 @@
     {
       "type": "line",
       "text": "יֵבֽשׁוּ וְיִבָּהֲלוּ מְאֹד כָּל־אֹיְ֒בָי",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "יָשֻֽׁבוּ יֵבֽשׁוּ רָֽגַע:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -203,7 +235,7 @@
     },
     {
       "type": "line",
-      "text": "חָנֵּֽנִי <span class=\"name\">יְהֹוָה</span> כִּי אֻמְלַל אָֽנִי רְפָאֵֽנִי <span class=\"name\">יְהֹוָה</span> כִּי נִבְהֲלוּ עֲצָמָי:",
+      "text": "<span class=\"request\">חָנֵּֽנִי</span> <span class=\"name\">יְהֹוָה</span> כִּי אֻמְלַל אָֽנִי <span class=\"request\">רְפָאֵֽנִי</span> <span class=\"name\">יְהֹוָה</span> כִּי נִבְהֲלוּ עֲצָמָי:",
       "indent": 0
     },
     {
@@ -219,7 +251,7 @@
     },
     {
       "type": "line",
-      "text": "שׁוּבָה <span class=\"name\">יְהֹוָה</span> חַלְּ֒צָה נַפְשִׁי הוֹשִׁיעֵֽנִי לְמַֽעַן חַסְדֶּֽךָ:",
+      "text": "<span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> חַלְּ֒צָה נַפְשִׁי <span class=\"request\">הוֹשִׁיעֵֽנִי</span> לְמַֽעַן חַסְדֶּֽךָ:",
       "indent": 0
     },
     {

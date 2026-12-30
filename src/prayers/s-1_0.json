@@ -1,7 +1,25 @@
 {
   "id": "s-1_0",
   "title": "סדר הליכה לבית הכנסת",
+  "leadWords": [
+    {
+      "root": "ואני",
+      "forms": [
+        "ואני"
+      ]
+    },
+    {
+      "root": "בית",
+      "forms": [
+        "ביתך"
+      ]
+    }
+  ],
   "blocks": [
+    {
+      "type": "markup",
+      "html": "<aside class=\"study\">״מה טובו״ מתאר את אוהלי יעקב מבחוץ. המילה ״ואני״ חוזרת שלוש פעמים ומלווה את המתפלל בכניסה, בהשתחוויה ובתפילה.</aside>"
+    },
     {
       "type": "note",
       "text": "נכון לומר בבוקר קודם התפילה:"
@@ -40,12 +58,14 @@
     {
       "type": "line",
       "text": "מַה טֹּֽבוּ אֹהָלֶֽיךָ יַעֲקֹב",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "מִשְׁכְּ֒נֹתֶֽיךָ יִשְׂרָאֵל:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -66,12 +86,14 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -92,7 +114,8 @@
     {
       "type": "line",
       "text": "וַאֲנִי תְפִלָּתִי־לְךָ <span class=\"name\">יְהֹוָה</span> עֵת רָצוֹן",
-      "indent": 0
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "line",
@@ -101,7 +124,7 @@
     },
     {
       "type": "line",
-      "text": "עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:",
+      "text": "<span class=\"request\">עֲנֵֽנִי</span> בֶּאֱמֶת יִשְׁעֶֽךָ:",
       "indent": 1
     },
     {
@@ -153,7 +176,7 @@
     },
     {
       "type": "line",
-      "text": "וַאֲנִי תְפִלָּתִי־לְךָ <span class=\"name\">יְהֹוָה</span> עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:",
+      "text": "וַאֲנִי תְפִלָּתִי־לְךָ <span class=\"name\">יְהֹוָה</span> עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ <span class=\"request\">עֲנֵֽנִי</span> בֶּאֱמֶת יִשְׁעֶֽךָ:",
       "indent": 0
     },
     {

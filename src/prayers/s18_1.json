@@ -1,6 +1,25 @@
 {
   "id": "s18_1",
   "title": "אין כאלהינו",
+  "leadWords": [
+    {
+      "root": "מ־ל־ך",
+      "forms": [
+        "כמלכנו",
+        "למלכנו",
+        "מלכנו"
+      ]
+    },
+    {
+      "root": "י־ש־ע",
+      "forms": [
+        "כמושיענו",
+        "למושיענו",
+        "מושיענו",
+        "תושיענו"
+      ]
+    }
+  ],
   "blocks": [
     {
       "type": "markup",
@@ -12,135 +31,154 @@
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article class=\"litany\">"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֵין כֵּאלֹהֵינוּ.",
-      "indent": 0
+      "text": "<em>אֵין</em> כֵּאלֹהֵינוּ.",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֵין כַּאדוֹנֵנוּ.",
-      "indent": 0
+      "text": "<em>אֵין</em> כַּאדוֹנֵנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֵין כְּמַלְכֵּנוּ.",
-      "indent": 0
+      "text": "<em>אֵין</em> כְּמַלְכֵּנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אֵין כְּמוֹשִׁיעֵנוּ:",
-      "indent": 0
+      "text": "<em>אֵין</em> כְּמוֹשִׁיעֵנוּ:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "מִי כֵאלֹהֵינוּ.",
-      "indent": 0
+      "text": "<em>מִי</em> כֵאלֹהֵינוּ.",
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "מִי כַאדוֹנֵנוּ.",
-      "indent": 0
+      "text": "<em>מִי</em> כַאדוֹנֵנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "מִי כְמַלְכֵּנוּ.",
-      "indent": 0
+      "text": "<em>מִי</em> כְמַלְכֵּנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "מִי כְמוֹשִׁיעֵנוּ:",
-      "indent": 0
+      "text": "<em>מִי</em> כְמוֹשִׁיעֵנוּ:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לֵאלֹהֵינוּ.",
-      "indent": 0
+      "text": "<em>נוֹדֶה</em> לֵאלֹהֵינוּ.",
+      "indent": 0,
+      "part": "thanks",
+      "parallel": "first"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לַאדוֹנֵנוּ.",
-      "indent": 0
+      "text": "<em>נוֹדֶה</em> לַאדוֹנֵנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לְמַלְכֵּנוּ.",
-      "indent": 0
+      "text": "<em>נוֹדֶה</em> לְמַלְכֵּנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לְמוֹשִׁיעֵנוּ:",
-      "indent": 0
+      "text": "<em>נוֹדֶה</em> לְמוֹשִׁיעֵנוּ:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ אֱלֹהֵינוּ.",
-      "indent": 0
+      "text": "<em>בָּרוּךְ</em> אֱלֹהֵינוּ.",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ אֲדוֹנֵנוּ.",
-      "indent": 0
+      "text": "<em>בָּרוּךְ</em> אֲדוֹנֵנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ מַלְכֵּנוּ.",
-      "indent": 0
+      "text": "<em>בָּרוּךְ</em> מַלְכֵּנוּ.",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ מוֹשִׁיעֵנוּ:",
-      "indent": 0
+      "text": "<em>בָּרוּךְ</em> מוֹשִׁיעֵנוּ:",
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -148,7 +186,8 @@
     {
       "type": "line",
       "text": "אַתָּה הוּא אֱלֹהֵינוּ.",
-      "indent": 0
+      "indent": 0,
+      "parallel": "first"
     },
     {
       "type": "paragraph"
@@ -156,7 +195,8 @@
     {
       "type": "line",
       "text": "אַתָּה הוּא אֲדוֹנֵנוּ.",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -164,7 +204,8 @@
     {
       "type": "line",
       "text": "אַתָּה הוּא מַלְכֵּנוּ.",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
@@ -172,33 +213,38 @@
     {
       "type": "line",
       "text": "אַתָּה הוּא מוֹשִׁיעֵנוּ.",
-      "indent": 0
+      "indent": 0,
+      "parallel": "next"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אַתָּה תוֹשִׁיעֵנוּ.",
-      "indent": 0
+      "text": "אַתָּה <span class=\"request\">תוֹשִׁיעֵנוּ</span>.",
+      "indent": 0,
+      "part": "request"
     },
     {
       "type": "paragraph"
     },
     {
       "type": "line",
-      "text": "אַתָּה תָקוּם תְּרַחֵם צִיוֹן",
+      "text": "אַתָּה <span class=\"request\">תָקוּם</span> <span class=\"request\">תְּרַחֵם</span> צִיוֹן",
       "indent": 0
     },
     {
       "type": "line",
       "text": "כִּי עֵת לְחֶנְנָה",
-      "indent": 1
+      "indent": 1,
+      "part": "reason",
+      "parallel": "first"
     },
     {
       "type": "line",
       "text": "כִּי בָא מוֹעֵד:",
-      "indent": 1
+      "indent": 1,
+      "parallel": "next"
     },
     {
       "type": "markup",
@@ -217,7 +263,7 @@
     },
     {
       "type": "line",
-      "text": "אֵין כֵּאלֹהֵינוּ.",
+      "text": "<em>אֵין</em> כֵּאלֹהֵינוּ.",
       "indent": 0
     },
     {
@@ -225,7 +271,7 @@
     },
     {
       "type": "line",
-      "text": "אֵין כַּאדוֹנֵנוּ.",
+      "text": "<em>אֵין</em> כַּאדוֹנֵנוּ.",
       "indent": 0
     },
     {
@@ -233,7 +279,7 @@
     },
     {
       "type": "line",
-      "text": "אֵין כְּמַלְכֵּנוּ.",
+      "text": "<em>אֵין</em> כְּמַלְכֵּנוּ.",
       "indent": 0
     },
     {
@@ -241,7 +287,7 @@
     },
     {
       "type": "line",
-      "text": "אֵין כְּמוֹשִׁיעֵנוּ:",
+      "text": "<em>אֵין</em> כְּמוֹשִׁיעֵנוּ:",
       "indent": 0
     },
     {
@@ -249,7 +295,7 @@
     },
     {
       "type": "line",
-      "text": "מִי כֵאלֹהֵינוּ.",
+      "text": "<em>מִי</em> כֵאלֹהֵינוּ.",
       "indent": 0
     },
     {
@@ -257,7 +303,7 @@
     },
     {
       "type": "line",
-      "text": "מִי כַאדוֹנֵנוּ.",
+      "text": "<em>מִי</em> כַאדוֹנֵנוּ.",
       "indent": 0
     },
     {
@@ -265,7 +311,7 @@
     },
     {
       "type": "line",
-      "text": "מִי כְמַלְכֵּנוּ.",
+      "text": "<em>מִי</em> כְמַלְכֵּנוּ.",
       "indent": 0
     },
     {
@@ -273,7 +319,7 @@
     },
     {
       "type": "line",
-      "text": "מִי כְמוֹשִׁיעֵנוּ:",
+      "text": "<em>מִי</em> כְמוֹשִׁיעֵנוּ:",
       "indent": 0
     },
     {
@@ -281,7 +327,7 @@
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לֵאלֹהֵינוּ.",
+      "text": "<em>נוֹדֶה</em> לֵאלֹהֵינוּ.",
       "indent": 0
     },
     {
@@ -289,7 +335,7 @@
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לַאדוֹנֵנוּ.",
+      "text": "<em>נוֹדֶה</em> לַאדוֹנֵנוּ.",
       "indent": 0
     },
     {
@@ -297,7 +343,7 @@
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לְמַלְכֵּנוּ.",
+      "text": "<em>נוֹדֶה</em> לְמַלְכֵּנוּ.",
       "indent": 0
     },
     {
@@ -305,7 +351,7 @@
     },
     {
       "type": "line",
-      "text": "נוֹדֶה לְמוֹשִׁיעֵנוּ:",
+      "text": "<em>נוֹדֶה</em> לְמוֹשִׁיעֵנוּ:",
       "indent": 0
     },
     {
@@ -313,7 +359,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ אֱלֹהֵינוּ.",
+      "text": "<em>בָּרוּךְ</em> אֱלֹהֵינוּ.",
       "indent": 0
     },
     {
@@ -321,7 +367,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ אֲדוֹנֵנוּ.",
+      "text": "<em>בָּרוּךְ</em> אֲדוֹנֵנוּ.",
       "indent": 0
     },
     {
@@ -329,7 +375,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ מַלְכֵּנוּ.",
+      "text": "<em>בָּרוּךְ</em> מַלְכֵּנוּ.",
       "indent": 0
     },
     {
@@ -337,7 +383,7 @@
     },
     {
       "type": "line",
-      "text": "בָּרוּךְ מוֹשִׁיעֵנוּ:",
+      "text": "<em>בָּרוּךְ</em> מוֹשִׁיעֵנוּ:",
       "indent": 0
     },
     {
@@ -377,7 +423,7 @@
     },
     {
       "type": "line",
-      "text": "אַתָּה תוֹשִׁיעֵנוּ.",
+      "text": "אַתָּה <span class=\"request\">תוֹשִׁיעֵנוּ</span>.",
       "indent": 0
     },
     {
@@ -385,7 +431,7 @@
     },
     {
       "type": "line",
-      "text": "אַתָּה תָקוּם תְּרַחֵם צִיוֹן כִּי עֵת לְחֶנְנָה כִּי בָא מוֹעֵד:",
+      "text": "אַתָּה <span class=\"request\">תָקוּם</span> <span class=\"request\">תְּרַחֵם</span> צִיוֹן כִּי עֵת לְחֶנְנָה כִּי בָא מוֹעֵד:",
       "indent": 0
     },
     {
