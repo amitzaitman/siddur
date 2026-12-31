@@ -82,7 +82,10 @@ with sync_playwright() as api:
                 for id in PRAYERS:
                     a, b = words(id), words('r_' + id)
                     if id == 's8_45':
-                        assert a and b.startswith(a), (date, id)
+                        # Anenu is a blessing of its own in the repetition, on a public fast only.
+                        assert a and b.startswith(a) and 'עננו' not in a, (date, id)
+                        assert b.endswith('ברוךאתהיהוההעונהלעמוישראלבעתצרה') == (date == '2026-09-14'), date
+                        assert ('ביוםצוםתעניתנו' in b) == (date == '2026-09-14'), date
                     else:
                         assert a and b, (date, id)
                         # Explanations in small letters belong to the silent prayer only.

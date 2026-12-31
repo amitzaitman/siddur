@@ -105,9 +105,166 @@
     },
     {
       "type": "note",
-      "text": "(בתענית ציבור אומר כאן הש\"ץ עֲנֵֽנוּ)",
+      "text": "בתענית ציבור אומר כאן הש\"ץ עֲנֵֽנוּ:",
       "when": "fast && fullSiddur",
       "repeat": "fast"
+    },
+    {
+      "type": "layout",
+      "mode": "deep",
+      "when": "fast && fullSiddur",
+      "repeat": "fast"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֲנֵֽנוּ <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "part": "request"
+    },
+    {
+      "type": "line",
+      "text": "עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ.",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ.",
+      "indent": 1,
+      "part": "reason"
+    },
+    {
+      "type": "line",
+      "text": "אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ",
+      "indent": 0,
+      "part": "request"
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "יְהִי נָא חַסְדְּ֒ךָ לְנַחֲמֵֽנוּ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כַּדָּבָר שֶׁנֶּאֱמַר",
+      "indent": 0,
+      "part": "reason"
+    },
+    {
+      "type": "line",
+      "text": "וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה.",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עוֹד הֵם מְדַבְּ֒רִים וַאֲנִי אֶשְׁמָע.",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה <span class=\"name\">יְהֹוָה</span> הָעוֹנֶה בְּעֵת צָרָה.",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "הָעוֹנֶה לְעַמּוֹ יִשְׂרָאֵל בְּעֵת צָרָה:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old",
+      "when": "fast && fullSiddur",
+      "repeat": "fast"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֲנֵֽנוּ <span class=\"name\">יְהֹוָה</span> עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ. כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ וְאַל תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ יְהִי נָא חַסְדְּ֒ךָ לְנַחֲמֵֽנוּ טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "כַּדָּבָר שֶׁנֶּאֱמַר וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה. עוֹד הֵם מְדַבְּ֒רִים וַאֲנִי אֶשְׁמָע.",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה <span class=\"name\">יְהֹוָה</span> הָעוֹנֶה בְּעֵת צָרָה. פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "הָעוֹנֶה לְעַמּוֹ יִשְׂרָאֵל בְּעֵת צָרָה:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
     }
   ]
 }
