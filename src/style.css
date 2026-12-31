@@ -147,14 +147,13 @@ dialog details.chapter summary{padding:2px 4px;display:flex;align-items:center;g
 main>.userHidden+*{scroll-margin-top:115px}
 
 :root{--bars:92px}
-/* The strip slides up behind the title bar while reading. The header keeps its height, so the text never moves. */
-body>header{background:none;border:0;box-shadow:none;pointer-events:none}
+/* The whole header slides off the screen while reading. It keeps its height, so the text never moves. */
+body>header{background:none;border:0;box-shadow:none;pointer-events:none;transition:transform .2s}
+/* The extra 2px hide the line under the header. A keyboard user who reaches a button sees it. */
+body>header.tucked:not(:has(:focus-visible)){transform:translateY(calc(-100% - 2px))}
 body>header>*{pointer-events:auto}
 body>header:before,body>header:after{content:"";position:absolute;inset:0 0 auto;height:48px;background:var(--bar);z-index:-1}
 body>header:before{top:48px;height:44px;background:var(--paper);box-shadow:0 1px var(--line)}
-body>header:before,body>header section{transition:transform .2s}
-body>header.tucked:not(:has(section :focus-visible)):before,body>header.tucked section:not(:has(:focus-visible)){transform:translateY(-46px)}
-body>header.tucked:after{box-shadow:0 1px var(--line)}
 body>header nav,body>header section{max-width:680px;margin:auto;padding:0 clamp(6px,2.7vw,16px);gap:0}
 body>header nav{height:48px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 body>header nav>button{min-height:44px;gap:6px;padding:0 5px;font:15px Arial,sans-serif;white-space:nowrap}
@@ -236,7 +235,7 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 .notice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
 .notice button[hidden]{display:none}
 @media print{.headingMenu,.notice{display:none}}
-@media(prefers-reduced-motion:reduce){body>header:before,body>header section{transition:none!important}}
+@media(prefers-reduced-motion:reduce){body>header{transition:none!important}}
 
 /* The marked shortcut stays clear of the faded edges. */
 body>header section{padding-inline:max(14px,env(safe-area-inset-right),env(safe-area-inset-left))}

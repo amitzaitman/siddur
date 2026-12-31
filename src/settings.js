@@ -131,7 +131,7 @@ function active(){
  const a=tab.getBoundingClientRect(),b=strip.getBoundingClientRect();
  strip.scrollBy({left:a.left+a.width/2-b.left-b.width/2,behavior:first||calm.matches?'auto':'smooth'})
 }
-// Reading on hides the strip. Scrolling back a little, following a link or reaching the top shows it.
+// Reading on hides the whole header. Scrolling back a little, following a link or reaching the top shows it.
 // Moves made by the page itself, and moves of a whole screen, are not reading.
 let turn=0,seen=0,jumped=false;
 function tuck(){
@@ -143,7 +143,11 @@ function tuck(){
  const down=!bar.classList.contains('tucked');
  // Measure from the furthest point reached in the other direction.
  turn=down?Math.min(turn,y):Math.max(turn,y);
- if(down?y-turn>40:turn-y>30){bar.classList.toggle('tucked',down);turn=y}
+ if(down?y-turn>40:turn-y>30){
+  // Closing a menu returns the focus to its button, which would keep the header in view.
+  if(down&&bar.contains(document.activeElement))document.activeElement.blur();
+  bar.classList.toggle('tucked',down);turn=y
+ }
 }
 addEventListener('click',e=>{
  if(!e.target.closest?.('a[href^="#"]'))return;

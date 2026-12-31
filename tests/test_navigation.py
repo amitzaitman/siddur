@@ -57,7 +57,7 @@ with sync_playwright() as api:
             page.evaluate("id=>document.getElementById(id).scrollIntoView()", heading)
             page.wait_for_function(f"{MARKED}==='{target}'")
 
-        # Reading on hides the strip without moving the text. Scrolling back shows it.
+        # Reading on hides the whole header without moving the text. Scrolling back shows it.
         page.locator('header section a[href="#s8_0"]').click()
         page.wait_for_function(f"{MARKED}==='#s8_0'")
         scroll(20)
@@ -66,20 +66,28 @@ with sync_playwright() as api:
         scroll(20); scroll(20)
         assert page.evaluate(TUCKED)
         assert page.evaluate("document.documentElement.scrollHeight") == height
-        page.wait_for_function("document.querySelector('header section').getBoundingClientRect().bottom<=48")
-        # What the strip covered can now be tapped.
-        assert page.evaluate("!document.elementFromPoint(innerWidth/2,70).closest('header')")
+        page.wait_for_function("document.querySelector('header').getBoundingClientRect().bottom<=-1")
+        # What the header covered can now be tapped.
+        assert page.evaluate("[2,24,70].every(y=>!document.elementFromPoint(innerWidth/2,y).closest('header'))")
         scroll(-10)
         assert page.evaluate(TUCKED)
         scroll(-25)
         assert not page.evaluate(TUCKED)
+        page.wait_for_function("document.querySelector('header').getBoundingClientRect().top===0")
+        page.locator('header nav button').first.click(trial=True)
         scroll(60)
         assert page.evaluate(TUCKED)
-        # A keyboard user who reaches the strip sees it.
+        # A keyboard user who reaches the header sees it.
         page.keyboard.press('Tab')
         page.evaluate("document.querySelector('header section a[href=\"#s8_0\"]').focus()")
         page.wait_for_function("document.querySelector('header section').getBoundingClientRect().top>=47")
         page.evaluate("document.activeElement.blur()")
+        # Closing a menu from the keyboard does not keep the header in view.
+        scroll(-60)
+        page.locator('header nav .displayBtn').click()
+        page.keyboard.press('Escape')
+        scroll(30); scroll(30)
+        page.wait_for_function("document.querySelector('header').getBoundingClientRect().bottom<=-1")
         page.evaluate("scrollTo(0,0)")
         page.wait_for_function(f"!({TUCKED})&&{MARKED}==='#todayBox'")
 
