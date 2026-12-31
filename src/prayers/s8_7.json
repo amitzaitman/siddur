@@ -68,7 +68,7 @@
     },
     {
       "type": "note",
-      "when": "!winter",
+      "when": "fullSiddur",
       "text": "בקיץ:"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "type": "note",
-      "when": "winter",
+      "when": "fullSiddur",
       "text": "בחורף:"
     },
     {
@@ -114,7 +114,8 @@
     },
     {
       "type": "markup",
-      "html": "<details class=\"explain\"><summary>טעה ולא אמר בחורף משיב הרוח…</summary>"
+      "html": "<details class=\"explain\"><summary>טעה ולא אמר בחורף משיב הרוח…</summary>",
+      "when": "winter"
     },
     {
       "type": "note",
@@ -235,13 +236,15 @@
     },
     {
       "type": "note",
-      "when": "tenDays",
+      "when": "fullSiddur",
       "text": "בעשי\"ת:"
     },
     {
-      "type": "note",
+      "type": "line",
       "when": "tenDays",
-      "text": "מִי כָמֽוֹךָ אָב הָרַחַמָן זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים:"
+      "text": "מִי כָמֽוֹךָ אָב הָרַחַמָן זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים:",
+      "part": "request",
+      "indent": 0
     },
     {
       "type": "note",

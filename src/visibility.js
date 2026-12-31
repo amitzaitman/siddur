@@ -16,7 +16,7 @@ function setupVisibility(){
   const items=links.map(a=>{
    const id=a.hash.slice(1),row=document.createElement('div'),b=button();
    row.className='prayerRow';a.before(row);row.append(a,b);
-   return {id,a,row,b,h:byId(id),title:a.textContent}
+   return {id,a,row,b,h:byId(id),get title(){return a.textContent}}
   });
   return {title,items,toggle,ch}
  });
@@ -48,6 +48,8 @@ function setupVisibility(){
  function render(){
   for(const x of items){
    const off=hidden.has(x.id);
+   const button=x.h.querySelector('.hideHere');
+   if(button)button.title='לחיצה מסתירה את '+x.title;
    for(const n of x.nodes||[])n.classList.toggle('userHidden',off);
    x.row.classList.toggle('muted',off);x.row.hidden=x.h.classList.contains('omitted')&&!off;
    describe(x.b,x.title,off);
@@ -102,7 +104,7 @@ function setupVisibility(){
   }
  }
  for(const g of groups)for(const x of g.items){
-  const b=document.createElement('button');b.type='button';b.className='hideHere';b.title='לחיצה מסתירה את '+x.title;
+  const b=document.createElement('button');b.type='button';b.className='hideHere';
   b.append(...x.h.childNodes);x.h.append(b);b.onclick=()=>hideHere(x,g)
  }
  for(const d of document.querySelectorAll('dialog'))d.addEventListener('toggle',dismiss);
@@ -131,7 +133,7 @@ function setupPrayerSearch(menu,groups,restore){
  const normalize=s=>s.normalize('NFD').replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7'״׳"]/g,'')
   .replace(/[\s·־–-]+/g,' ').trim();
  const entries=groups.flatMap(g=>g.items.map(item=>({
-  item,section:g.title,title:normalize(item.title),group:normalize(g.title)
+  item,section:g.title,group:normalize(g.title)
  })));
  function refresh(){
   const q=normalize(input.value);
@@ -143,7 +145,7 @@ function setupPrayerSearch(menu,groups,restore){
   // Keep liturgical order within each rank, and respect the calendar filter.
   const matches=[];
   for(const entry of entries){
-   const {item,title,group}=entry;
+   const {item,group}=entry,title=normalize(item.title);
    if(item.h.classList.contains('omitted'))continue;
    const rank=title===q?0:title.endsWith(" "+q)?1:title.includes(q)?2:group.includes(q)?3:-1;
    if(rank>=0)matches.push({...entry,rank});

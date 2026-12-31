@@ -18,7 +18,8 @@
   "blocks": [
     {
       "type": "markup",
-      "html": "<aside class=\"study\">״תתקבל״ אוספת אל הקדיש את תפילות כל בית ישראל. בבקשת השלום שאחריה חוזר הצירוף ״עלינו ועל כל ישראל״.</aside>"
+      "html": "<aside class=\"study\">״תתקבל״ אוספת אל הקדיש את תפילות כל בית ישראל. בבקשת השלום שאחריה חוזר הצירוף ״עלינו ועל כל ישראל״.</aside>",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "layout",
@@ -184,12 +185,12 @@
     },
     {
       "type": "line",
-      "text": "בְּרִיךְ הוּא לְעֵֽלָּא (בעשי\"ת",
+      "text": "בְּרִיךְ הוּא לְעֵֽלָּא",
       "indent": 1
     },
     {
       "type": "line",
-      "text": "וּלְ֒עֵֽלָּא מִכָּל) מִן כָּל בִּרְכָתָא וְשִׁירָתָא,",
+      "text": "<span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">וּלְ֒עֵֽלָּא מִכָּל</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> מִן כָּל</span> בִּרְכָתָא וְשִׁירָתָא,",
       "indent": 2
     },
     {
@@ -229,7 +230,7 @@
     },
     {
       "type": "line",
-      "text": "בְּרִיךְ הוּא לְעֵֽלָּא (בעשי\"ת וּלְ֒עֵֽלָּא מִכָּל) מִן כָּל בִּרְכָתָא וְשִׁירָתָא,",
+      "text": "בְּרִיךְ הוּא לְעֵֽלָּא <span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">וּלְ֒עֵֽלָּא מִכָּל</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> מִן כָּל</span> בִּרְכָתָא וְשִׁירָתָא,",
       "indent": 1
     },
     {
@@ -253,7 +254,8 @@
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -279,7 +281,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -299,7 +302,8 @@
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -330,7 +334,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -350,7 +355,8 @@
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -361,13 +367,13 @@
     },
     {
       "type": "line",
-      "text": "עוֹשֶׂה שָׁלוֹם",
+      "text": "עוֹשֶׂה <span data-when=\"!tenDays\">שָׁלוֹם </span><span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">הַשָּׁלוֹם</span><span data-when=\"fullSiddur\">)</span>",
       "indent": 0,
       "part": "summary"
     },
     {
       "type": "line",
-      "text": "(בעשי\"ת הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן",
+      "text": "בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן",
       "indent": 0
     },
     {
@@ -376,7 +382,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "!roshChodesh && !cholHamoed"
     },
     {
       "type": "markup",
@@ -387,7 +394,7 @@
     },
     {
       "type": "line",
-      "text": "עוֹשֶׂה שָׁלוֹם (בעשי\"ת הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן",
+      "text": "עוֹשֶׂה <span data-when=\"!tenDays\">שָׁלוֹם </span><span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">הַשָּׁלוֹם</span><span data-when=\"fullSiddur\">)</span> בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן",
       "indent": 0
     },
     {

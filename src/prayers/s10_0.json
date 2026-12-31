@@ -24,7 +24,7 @@
     },
     {
       "type": "markup",
-      "html": "<details class=\"explain\"><summary>בתענית ציבור ובעשי\"ת אומרים כאן אבינו…</summary>"
+      "html": "<details class=\"explain\"><summary>על אמירת אבינו מלכנו…</summary>"
     },
     {
       "type": "note",
@@ -180,7 +180,7 @@
     },
     {
       "type": "note",
-      "when": "tenDays",
+      "when": "fullSiddur",
       "text": "בעשי\"ת:"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "type": "note",
-      "when": "!tenDays",
+      "when": "fullSiddur",
       "text": "בתענית ציבור:"
     },
     {
@@ -946,7 +946,7 @@
     },
     {
       "type": "note",
-      "when": "tenDays",
+      "when": "fullSiddur",
       "text": "בעשרת ימי תשובה:"
     },
     {
@@ -1196,7 +1196,7 @@
     },
     {
       "type": "note",
-      "when": "!tenDays",
+      "when": "fullSiddur",
       "text": "בתענית ציבור"
     },
     {

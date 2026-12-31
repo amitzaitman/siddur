@@ -14,6 +14,7 @@ part = lambda *blocks, **extra: {'id':'x','title':'x','blocks':list(blocks),**ex
 
 build.validate(part(layout('deep',when='!winter && (rain || purim)'),close,layout('old',when='!winter && (rain || purim)'),close),known)
 for bad in (part(when='wintr'), part(when='winter &&'), part(when='winter rain'), part(when='winter & rain'), part(when=''),
+            part({'type':'line','text':'<span data-when="tenDay">שלום</span>'}),
             part(layout('deep',when='winter'),close,layout('old'),close),
             part(layout('deep')), part(close),
             part({'type':'markup','html':'</div>','when':'winter'})):
@@ -41,6 +42,18 @@ with sync_playwright() as api:
         assert got == want, (expression,got,want)
     ordinary = page.evaluate("Object.keys(dayContext(morning('2024-01-01')))")
     assert set(ordinary) == set(known), set(ordinary) ^ set(known)
+    # No unresolved alternatives on a weekday, even on special reading days.
+    assert page.evaluate("""names=>{
+      for(let i=0;i<9862;i++){
+        const date=new Date(Date.UTC(2024,0,1+i)).toISOString().slice(0,10);
+        const cal=morning(date),ctx=dayContext(cal);
+        if(cal.day===7||cal.flags&32)continue;
+        if(ctx.fullSiddur||names.some(key=>typeof ctx[key]!=='boolean'))return false;
+        if(ctx.tenDays!==(cal.month==='תשרי'&&cal.dayOfMonth<=10))return false;
+        if(ctx.cholHamoed!==(ctx.pesach||ctx.sukkot)||ctx.pesach&&ctx.sukkot)return false;
+      }
+      return true
+    }""",list(known))
     # Text added to a prayer does not move the conditions to other text.
     moved = page.evaluate("""()=>{
      const main=document.querySelector('main'),names=nodes=>[...nodes].map(n=>n.textContent).sort().join('|');

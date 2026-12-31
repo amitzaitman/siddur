@@ -154,10 +154,14 @@ def check_condition(text, known):
 
 class Balance(HTMLParser):
     """Check that a prayer closes every element that it opens."""
-    def __init__(self):
+    def __init__(self, known):
         super().__init__()
         self.open = []
+        self.known = known
     def handle_starttag(self, tag, attrs):
+        for key, value in attrs:
+            if key == 'data-when':
+                check_condition(value or '', self.known)
         if tag not in ('hr','br'):
             self.open.append(tag)
     def handle_startendtag(self, tag, attrs):
@@ -179,7 +183,7 @@ def validate(section, known):
                 raise ValueError('deep and old layouts have different conditions')
         analyse(section)
         for part in ('intro','blocks'):
-            balance = Balance()
+            balance = Balance(known)
             balance.feed(''.join(map(render,section.get(part,[]))))
             balance.close()
             if balance.open:

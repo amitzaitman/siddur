@@ -123,18 +123,38 @@
     },
     {
       "type": "note",
-      "when": "tenDays",
+      "when": "fullSiddur",
       "text": "בעשי\"ת יסיים:"
     },
     {
-      "type": "note",
-      "when": "tenDays",
-      "text": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַמִּשְׁפָּט:"
+      "type": "markup",
+      "html": "<article>",
+      "when": "tenDays"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "הַמֶּֽלֶךְ הַמִּשְׁפָּט:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
     },
     {
       "type": "markup",
       "when": "tenDays",
-      "html": "<details class=\"explain\"><summary>בכל השנה אם אמר המלך המשפט…</summary>"
+      "html": "<details class=\"explain\"><summary>אם טעה בחתימה…</summary>"
     },
     {
       "type": "note",

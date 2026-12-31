@@ -41,36 +41,45 @@ function customs(cal){
 }
 // Values for the names in src/conditions.json. A name that is left out is undecided,
 // and the text that depends on it stays visible.
-function dayContext(cal,choice=''){
+function dayContext(cal,choice='',purimDay=14){
  if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true};
  const f=cal.flags,rule=customs(cal);
+ // In Israel the mention of rain starts before the request for rain (7 Cheshvan).
+ const winter=!!(f&1),cholHamoed=!!(f&64);
+ const purim=!!(f&256)&&cal.dayOfMonth===purimDay,mondayThursday=[2,5].includes(cal.day);
  const context={
   fullSiddur:false,
+  winter,rain:winter&&cal.month!=='תשרי'&&(cal.month!=='חשון'||cal.dayOfMonth>=7),
+  tenDays:!!(f&4),roshChodesh:!!(f&8),fast:!!(f&16),chanukah:!!(f&128),
+  cholHamoed,pesach:cholHamoed&&cal.month==='ניסן',sukkot:cholHamoed&&cal.month==='תשרי',
+  purim,torahReading:(f&256)&&!purim?mondayThursday:!!cal.portion,
   tachanun:choice?choice==='yes':rule.tachanun!=='no',
   lamnatzeach:rule.lamnatzeach,avinuMalkeinu:rule.avinu,mizmorLetodah:rule.todah,
-  mondayThursday:[2,5].includes(cal.day)
+  mondayThursday
  };
  for(let i=1;i<=6;i++)context['day'+i]=i===cal.day;
- // On these days the reader is told to check the rest of the order.
- if(isSpecial(cal))return context;
- return Object.assign(context,{
-  winter:!!(f&1),rain:!!(f&2),tenDays:!!(f&4),roshChodesh:!!(f&8),chanukah:!!(f&128),
-  cholHamoed:false,purim:false,torahReading:!!cal.portion
- })
+ return context
 }
-function isSpecial(cal){return !!(cal.flags&(64|256))||cal.event==='ט׳ באב'}
 function setupToday(){
  const el=id=>document.getElementById(id),date=el('morningDate'),mode=el('dayMode'),desc=el('todayDesc'),field=el('portion'),choice=el('tachanunChoice');
- const conditional=conditionalNodes(document.querySelector('main'));
+ const conditional=conditionalNodes(document.querySelector('main')),purimDay=el('purimDay');
+ const kaddish=el('s13_17'),title=kaddish.textContent;
+ try{if(localStorage.getItem('siddur-purim')==='15')purimDay.value='15'}catch{}
  let activeDate=israelMorning(),enabled=true;
  try{enabled=localStorage.getItem('shacharit-mode')!=='all'}catch{}
  date.value=activeDate;
  function apply(){
-  const cal=morning(date.value),d=cal?.day,f=cal?.flags||0,r=cal?.portion||0;
-  const work=cal&&d!==7&&!(f&32),auto=enabled&&work,normal=auto&&!isSpecial(cal);
-  const context=dayContext(auto?cal:null,choice.value),rule=auto?customs(cal):null,said=context.tachanun;
+  const cal=morning(date.value),d=cal?.day,f=cal?.flags||0;
+  const work=cal&&d!==7&&!(f&32),auto=enabled&&work;
+  const context=dayContext(auto?cal:null,choice.value,Number(purimDay.value)),rule=auto?customs(cal):null,said=context.tachanun;
+  // Both Adar dates are flagged in the table. Only the local Purim has a special reading.
+  const r=auto&&(f&256)&&!context.purim?0:cal?.portion||0;
   const hide=hiddenNodes(conditional,context);
   choice.disabled=!auto;
+  purimDay.parentElement.hidden=!(auto&&f&256);
+  const name=context.roshChodesh||context.cholHamoed?'חצי קדיש':title;
+  (kaddish.querySelector('button')||kaddish).textContent=name;
+  document.querySelector('#order a[href="#s13_17"]').textContent=name;
   for(const n of document.querySelectorAll('.omitted'))n.classList.remove('omitted');
   hide.forEach(n=>n.classList.add('omitted'));
   el('songLink').href=auto?'#day'+d:'#s15_0';
@@ -80,15 +89,21 @@ function setupToday(){
   el('dateLine').textContent=cal?[(d===7?'שבת':'יום '+dayName),cal.date,f&8?'ראש חודש':'',cal.event].filter(Boolean).join(' · '):'בחירת תאריך';
   mode.textContent=enabled?'הצגת הסידור המלא':'התאמה לתאריך';
   mode.setAttribute('aria-pressed',String(enabled));
-  desc.textContent=!enabled?'כל החלופות מוצגות לבחירה ידנית.':!work?'הסידור מיועד לימי חול. מוצג הנוסח המלא ללא סינון.':!normal?'הותאמו שיר של יום, תחנון ולמנצח. יש לבדוק את שאר סדר היום המיוחד.':[(f&1?'משיב הרוח':'מוריד הטל'),(f&2?'טל ומטר':'ברכה'),r>0?field.selectedOptions[0].textContent:r<0?'קריאה מיוחדת · יש לעיין בחומש':''].filter(Boolean).join(' · ');
+  desc.textContent=!enabled?'כל החלופות מוצגות לבחירה ידנית.':!work?'הסידור מיועד לימי חול. מוצג הנוסח המלא ללא סינון.':[
+   context.winter?'משיב הרוח':'מוריד הטל',context.rain?'טל ומטר':'ברכה',
+   context.tenDays?'עשרת ימי תשובה':'',context.roshChodesh||context.cholHamoed?'יעלה ויבוא':'',
+   context.chanukah||context.purim?'על הנסים':'',r>0?field.selectedOptions[0].textContent:''
+  ].filter(Boolean).join(' · ');
   if(auto){
    desc.textContent+=' · '+(said?'תחנון':'ללא תחנון')+(choice.value?' (בחירה ידנית)':rule.tachanun==='varies'?' (המנהגים חלוקים)':'');
-   if(rule.hallel)desc.textContent+=' · הלל אינו כלול בסידור';
+   if(rule.hallel)desc.textContent+=context.roshChodesh||context.cholHamoed?' · הלל ומוסף אינם כלולים':' · הלל אינו כלול בסידור';
+   if(r<0)desc.textContent+=' · יש לבדוק את קריאת היום בחומש';
+   if(!r&&context.torahReading)desc.textContent+=' · יש לבחור את פרשת השבוע';
+   if(cal.event==='ט׳ באב')desc.textContent+=' · אין כאן סדר מלא לתשעה באב';
   }
   el('readHint').textContent=r<0&&auto?'הקריאה המיוחדת ליום זה אינה כלולה. אין להשתמש בקריאה השבועית הרגילה.':'בחירה ידנית זמינה לכל פרשה, לראש חודש ולתענית ציבור רגילה.';
-  el('readingLink').hidden=!!(auto&&r<=0);
+  el('readingLink').hidden=!!(auto&&(!context.torahReading||r<0));
   el('dayPanel').open=false;
-  if(auto&&r<0&&!normal)desc.textContent+=' · הקריאה המיוחדת אינה כלולה';
   document.dispatchEvent(new Event('calendar-applied'));
   if(location.hash&&hide.has(el(location.hash.slice(1))))history.replaceState(null,'',location.pathname);
  }
@@ -96,7 +111,11 @@ function setupToday(){
  mode.onclick=()=>{enabled=!enabled;try{localStorage.setItem('shacharit-mode',enabled?'date':'all')}catch{}update()};
  // A manual choice (a brit, a bridegroom, a house of mourning) holds for one date only.
  choice.onchange=()=>{apply();el('dayPanel').open=true};
- date.onchange=()=>{if(date.validity.valid&&date.value){enabled=true;choice.value='';update()}};
+ purimDay.onchange=()=>{
+  try{localStorage.setItem('siddur-purim',purimDay.value)}catch{}
+  apply();el('dayPanel').open=true
+ };
+ date.onchange=()=>{if(date.validity.valid&&date.value){enabled=true;choice.value='';try{localStorage.removeItem('shacharit-mode')}catch{}update()}};
  document.querySelector('header a[href="#todayBox"]').onclick=()=>{el('dayPanel').open=true};
  el('resetDay').onclick=()=>{date.value=activeDate=israelMorning();enabled=true;choice.value='';try{localStorage.removeItem('shacharit-mode')}catch{}update()};
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&date.value===activeDate&&israelMorning()!==activeDate){date.value=activeDate=israelMorning();choice.value='';apply()}});

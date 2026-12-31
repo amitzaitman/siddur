@@ -221,7 +221,7 @@
     },
     {
       "type": "line",
-      "text": "לְעֵֽלָּא (בעשי\"ת וּלְ֒עֵֽלָּא מִכָּל) מִן כָּל בִּרְכָתָא וְשִׁירָתָא,",
+      "text": "לְעֵֽלָּא <span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">וּלְ֒עֵֽלָּא מִכָּל</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> מִן כָּל</span> בִּרְכָתָא וְשִׁירָתָא,",
       "indent": 0,
       "part": "praise"
     },

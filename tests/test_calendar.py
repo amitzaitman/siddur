@@ -48,6 +48,17 @@ STATE = """() => {
   ten:shown('אבינומלכנוכתבנו'), fast:shown('אבינומלכנוזכרנולחיים')};
 }"""
 SET = "d=>{const i=document.getElementById('morningDate');i.value=d;i.onchange()}"
+# Check rendered words, including alternatives within a single line. textContent
+# includes both alternatives even when the reader sees only one.
+WORDS = """id=>{
+ const start=document.getElementById(id),lines=[];
+ for(let e=start.nextElementSibling;e&&!e.hasAttribute('data-scope');e=e.nextElementSibling){
+  for(const line of e.matches('.l')?[e]:e.querySelectorAll('.l')){
+   if(line.offsetHeight)lines.push(line.innerText);
+  }
+ }
+ return lines.join('').normalize('NFD').replace(/[^א-ת]/g,'')
+}"""
 
 with sync_playwright() as api:
     browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
@@ -73,6 +84,61 @@ with sync_playwright() as api:
     page.evaluate(SET,'2025-01-10')
     assert page.evaluate(STATE)['fast']
 
+    def words(section):
+        return page.evaluate(WORDS,section)
+
+    page.locator('details:has(.prayerBody)').evaluate_all('items=>items.forEach(d=>d.open=true)')
+    for classic in (False,True):
+        if classic:
+            page.evaluate('switchDepth()')
+        for date,ten in [('2024-10-06',True),('2024-10-15',False)]:
+            page.evaluate(SET,date)
+            # The first date is also the postponed Fast of Gedaliah.
+            assert page.get_by_text('בתענית ציבור אומר כאן',exact=False).is_visible()==(date=='2024-10-06')
+            for section in ('s4_3','s6_5','s11_26','s13_17','hoshienu','s17_0','s18_12','s19_5'):
+                kaddish = words(section)
+                assert ('לעלאולעלאמכלברכתא' in kaddish)==ten, (date,section)
+                assert ('לעלאמןכלברכתא' in kaddish)!=ten, (date,section)
+                assert 'בעשית' not in kaddish
+                if section not in ('s6_5','s11_26'):
+                    assert ('עושההשלוםבמרומיו' in kaddish)==ten, section
+                    assert ('עושהשלוםבמרומיו' in kaddish)!=ten, section
+            for section,special,ordinary in [
+                ('s8_33','המלךהקדוש','האלהקדוש'),('s8_63','המלךהמשפט','מלךאהבצדקהומשפט'),
+                ('s8_121','עשההשלוםבמרומיו','עשהשלוםבמרומיו')]:
+                prayer=words(section)
+                assert (special in prayer)==ten and (ordinary in prayer)!=ten, (date,section,prayer)
+            for section,line in [('s6_0','ממעמקיםקראתיך'),('s8_1','זכרנולחיים'),('s8_7','מיכמוךאבהרחמן'),
+                                 ('s8_91','וכתובלחייםטובים'),('s8_115','בספרחייםברכה')]:
+                assert (line in words(section))==ten, (date,section)
+        for date,occasion in [('2024-01-02',''),('2024-04-25','חגהמצותהזה'),('2024-10-18','חגהסכותהזה'),
+                              ('2024-12-31','ראשהחדשהזה'),('2024-03-24',''),('2024-08-13','')]:
+            page.evaluate(SET,date)
+            prayer=words('s8_81')
+            assert ('יעלהויבא' in prayer)==bool(occasion)
+            for label in ('חגהמצותהזה','חגהסכותהזה','ראשהחדשהזה'):
+                assert (label in prayer)==(label==occasion), date
+            assert ('תתקבלצלותהון' in words('s13_17'))!=bool(occasion)
+            assert page.locator('#s13_17').inner_text()==('חצי קדיש' if occasion else 'קדיש תתקבל')
+            thanks=words('s8_91')
+            assert ('בימימרדכיואסתר' in thanks)==(date=='2024-03-24')
+            assert ('בימימתתיהו' in thanks)==(date=='2024-12-31')
+            assert 'המלךהקדוש' not in words('s8_33')
+    page.evaluate('switchDepth()')
+    for date,winter,rain in [('2024-10-18',False,False),('2024-10-25',True,False),
+                             ('2024-11-07',True,False),('2024-11-08',True,True),('2024-03-24',True,True)]:
+        page.evaluate(SET,date)
+        seasonal,request=words('s8_7'),words('s8_53')
+        assert ('משיבהרוח' in seasonal)==winter and ('מורידהטל' in seasonal)!=winter
+        assert ('ותןטלומטרלברכה' in request)==rain and ('ותןברכה' in request)!=rain
+    page.click('header a[href="#todayBox"]')
+    page.select_option('#purimDay','15')
+    assert 'בימימרדכיואסתר' not in words('s8_91')
+    assert not page.evaluate(STATE)['reading']
+    page.evaluate(SET,'2024-03-25')
+    assert 'בימימרדכיואסתר' in words('s8_91')
+    assert page.evaluate(STATE)['reading']
+
     # A manual choice overrides the calendar for the displayed date only.
     choice = page.locator('#tachanunChoice')
     page.evaluate(SET,'2024-01-01')
@@ -92,6 +158,8 @@ with sync_playwright() as api:
     page.click('header a[href="#todayBox"]')
     page.click('#dayMode')
     assert not page.locator('main>h2.omitted').count() and choice.is_disabled()
+    assert 'בעשית' in words('s4_3')
+    assert 'המלךהקדוש' in words('s8_33') and 'האלהקדוש' in words('s8_33')
     assert not errors, errors
     print(len(DAYS),'days OK')
     browser.close()

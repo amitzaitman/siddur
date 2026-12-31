@@ -112,7 +112,7 @@
     },
     {
       "type": "note",
-      "when": "roshChodesh || cholHamoed",
+      "when": "fullSiddur",
       "text": "בראש חדש ובחול המועד אומרים זה:"
     },
     {
@@ -238,7 +238,7 @@
     },
     {
       "type": "markup",
-      "when": "roshChodesh || cholHamoed",
+      "when": "roshChodesh",
       "html": "<article>"
     },
     {
@@ -247,7 +247,8 @@
     {
       "type": "line",
       "text": "לר\"ח:",
-      "indent": 0
+      "indent": 0,
+      "when": "fullSiddur"
     },
     {
       "type": "paragraph"
@@ -264,7 +265,7 @@
     },
     {
       "type": "markup",
-      "when": "cholHamoed",
+      "when": "pesach",
       "html": "<article>"
     },
     {
@@ -273,7 +274,8 @@
     {
       "type": "line",
       "text": "לפסח:",
-      "indent": 0
+      "indent": 0,
+      "when": "fullSiddur"
     },
     {
       "type": "paragraph"
@@ -290,7 +292,7 @@
     },
     {
       "type": "markup",
-      "when": "cholHamoed",
+      "when": "sukkot",
       "html": "<article>"
     },
     {
@@ -299,7 +301,8 @@
     {
       "type": "line",
       "text": "לסכות:",
-      "indent": 0
+      "indent": 0,
+      "when": "fullSiddur"
     },
     {
       "type": "paragraph"

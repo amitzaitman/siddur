@@ -79,7 +79,7 @@ function setupBookmark(menu,items){
    const target=destination(item);
    resume.disabled=!target;
    resume.querySelector('bdi').textContent=(target?'חזרה ל':'סימנייה · ')+item.title;
-   resume.querySelector('span').textContent=target?(target===item.h?'':target.textContent.trim()):
+   resume.querySelector('span').textContent=target?(target===item.h?'':target.innerText.trim()):
     item.h.classList.contains('userHidden')?'הקטע מוסתר':'הקטע אינו מוצג כעת';
    if(here&&target&&here.id===mark.id){
     const block=blocks(item)[here.block];

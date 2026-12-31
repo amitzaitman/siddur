@@ -904,11 +904,12 @@
     },
     {
       "type": "markup",
-      "html": "<details class=\"explain\"><summary>כל ימות השנה כשאין מוסף אומר…</summary>"
+      "html": "<details class=\"explain\"><summary>סדר התפילה לפני מוסף</summary>",
+      "when": "roshChodesh || cholHamoed"
     },
     {
       "type": "note",
-      "text": "כל ימות השנה כשאין מוסף אומר הש\"ץ קדיש תתקבל אחר ובא לציון. אבל כשיש מוסף אומר הש\"ץ רק חצי קדיש על סדר קדושה ומתפללין מוסף. ובר\"ח חולצין התפילין קודם תפלת מוסף."
+      "text": "<span data-when=\"fullSiddur\">כל ימות השנה כשאין מוסף אומר הש\"ץ קדיש תתקבל אחר ובא לציון. אבל </span>כשיש מוסף אומר הש\"ץ רק חצי קדיש על סדר קדושה ומתפללין מוסף. <span data-when=\"roshChodesh\">ובר\"ח חולצין התפילין קודם תפלת מוסף.</span>"
     },
     {
       "type": "markup",

@@ -402,7 +402,7 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">עֹשֶׂה</span> (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו",
+      "text": "<span class=\"request\">עֹשֶׂה</span> <span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">הַשָּׁלוֹם</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> שָׁלוֹם</span> בִּמְרוֹמָיו",
       "indent": 0,
       "part": "request"
     },
@@ -438,7 +438,7 @@
     },
     {
       "type": "line",
-      "text": "<span class=\"request\">עֹשֶׂה</span> (בעשי\"ת הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן:",
+      "text": "<span class=\"request\">עֹשֶׂה</span> <span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">הַשָּׁלוֹם</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> שָׁלוֹם</span> בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן:",
       "indent": 0
     },
     {
