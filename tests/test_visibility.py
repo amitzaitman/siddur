@@ -21,6 +21,23 @@ with sync_playwright() as api:
         notice = page.locator('.hideNotice')
         saved = "JSON.parse(localStorage.getItem('siddur-hidden-v1')||'[]')"
 
+        # Secondary headings stay navigable without interrupting the prayer.
+        assert page.evaluate("""()=>[...document.querySelectorAll('header section a')]
+            .every(a=>!document.querySelector(a.hash).matches('.subheading'))""")
+        detail = page.locator('#s7_22')
+        assert detail.evaluate('e=>e.offsetHeight') == 1
+        assert page.locator('#s8_39').evaluate('e=>e.offsetHeight') == 1
+        detail.evaluate('e=>e.scrollIntoView()')
+        assert 90 <= page.evaluate(top, 's7_22') <= 131
+        detail.locator('button').focus()
+        assert detail.evaluate('e=>e.offsetHeight') > 1
+        page.click('.displayBtn')
+        page.click('[data-layer=structure]')
+        assert detail.evaluate('e=>e.offsetHeight') > 1
+        page.click('[data-layer=structure]')
+        page.click('#options nav button')
+        assert detail.evaluate('e=>e.offsetHeight') == 1
+
         # Every prayer in the order can be hidden from its own heading.
         assert page.evaluate("""()=>[...document.querySelectorAll('#order .prayerRow a')]
             .every(a=>document.querySelector(a.hash).querySelector('.hideHere').textContent===a.textContent

@@ -204,6 +204,18 @@ def load_sections():
         result.append(section)
     return result
 
+# Keep major transitions and liturgical cues in the reading view. Other
+# section titles remain in the index and appear with the structure layer.
+LANDMARKS = set("""
+    s-5_0 s-4_0 s-3_0 s-2_0 s-1_0
+    s0_0 s1_0 s2_1 s3_0 s4_3
+    s5_0 s5_12 s5_14 s5_18 s5_37 s6_0 s6_5
+    s7_6 s7_16 s8_0 s8_20 kohanim
+    s9_0 s9_11 s10_0 s11_0 s11_26 s12_0
+    s13_0 s13_17 s13_24 s15_0 s16_0 s17_0
+    s18_0 s18_12 s19_0 s19_5 six principles
+""".split())
+
 def main():
     sections = load_sections()
     seen = set()
@@ -214,7 +226,8 @@ def main():
             raise ValueError(key)
         seen.add(key)
         tag = 'h'+str(section.get('level',2))
-        heading = '<'+tag+' id="'+escape(key)+'">'+section['title']+'</'+tag+'>'
+        detail = '' if key in LANDMARKS else ' class="subheading"'
+        heading = f'<{tag} id="{escape(key)}"{detail}>{section["title"]}</{tag}>'
         html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,analyse(section)))
         content.append(tagged(html,'scope',section.get('when','')))
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
