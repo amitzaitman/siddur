@@ -15,11 +15,11 @@ function displaySize(){
  const n=parseFloat(getComputedStyle(document.body).getPropertyValue('--size'));
  document.getElementById('fontValue').textContent=n;
  const buttons=document.querySelectorAll('.stepper button');
- buttons[0].disabled=n<=18;buttons[1].disabled=n>=39;return n;
+ buttons[0].disabled=n<=15;buttons[1].disabled=n>=39;return n;
 }
 function openDisplay(){displaySize();paintLeading();document.getElementById('options').showModal()}
 function size(d){
- const n=Math.min(39,Math.max(18,displaySize()+d));
+ const n=Math.min(39,Math.max(15,displaySize()+d));
  relayout(()=>{document.body.style.setProperty('--size',n+'px');displaySize()});
  try{localStorage.setItem('siddur-size',String(n))}catch{}
 }
@@ -38,7 +38,7 @@ function leading(d){
 }
 try{const n=Number(localStorage.getItem(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}catch{}
 paintLeading();
-try{const n=Number(localStorage.getItem('siddur-size'));if(n>=18&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
+try{const n=Number(localStorage.getItem('siddur-size'));if(n>=15&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
 // On a phone a single layout block can span many screens. Find the same
 // passage by counting letters, since line breaks differ between layouts.
