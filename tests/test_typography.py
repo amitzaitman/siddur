@@ -1,4 +1,4 @@
-"""Line spacing and the choice of typeface."""
+"""Line spacing, and the points and accents of the prayer typeface."""
 from playwright.sync_api import sync_playwright
 from common import launch, open_reader, LAID_OUT
 
@@ -27,7 +27,6 @@ PEAKS = """() => {
                 ink: (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 100}
     })
 }"""
-FACES = {'shofar': 'Shofar', 'david': 'TaameyDavid', 'hadasim': 'Hadasim', 'frank': 'TaameyFrank'}
 # Every point used in the prayers must leave ink. Compare a letter with and without it.
 MARKS = """() => {
     const c = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
@@ -44,7 +43,7 @@ MARKS = """() => {
         return draw(letter) === draw(letter + m)
     }).map(m => m.codePointAt(0).toString(16))
 }"""
-# The same two checks for the Torah passages with cantillation, which have their own face and spacing.
+# The same two checks for the Torah passages with cantillation, which also have accents.
 # Load every Torah reading, as a choice in the menu does, and mark its lines for the checks.
 READINGS = """() => {
     const box = document.getElementById('weekly');
@@ -66,8 +65,6 @@ with sync_playwright() as api:
         top = "document.getElementById('s5_18').getBoundingClientRect().top"
         page.evaluate("document.getElementById('s5_18').scrollIntoView()")
         y = page.evaluate(top)
-        assert page.locator('button[data-face]').evaluate_all('e=>e.map(b=>b.dataset.face)') == list(FACES)
-        assert page.evaluate('document.body.dataset.face') == 'shofar'
         page.click('.displayBtn')
         less, more = page.locator('#leading button').all()
         assert page.locator('#leading output').inner_text() == '100%'
@@ -79,42 +76,31 @@ with sync_playwright() as api:
         while less.is_enabled():
             less.click()
         assert page.locator('#leading output').inner_text() == '90%'
-        # At the tightest setting the points clear the line above in every face.
-        for face in FACES:
-            page.click(f'button[data-face={face}]')
-            for skin in ('light', 'night'):
-                page.evaluate('s=>changeLook(s)', skin)
-                assert page.evaluate("getComputedStyle(document.querySelector('main')).getPropertyValue('--face')").strip() == FACES[face]
-                room = page.evaluate(ROOM)
-                assert room['line'] >= room['ink'], (face, skin, room)
-                assert not points or skin != 'light' or page.evaluate(MARKS) == [], face
-                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-                page.click('.displayBtn')
-                assert page.locator('#options').evaluate('e=>e.scrollWidth<=e.clientWidth')
-        # The Torah passages: every accent is drawn and clears the line above, also where the face has none.
-        assert page.evaluate(READINGS) > 3000
-        for face in FACES:
-            page.evaluate('f=>{document.body.dataset.face=f}', face)
-            page.evaluate("Promise.all([...document.fonts].map(f=>f.load().catch(()=>0))).then(()=>1)")
-            room = page.evaluate(cantillated(ROOM))
-            assert room['line'] >= room['ink'], ('cantillation', face, room)
-            assert not points or page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
-            peaks = page.evaluate(PEAKS)
-            assert len(peaks) >= 7, peaks
-            assert all(1.3 < p['ratio'] < 1.5 and p['line'] >= p['ink'] for p in peaks), (face, peaks)
+        # At the tightest setting the points clear the line above.
+        assert page.evaluate("getComputedStyle(document.querySelector('main')).fontFamily.includes('Shofar')")
+        for skin in ('light', 'night'):
+            page.evaluate('s=>changeLook(s)', skin)
+            room = page.evaluate(ROOM)
+            assert room['line'] >= room['ink'], (skin, room)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            page.click('.displayBtn')
+            assert page.locator('#options').evaluate('e=>e.scrollWidth<=e.clientWidth')
+        assert not points or page.evaluate(MARKS) == []
+        # The Torah passages: every accent is drawn and clears the line above.
+        assert page.evaluate(READINGS) > 3000
+        room = page.evaluate(cantillated(ROOM))
+        assert room['line'] >= room['ink'], ('cantillation', room)
+        assert not points or page.evaluate(cantillated(MARKS)) == [], 'cantillation'
+        peaks = page.evaluate(PEAKS)
+        assert len(peaks) >= 7, peaks
+        assert all(1.3 < p['ratio'] < 1.5 and p['line'] >= p['ink'] for p in peaks), peaks
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         # A recurring word has no color of its own. The Name, a request and a seal do.
         color = "q=>{const e=document.querySelector(q);return getComputedStyle(e).color===getComputedStyle(e.closest('.l')).color}"
         assert page.evaluate(color, 'main .l:not(.seal-end) em')
         assert not page.evaluate(color, 'main .l .name')
         assert not page.evaluate(color, 'main .l .request')
         page.reload()
-        assert page.evaluate("document.body.dataset.face") == 'frank'
-        # A typeface that is no longer offered gives way to the default.
-        for old in ('keter', 'noto'):
-            page.evaluate("f=>localStorage.setItem('siddur-face-v1',f)", old)
-            page.reload()
-            assert page.evaluate("document.body.dataset.face") == 'shofar'
         assert page.evaluate("document.body.style.getPropertyValue('--leading')") == '0.9'
         assert not errors, errors
         print(width, 'typography OK', page.evaluate(ROOM))

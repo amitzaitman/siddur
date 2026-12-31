@@ -65,7 +65,6 @@ with TemporaryDirectory() as temp, ZipFile(ios / 'Shacharit-iPhone.zip') as arch
         preview.tap('#basicDisplay summary')
         assert preview.locator('.basicPanel').is_visible()
         preview.tap('label:has([value=large])')
-        preview.tap('label:has([value=shofar])')
         preview.tap('#basicSpace')
         preview.tap('#basicNight')
         preview.tap('#basicDisplay summary')

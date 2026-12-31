@@ -36,8 +36,7 @@ with sync_playwright() as api:
         # The line being read stays in place, also when the work runs to its end.
         page.wait_for_function(DONE)
         page.evaluate('scrollBy(0,4000)')
-        for change in ('size(1)', 'leading(1)', "document.querySelector('button[data-face=david]').click()",
-                       "document.querySelector('button[data-face=shofar]').click()", 'leading(-1)', 'size(-1)'):
+        for change in ('size(1)', 'leading(1)', 'leading(-1)', 'size(-1)'):
             y = page.evaluate(LINE)
             page.evaluate(change)
             page.wait_for_function(DONE)

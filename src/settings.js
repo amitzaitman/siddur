@@ -177,27 +177,13 @@ async function changeLook(key){
  const adjust=()=>{if(document.body.dataset.skin===key)restore()};
  adjust();await document.fonts.ready;adjust();active()
 }
-const faceButtons=[...document.querySelectorAll('button[data-face]')],faceKey='siddur-face-v1';
-function paintFace(name){
- document.body.dataset.face=name;
- for(const b of faceButtons)b.setAttribute('aria-pressed',String(b.dataset.face===name))
-}
-{
- const saved=recall(faceKey);
- paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'shofar')
-}
-for(const b of faceButtons)b.onclick=()=>{
- relayout(()=>paintFace(b.dataset.face),()=>document.fonts.ready);
- remember(faceKey,b.dataset.face);
- if(!currentFace)defaultFace()
-};
 const filePicker=document.querySelector('#fontFile'),resetFont=document.querySelector('#fontReset'),fontState=document.querySelector('#fontState');
 const storageKey='siddur-font-v1';
 let currentFace;
 async function defaultFace(){
  let available=false;
  try{available=(await document.fonts.load('24px LocalKoren','אָב')).length>0}catch{}
- fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן התפילה הוא '+faceButtons.find(b=>b.dataset.face===document.body.dataset.face).textContent+'. גופן אישי מקבל עדיפות.';
+ fontState.textContent=available?'הדפדפן זיהה גופן קורן במכשיר.':'גופן התפילה הוא שופר. גופן אישי מקבל עדיפות.';
 }
 async function setFace(data,name){
  const face=new FontFace('PersonalSiddur','url("'+data+'")');
@@ -231,9 +217,7 @@ resetFont.onclick=async()=>{
 };
 // Load the fonts of the text before it is shown, then lay out what is near the screen.
 function textFonts(){
- const face=getComputedStyle(document.body).getPropertyValue('--face').trim();
- return Promise.allSettled([face,'prayer',...(face==='Hadasim'?['Shofar']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
-  .concat(document.fonts.load('700 24px SiddurHeading','א')))
+ return Promise.allSettled([['24px Shofar','אָ'],['24px prayer','אָ'],['700 24px SiddurHeading','א']].map(f=>document.fonts.load(...f)))
 }
 // Keep native HTML controls available in file previews that do not run scripts.
 if(typeof document.getElementById('options').showModal==='function'){

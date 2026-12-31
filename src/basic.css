@@ -24,14 +24,10 @@ header nav>a.basic,#basicDisplay summary{
 .basicPanel fieldset div{display:flex;gap:6px;flex-wrap:wrap}
 .basicPanel label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}
 .basicPanel fieldset label{flex:1;justify-content:center;min-width:60px;border:1px solid var(--line);border-radius:10px}
-.basicPanel fieldset label:has([name=typeface]){min-width:40%}
 .basicPanel label:has(:checked){color:var(--markText)}
 .basicPanel fieldset label:has(:checked){background:var(--mark);border-color:var(--rule)}
 .basicPanel input{margin:0;width:16px;height:16px}
 .basicPanel small{margin-bottom:0}
-header:has([name=typeface][value=david]:checked)~main{{{body[data-face=david],.faces [data-face=david]}}}
-header:has([name=typeface][value=hadasim]:checked)~main{{{body[data-face=hadasim],.faces [data-face=hadasim]}}}
-header:has([name=typeface][value=frank]:checked)~main{{{body[data-face=frank],.faces [data-face=frank]}}}
 header:has(#basicSpace:checked)~main{--leading:1.3}
 /* Without scripts the ordinary prayer is shown, without the leader's repetition. */
 html:not(.interactive) :is(#chazan,a[href="#repeat"],.repeatChapter,#repeat,#repeat~:not(#s9_0,#s9_0~*)){display:none}
@@ -41,9 +37,7 @@ header:has([name=textSize][value=small]:checked)~main{--size:18px}
 header:has([name=textSize][value=large]:checked)~main{--size:29px}
 header:has([name=textSize][value=larger]:checked)~main{--size:35px}
 html:not(.interactive) body:has(#basicNight:checked){{{[data-skin="night"]}}}
-body:has([name=typeface][value=hadasim]:checked) :is(main .l.taam,#weekly .l){{{body[data-face=hadasim] :is(main .l.taam,#weekly .l)}}}
 @media (max-width:600px), (pointer:coarse) and (max-width:939px) and (max-height:500px){
- body:has([name=typeface][value=hadasim]:checked) :is(main .l.taam,#weekly .l){--scale:1.12}
  header:has([name=textSize][value=small]:checked)~main{--size:16px}
  header:has([name=textSize][value=large]:checked)~main{--size:24px}
  header:has([name=textSize][value=larger]:checked)~main{--size:30px}

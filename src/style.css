@@ -52,7 +52,7 @@ header .brand b,dialog nav b{font-size:18px}
 body,[data-skin=light]{--bar:#fffdf8;--paper:#fffdf8;--edge:#f3f1eb;--ink:#1c304a;--caption:#536278;--accent:#904322;--note:#86553f;--rule:#c9a87c;--hint:#f5f2ea;--line:#e8e3d8;--mark:#ece9e0;--markText:#1c304a;--head:SiddurHeading;--name:#056763;--request:#644598;--closing:#914019;--aloud:#f6e2bd}
 [data-skin="night"]{--bar:#20293c;--paper:#20293c;--edge:#151c2b;--ink:#f7efe2;--accent:#ffcb8d;--rule:#bd925e;--caption:#c0cbdc;--hint:#2b374c;--mark:#34465d;--markText:#ffe3b8;--note:#e8c3a0;--line:#46546b;--name:#85dfd1;--request:#d6bbff;--closing:#ffaead;--aloud:#5a4a35;color-scheme:dark}
 body{--own:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF";--gold:var(--accent);color:var(--ink);background:var(--edge)}
-main{background:var(--paper);font-family:var(--own),var(--face),prayer,serif;line-height:1.65}
+main{background:var(--paper);font-family:var(--own),Shofar,prayer,serif;line-height:1.65}
 header .brand svg{stroke:var(--accent)}header .brand span{color:var(--caption);border-color:var(--line)}
 main h2,main h3:not(.verse),header .brand b,dialog nav b{font-family:var(--head),SiddurHeading,sans-serif}
 main h3:not(.verse){color:var(--caption);text-align:start}
@@ -64,7 +64,7 @@ header nav .brand{padding:0 3px;color:var(--ink);min-height:42px}
 .looks button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:9px;text-align:right;padding:10px 12px;position:relative}
 .looks button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent)}
 .looks button[aria-pressed=true]:after{content:"✓";position:absolute;left:10px;top:9px;color:var(--accent)}
-.looks span{display:block;font:24px/1.6 var(--face),serif}
+.looks span{display:block;font:24px/1.6 Shofar,serif}
 .looks b{font:700 15px SiddurHeading;color:var(--accent)}
 #options{width:min(94%,390px);padding-bottom:5px}
 
@@ -76,10 +76,7 @@ body main .l.seal-start{margin-top:.42em}
 body:not(.quiet) main .name{color:var(--name)}
 body:not(.quiet) main .request{color:var(--request)}
 body:not(.quiet) main .seal-end{color:var(--closing)}
-@font-face{font-family:TaameyDavid;src:url(fonts/face2.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Shofar;src:url(fonts/Shofar.ttf) format("truetype");font-display:swap}
-@font-face{font-family:Hadasim;src:url(fonts/Hadasim.ttf) format("truetype");font-display:swap}
-@font-face{font-family:TaameyFrank;src:url(fonts/face3.ttf) format("truetype");font-display:swap}
 main .l,main .verse,main small{font-synthesis:none;font-kerning:normal;font-feature-settings:"mark" 1,"mkmk" 1}
 main small:lang(he){font-family:Arial,prayer,sans-serif}
 dialog .chapter{border-bottom:1px solid var(--line)}.chapter summary{font:17px SiddurHeading,Arial;cursor:pointer;padding:13px 6px}.chapter a{padding:10px 22px;border:0;color:var(--caption)}.chapter[open]{background:var(--hint);border-radius:9px}
@@ -87,7 +84,7 @@ dialog .chapter{border-bottom:1px solid var(--line)}.chapter summary{font:17px S
 .jump a{font:14px Arial;color:var(--markText);background:var(--mark);padding:9px 12px}
 #portion{width:100%;font:17px SiddurHeading;color:var(--ink);background:var(--hint);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin-bottom:.6em}
 #weekly h3{font-size:16px}main .deep .seal-end:before{display:none}
-.prayerBody{font:var(--size)/1.62 PersonalSiddur,LocalKoren,var(--face),prayer,serif;color:var(--ink)}
+.prayerBody{font:var(--size)/1.62 PersonalSiddur,LocalKoren,Shofar,prayer,serif;color:var(--ink)}
 body .omitted,body [hidden]{display:none!important}
 #todayBox{font:15px/1.5 Arial;color:var(--ink);margin:0 auto .8rem;scroll-margin-top:110px;text-align:start;padding:10px 0 8px;border-bottom:1px solid var(--line)}
 #dayPanel summary{cursor:pointer;font:16px SiddurHeading;color:var(--ink);padding:5px 0}
@@ -271,9 +268,10 @@ body>header section{padding-inline:max(14px,env(safe-area-inset-right),env(safe-
  }
 }
 
-/* Compact text. The tallest pointed line needs 1.16 of the letter size, so vowel points never touch the line above. */
-body{--line-base:1.36;--leading:1}
-body main,body[data-skin] main,body main .prayerBody{line-height:calc(var(--line-base) * var(--leading))}
+/* Compact text. At the tightest setting, 90%, the points and accents of Shofar still clear the line above. */
+body{--leading:1}
+body main{font-size:calc(var(--size) * 1.12);font-weight:400}
+body main,body main .prayerBody{line-height:calc(1.44 * var(--leading))}
 main p{margin-top:.2em}
 main article{margin:.3em 0}
 main hr{margin:.2em 0}
@@ -290,33 +288,16 @@ main details.explain{margin:3px 0}
 main .jump{margin-block:.15em .4em}
 body.show-structure:not(.classic) main .l.part-start{margin-top:.5em}
 
-/* Prayer typefaces. Size and line spacing are matched so that every face takes about the same room
-   and, at the tightest setting, its points clear the line above. */
-body[data-face=hadasim],.faces [data-face=hadasim]{--face:Hadasim;--scale:1.05;--line-base:1.28}
-body[data-face=david],.faces [data-face=david]{--face:TaameyDavid;--scale:1.1;--line-base:1.3}
-body[data-face=frank],.faces [data-face=frank]{--face:TaameyFrank;--scale:1.12;--line-base:1.3}
-body[data-face=shofar],.faces [data-face=shofar]{--face:Shofar;--scale:1.12;--line-base:1.44}
-body[data-face][data-skin] main{font-size:calc(var(--size) * var(--scale));font-weight:400}
-/* Torah passages with cantillation. Hadasim has no accents, so there they appear in Shofar.
-   Accents stand above and below the points, so these lines are a little higher. */
-main .l.taam,#weekly .l{line-height:max(1.29,calc(max(var(--line-base),1.42) * var(--leading)))}
-body[data-face=hadasim] :is(main .l.taam,#weekly .l){--line-base:1.44;font-family:var(--own),Shofar,prayer,serif;font-size:calc(1.067em * var(--peak,1))}
-/* Phones open with smaller letters and open lines: letters about 13px high, 37px from line to line.
-   The distance is the same in every face. */
+/* Phones open with smaller letters and open lines: letters about 13px high, 37px from line to line. */
 @media (max-width:600px), (pointer:coarse) and (max-width:939px) and (max-height:500px){
  body{--size:19px}
- body[data-skin] main,body main .prayerBody,main .l.taam,#weekly .l{line-height:calc(1.96 / var(--scale) * var(--leading))}
- body[data-face=hadasim] :is(main .l.taam,#weekly .l){--scale:1.12}
+ body main,body main .prayerBody{line-height:calc(1.75 * var(--leading))}
 }
-.faces button:before{display:none}
-.faces button{font:21px/1.5 var(--face),serif;padding:2px 6px}
 .typeLine+.typeLine{margin-top:8px}
-.faces{margin-top:10px}
 .stepper output{min-width:48px}
 
 /* The peaks of the prayer: Shema Yisrael and the verses of Kedusha. They are larger, with room around them. */
-main .peak{--peak:1.35}
-body main .l.peak,body main h3.peak{font-size:calc(1em * var(--peak));line-height:calc(1.6 * var(--leading))}
+body main .l.peak,body main h3.peak{font-size:1.35em;line-height:calc(1.6 * var(--leading))}
 body main h3.peak{margin:.75em 0;font-weight:400}
 main h3.peak>span{display:block}
 main .l.peak{margin-top:.75em}
