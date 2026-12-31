@@ -1,23 +1,15 @@
 """The page is laid out in steps. Positions must stay exact while the work is not done."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, reader, SHOWN
 
-book = (Path(__file__).resolve().parents[1] / 'Shacharit.html').as_uri()
-SHOWN = "!document.documentElement.classList.contains('loading')"
+book = reader.as_uri()
 DONE = SHOWN + "&&!waiting.length&&!document.querySelector('.later')"
 TOP = 'i=>document.getElementById(i).getBoundingClientRect().top'
 LINE = """()=>{window.testLine=lineAt(102);return testLine.getBoundingClientRect().top}"""
-engine = os.getenv('ENGINE', 'chromium')
 with sync_playwright() as api:
-    path = os.getenv('CHROME') or shutil.which('chromium') if engine == 'chromium' else None
-    browser = getattr(api, engine).launch(executable_path=path)
+    browser = launch(api)
     for width in (390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.goto(book)
+        page, errors = open_reader(browser, width, timeout=30000, url=book)
         page.wait_for_function(SHOWN)
         # The fonts are ready before the text is shown.
         assert page.evaluate("document.fonts.check('24px Shofar','אָ')")

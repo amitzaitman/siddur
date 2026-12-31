@@ -1,10 +1,7 @@
 """Line spacing and the choice of typeface."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, LAID_OUT
 
-reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 # The tallest pointed line of the page, as a share of the letter size, against the line height.
 ROOM = """() => {
     const c = document.createElement('canvas').getContext('2d');
@@ -58,18 +55,14 @@ CANTILLATED = ('main .l:not(.taam)', ':is(main .l.taam,#weekly .l)')
 def cantillated(script):
     return script.replace(*CANTILLATED).replace(".filter(e => !e.closest('#weekly'))", '').replace('.filter(e => e.offsetHeight)', '')
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320, 390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        page.set_default_timeout(4000)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
-        page.goto('https://reader.test/')
+        # The ink of a point depends on the typeface alone, so one width is enough.
+        points = width == 390
+        page, errors = open_reader(browser, width)
         ready = "document.fonts.ready.then(()=>document.fonts.check('24px Shofar','אָ'))"
         assert page.evaluate(ready)
-        # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
-        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        page.wait_for_function(LAID_OUT)
         top = "document.getElementById('s5_18').getBoundingClientRect().top"
         page.evaluate("document.getElementById('s5_18').scrollIntoView()")
         y = page.evaluate(top)
@@ -94,7 +87,7 @@ with sync_playwright() as api:
                 assert page.evaluate("getComputedStyle(document.querySelector('main')).getPropertyValue('--face')").strip() == FACES[face]
                 room = page.evaluate(ROOM)
                 assert room['line'] >= room['ink'], (face, skin, room)
-                assert page.evaluate(MARKS) == [], (face, skin)
+                assert not points or skin != 'light' or page.evaluate(MARKS) == [], face
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
                 page.click('.displayBtn')
                 assert page.locator('#options').evaluate('e=>e.scrollWidth<=e.clientWidth')
@@ -105,7 +98,7 @@ with sync_playwright() as api:
             page.evaluate("Promise.all([...document.fonts].map(f=>f.load().catch(()=>0))).then(()=>1)")
             room = page.evaluate(cantillated(ROOM))
             assert room['line'] >= room['ink'], ('cantillation', face, room)
-            assert page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
+            assert not points or page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
             peaks = page.evaluate(PEAKS)
             assert len(peaks) >= 7, peaks
             assert all(1.3 < p['ratio'] < 1.5 and p['line'] >= p['ink'] for p in peaks), (face, peaks)

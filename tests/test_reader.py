@@ -1,17 +1,12 @@
 from playwright.sync_api import sync_playwright
-from pathlib import Path
-import shutil, os
+from common import launch, open_reader, reader, LAID_OUT
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320,390,1280):
         phone = width < 600
-        page = browser.new_page(viewport={'width':width,'height':844},offline=True,
-                                is_mobile=phone,has_touch=phone)
-        page.set_default_timeout(3000)
-        errors = []
-        page.on('pageerror',lambda e:errors.append(str(e)))
+        page, errors = open_reader(browser,width,3000,'about:blank',is_mobile=phone,has_touch=phone)
         page.on('request',lambda r:errors.append(r.url) if not r.url.startswith(('file:','data:')) else None)
-        page.goto((Path(__file__).resolve().parents[1] / 'Shacharit.html').resolve().as_uri())
+        page.goto(reader.as_uri())
         page.evaluate('document.fonts.ready.then(()=>true)')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.click('.displayBtn',timeout=3000)
@@ -21,13 +16,13 @@ with sync_playwright() as api:
         page.evaluate("""document.querySelector('dialog a[href="#s7_16"]').nextElementSibling.click()""")
         page.reload()
         # Opening the page scrolls to its start, so wait for that before moving to a line.
-        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        page.wait_for_function(LAID_OUT)
         assert page.evaluate("localStorage.getItem('siddur-size-v2')") == ('20' if phone else '25')
         assert page.locator('header a[href="#s7_16"].userHidden').count()
         # A size chosen before phones opened at 19 keeps its proportion to the default.
         page.evaluate("localStorage.removeItem('siddur-size-v2');localStorage.setItem('siddur-size','24')")
         page.reload()
-        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        page.wait_for_function(LAID_OUT)
         assert page.evaluate('displaySize()') == (19 if phone else 24)
         assert page.evaluate("Array.from(document.querySelectorAll('header section a')).every(a=>document.querySelector(a.hash))")
         assert page.locator('#dateLine').inner_text()!='לוח התפילה'

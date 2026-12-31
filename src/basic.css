@@ -1,0 +1,50 @@
+/* Local HTML previews can disable scripts. Native disclosure and form controls
+   still work there, without a server or persistent storage.
+   settings.js removes this sheet when scripts run: its :has() rules make every change restyle the whole book. */
+html:not(.interactive) :is(.displayBtn,header button[aria-controls=order],#dayPanel,#order nav button){display:none}
+html:not(.interactive) header .brand{pointer-events:none}
+html:not(.interactive) #order .chapter summary{min-height:44px}
+html:not(.interactive) #order:target{display:block;position:fixed;inset:0;margin:auto;z-index:6;overflow:auto}
+header nav>a.basic,#basicDisplay summary{
+ display:flex;align-items:center;gap:6px;font:15px Arial,sans-serif;min-height:44px;padding:0 5px;cursor:pointer
+}
+#basicDisplay{justify-self:end}
+#basicDisplay summary::-webkit-details-marker{display:none}
+#basicDisplay[open] summary{color:var(--accent)}
+#basicDisplay[open] summary:after{content:'×';font-size:20px}
+#basicDisplay[open] svg{display:none}
+.basicPanel{
+ position:absolute;top:48px;inset-inline:0;margin:auto;z-index:2;
+ width:min(100%,410px);max-height:calc(100dvh - 60px);overflow:auto;overscroll-behavior:contain;
+ padding:14px 16px;background:var(--paper);color:var(--ink);border-radius:0 0 18px 18px;
+ box-shadow:0 12px 36px #17263740;accent-color:var(--accent)
+}
+.basicPanel fieldset{border:none;padding:0;margin:0 0 12px;min-width:0}
+.basicPanel legend{font:16px SiddurHeading,Arial;margin-bottom:6px}
+.basicPanel fieldset div{display:flex;gap:6px;flex-wrap:wrap}
+.basicPanel label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}
+.basicPanel fieldset label{flex:1;justify-content:center;min-width:60px;border:1px solid var(--line);border-radius:10px}
+.basicPanel fieldset label:has([name=typeface]){min-width:40%}
+.basicPanel label:has(:checked){color:var(--markText)}
+.basicPanel fieldset label:has(:checked){background:var(--mark);border-color:var(--rule)}
+.basicPanel input{margin:0;width:16px;height:16px}
+.basicPanel small{margin-bottom:0}
+header:has([name=typeface][value=david]:checked)~main{{{body[data-face=david],.faces [data-face=david]}}}
+header:has([name=typeface][value=hadasim]:checked)~main{{{body[data-face=hadasim],.faces [data-face=hadasim]}}}
+header:has([name=typeface][value=frank]:checked)~main{{{body[data-face=frank],.faces [data-face=frank]}}}
+header:has(#basicSpace:checked)~main{--leading:1.3}
+/* Without scripts the ordinary prayer is shown, without the leader's repetition. */
+html:not(.interactive) :is(#chazan,a[href="#repeat"],.repeatChapter,#repeat,#repeat~:not(#s9_0,#s9_0~*)){display:none}
+
+/* The controls set what the scripts otherwise set. build.py replaces a selector in double braces with the declarations of that rule in style.css. */
+header:has([name=textSize][value=small]:checked)~main{--size:18px}
+header:has([name=textSize][value=large]:checked)~main{--size:29px}
+header:has([name=textSize][value=larger]:checked)~main{--size:35px}
+html:not(.interactive) body:has(#basicNight:checked){{{[data-skin="night"]}}}
+body:has([name=typeface][value=hadasim]:checked) :is(main .l.taam,#weekly .l){{{body[data-face=hadasim] :is(main .l.taam,#weekly .l)}}}
+@media (max-width:600px), (pointer:coarse) and (max-width:939px) and (max-height:500px){
+ body:has([name=typeface][value=hadasim]:checked) :is(main .l.taam,#weekly .l){--scale:1.12}
+ header:has([name=textSize][value=small]:checked)~main{--size:16px}
+ header:has([name=textSize][value=large]:checked)~main{--size:24px}
+ header:has([name=textSize][value=larger]:checked)~main{--size:30px}
+}

@@ -1,7 +1,8 @@
 """Check the condition engine, its vocabulary and the validation in build.py."""
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, reader
 from pathlib import Path
-import json, os, shutil, sys
+import json, sys
 
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root))
@@ -31,9 +32,8 @@ for section in build.load_sections():
 assert used == set(known), used ^ set(known)
 
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
-    page = browser.new_page(offline=True)
-    page.goto((root/'Shacharit.html').as_uri())
+    browser = launch(api)
+    page, _ = open_reader(browser,url=reader.as_uri())
     # yes, no and an undecided name
     for expression, want in {'y':True,'n':False,'u':None,'!n':True,'!u':None,'y && u':None,'n && u':False,'u && n':False,
                              'y || u':True,'u || y':True,'n || u':None,'!(y && n)':True,'n && n || y':True,

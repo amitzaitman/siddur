@@ -108,7 +108,7 @@ function setupBookmark(menu,items){
   const target=destination(items.find(x=>x.id===mark.id));
   if(!target){refresh();return}
   menu.close();
-  jumped=true;bar.classList.remove('tucked');
+  showBar();
   scrollBy(0,target.getBoundingClientRect().top-102);
   active()
  };

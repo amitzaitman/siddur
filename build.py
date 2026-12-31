@@ -21,6 +21,9 @@ PARTS = ('opening','praise','request','reason','thanks','summary','seal')
 def consonants(word):
     return re.sub('[\u0591-\u05bd\u05bf-\u05c7\u034f\u200d]','',word)
 
+def plain(html):
+    return re.sub('<[^>]*>','',html)
+
 def analyse(section):
     """Turn the analysis fields into classes. No text is added to the prayer.
 
@@ -95,10 +98,11 @@ def analyse(section):
                 raise ValueError('a parallel group needs two members')
             classes += ['par','par-'+place]+(['par-last'] if last else [])
         def mark(match):
-            level = forms.get(consonants(re.sub('<[^>]*>','',match[0])))
+            form = consonants(plain(match[0]))
+            level = forms.get(form)
             if not level:
                 return match[0]
-            found[container].add(consonants(re.sub('<[^>]*>','',match[0])))
+            found[container].add(form)
             return f'<span class="lead lead{level}">{match[0]}</span>'
         if forms:
             # In an acrostic the first letter has its own emphasis: <em>X</em>YZ.
@@ -115,9 +119,9 @@ def render(b):
 
 def spoken(blocks):
     """The letters that the leader says aloud, for comparing the two layouts."""
-    return ''.join(re.sub('[^א-ת]','',re.sub('<[^>]*>','',b['text'])) for b in blocks if b.get('aloud'))
+    return re.sub('[^א-ת]','',''.join(plain(b['text']) for b in blocks if b.get('aloud')))
 
-def without_notes(blocks):
+def for_repetition(blocks):
     """Copy the blocks of a prayer for the leader's repetition.
 
     Study notes, explanations and links are left out. A block with "repeat": false belongs
@@ -127,21 +131,14 @@ def without_notes(blocks):
     for source in blocks:
         b = dict(source)
         repeat = b.pop('repeat', None)
-        if b['type'] == 'markup':
-            html = b['html']
-            if inside:
-                if '</details>' not in html:
-                    continue
-                html, inside = html.split('</details>',1)[1], False
-            html = re.sub(r'<aside.*?</aside>|<nav.*?</nav>|<details.*?</details>','',html,flags=re.S)
-            if '<details' in html:
-                html, inside = html.split('<details',1)[0], True
-            b['html'] = html
-            if not html:
-                continue
-        elif inside:
-            continue
-        if repeat is False:
+        html = b.get('html','')
+        if re.search('.<(aside|nav|details)|</details>.',html,re.S):
+            raise ValueError('a note, a list of links or an explanation needs a block of its own')
+        inside = inside or html.startswith('<details')
+        skip = inside or repeat is False or html.startswith(('<aside','<nav'))
+        if '</details>' in html:
+            inside = False
+        if skip:
             continue
         if repeat:
             b['when'] = repeat
@@ -160,11 +157,11 @@ def add_repetition(sections):
         if not ids:
             result.append(section)
             continue
-        opening = without_notes(by_id[ids[0]]['blocks'])
+        opening = for_repetition(by_id[ids[0]]['blocks'])
         result.append({**section,'blocks':section['blocks']+opening})
         for key in ids[1:]:
             source = by_id[key]
-            result.append({**source,'id':'r_'+key,'when':section['when'],'blocks':without_notes(source['blocks'])})
+            result.append({**source,'id':'r_'+key,'when':section['when'],'blocks':for_repetition(source['blocks'])})
     return result
 
 def render_plain(b):
@@ -196,6 +193,13 @@ def render_plain(b):
 def embed(match):
     data = (root / match[0]).read_bytes()
     return 'data:font/ttf;base64,' + base64.b64encode(data).decode()
+
+def declarations(css, selector):
+    """The declarations of a one-line rule, for a second rule with the same look."""
+    found = re.findall('^'+re.escape(selector)+r'\{(.*)\}$',css,flags=re.M)
+    if len(found) != 1:
+        raise ValueError('style.css needs exactly one rule for '+selector)
+    return found[0]
 
 def check_condition(text, known):
     """Accept names from conditions.json joined with !, &&, || and parentheses."""
@@ -236,20 +240,21 @@ def validate(section, known):
                 check_condition(holder['when'], known)
             if holder.get('repeat'):
                 check_condition(holder['repeat'], known)
-            if 'aloud' in holder and holder['type'] != 'line':
-                raise ValueError('only a line can be marked as said aloud')
-            if 'peak' in holder and holder['type'] != 'line':
-                raise ValueError('only a line can be marked as a peak')
-        # The two layouts hold the same text, so they need the same condition.
-        layouts = [b for b in blocks if b['type'] == 'layout']
-        places = [i for i, b in enumerate(blocks) if b['type'] == 'layout']+[len(blocks)]
-        ends = [next((j for j in range(i,len(blocks)) if '</div>' in blocks[j].get('html','')),len(blocks)) for i in places[:-1]]
-        said = [spoken(blocks[i:j]) for i, j in zip(places, ends)]
-        for deep, old in zip(layouts[::2], layouts[1::2]):
-            if (deep['mode'], old['mode']) == ('deep','old') and deep.get('when') != old.get('when'):
+            for mark in ('aloud','peak'):
+                if mark in holder and holder['type'] != 'line':
+                    raise ValueError('only a line can be marked as '+mark)
+        # The two layouts hold the same text, so they need the same condition and the same marks.
+        layouts = [i for i, b in enumerate(blocks) if b['type'] == 'layout']
+        def inside(i):
+            end = next((j for j in range(i,len(blocks)) if '</div>' in blocks[j].get('html','')),len(blocks))
+            return blocks[i:end]
+        for i, j in zip(layouts[::2], layouts[1::2]):
+            deep, old = blocks[i], blocks[j]
+            if (deep['mode'], old['mode']) != ('deep','old'):
+                continue
+            if deep.get('when') != old.get('when'):
                 raise ValueError('deep and old layouts have different conditions')
-        for deep, old, first, second in zip(layouts[::2], layouts[1::2], said[::2], said[1::2]):
-            if (deep['mode'], old['mode']) == ('deep','old') and first != second:
+            if spoken(inside(i)) != spoken(inside(j)):
                 raise ValueError('deep and old layouts mark different words as said aloud')
         analyse(section)
         for part in ('intro','blocks'):
@@ -309,10 +314,14 @@ def main():
     unknown = (HEADING_STATIONS | HEADING_PARTS) - seen
     if unknown:
         raise ValueError('unknown heading: '+', '.join(sorted(unknown)))
-    css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
+    style = read('style.css')
+    css = re.sub(r'fonts/[\w-]+\.ttf',embed,style)
+    basic = re.sub(r'\{\{([^{}]+)\}\}',lambda m:declarations(style,m[1]),read('basic.css'))
+    # The menu lists the repetition by the names of the blessings, without points.
+    links = ''.join(f'<a href="#{s["id"]}">{consonants(s["title"])}</a>' for s in sections if s['id'].startswith('r_'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
                       ('luach','conditions','render','calendar','bookmark','visibility','settings'))
-    page = read('reader.html').replace('{{STYLE}}',css).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
+    page = read('reader.html').replace('{{STYLE}}',css).replace('{{BASIC}}',basic).replace('{{REPEAT}}',links).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
     # The offline copy and the GitHub Pages homepage are the same document.
     document = page.encode('utf8')
     for name in ('Shacharit.html', 'index.html'):

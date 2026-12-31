@@ -22,20 +22,17 @@
     {
       "type": "markup",
       "html": "<aside class=\"study\">שלוש הברכות בנות שלוש, חמש ושבע מילים. בכל אחת מהן שם ה׳ הוא המילה השנייה, והמילה החותמת את הברכה השלישית היא ״שלום״.</aside>",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "note",
       "text": "שליח ציבור:",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "markup",
       "html": "<article>",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "paragraph"
@@ -58,8 +55,7 @@
     {
       "type": "markup",
       "html": "<article>",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "paragraph"
@@ -76,8 +72,7 @@
     {
       "type": "markup",
       "html": "<article>",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "paragraph"
@@ -94,8 +89,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -123,8 +117,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "fullSiddur",
-      "repeat": "chazan"
+      "when": "leaderText"
     },
     {
       "type": "markup",

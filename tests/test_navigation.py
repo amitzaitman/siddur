@@ -1,10 +1,7 @@
 """Exercise the shortcut strip: coverage, marking, and hiding while reading."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, set_day, SHOWN
 
-reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 MARKED = "[...document.querySelectorAll('header section a.on')].map(a=>a.hash).join()"
 TUCKED = "document.querySelector('header').classList.contains('tucked')"
 # The marked shortcut is fully inside the strip once its scrolling ends.
@@ -14,29 +11,17 @@ CENTERED = """()=>{
     return a.left>=s.left-1&&a.right<=s.right+1}"""
 
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320, 390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        page.set_default_timeout(4000)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
-        page.goto('https://reader.test/')
-        page.wait_for_function("!document.documentElement.classList.contains('loading')")
-
-        def day(value):
-            page.evaluate("""value => {
-                const date = document.querySelector('#morningDate');
-                date.value = value;
-                date.dispatchEvent(new Event('change'));
-            }""", value)
+        page, errors = open_reader(browser, width)
+        page.wait_for_function(SHOWN)
 
         def scroll(y):
             page.evaluate("""y=>new Promise(done=>{
                 scrollBy(0,y);requestAnimationFrame(()=>requestAnimationFrame(done))})""", y)
 
         shown = "[...document.querySelectorAll('header section a')].filter(a=>a.offsetWidth).map(a=>a.hash)"
-        day('2026-12-28')  # An ordinary Monday.
+        set_day(page, '2026-12-28')  # An ordinary Monday.
         monday = page.evaluate(shown)
         assert '#s9_0' in monday and '#s12_0' in monday and '#s10_0' not in monday
         assert page.evaluate(MARKED) == '#todayBox'
@@ -92,7 +77,7 @@ with sync_playwright() as api:
         page.wait_for_function(f"!({TUCKED})&&{MARKED}==='#todayBox'")
 
         # Shortcuts follow the day.
-        day('2026-12-29')
+        set_day(page, '2026-12-29')
         assert '#s12_0' not in page.evaluate(shown)
         assert not errors, errors
         print(width, 'navigation OK')

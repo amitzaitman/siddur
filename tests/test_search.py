@@ -1,25 +1,13 @@
 """Exercise the standalone prayer index without network access."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, set_day
 
-reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320, 390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        page.set_default_timeout(4000)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
-        page.goto('https://reader.test/')
+        page, errors = open_reader(browser, width)
         page.evaluate("document.fonts.ready.then(()=>true)")
-        page.evaluate("""() => {
-            const date = document.querySelector('#morningDate');
-            date.value = '2026-12-29';
-            date.dispatchEvent(new Event('change'));
-        }""")
+        set_day(page, '2026-12-29')
         menu = page.locator('header nav button').first
         menu.click()
         query = page.get_by_role('searchbox')

@@ -42,13 +42,13 @@ function customs(cal){
 // Values for the names in src/conditions.json. A name that is left out is undecided,
 // and the text that depends on it stays visible.
 function dayContext(cal,choice='',purimDay=14,chazan=false){
- if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true,chazan};
+ if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true,chazan,leaderText:true};
  const f=cal.flags,rule=customs(cal);
  // In Israel the mention of rain starts before the request for rain (7 Cheshvan).
  const winter=!!(f&1),cholHamoed=!!(f&64);
  const purim=!!(f&256)&&cal.dayOfMonth===purimDay,mondayThursday=[2,5].includes(cal.day);
  const context={
-  fullSiddur:false,chazan,
+  fullSiddur:false,chazan,leaderText:chazan,
   winter,rain:winter&&cal.month!=='תשרי'&&(cal.month!=='חשון'||cal.dayOfMonth>=7),
   tenDays:!!(f&4),roshChodesh:!!(f&8),fast:!!(f&16),chanukah:!!(f&128),
   cholHamoed,pesach:cholHamoed&&cal.month==='ניסן',sukkot:cholHamoed&&cal.month==='תשרי',
@@ -64,13 +64,10 @@ function setupToday(){
  const el=id=>document.getElementById(id),date=el('morningDate'),mode=el('dayMode'),desc=el('todayDesc'),field=el('portion'),choice=el('tachanunChoice');
  const conditional=conditionalNodes(document.querySelector('main')),purimDay=el('purimDay');
  const kaddish=el('s13_17'),title=kaddish.textContent;
- try{if(localStorage.getItem('siddur-purim')==='15')purimDay.value='15'}catch{}
+ if(recall('siddur-purim')==='15')purimDay.value='15';
  // The leader's mode marks what is said aloud and adds the repetition of the Amidah.
  const leader=el('chazan'),leaderKey='siddur-chazan-v1';
- let chazan=false;
- try{chazan=localStorage.getItem(leaderKey)==='on'}catch{}
- let activeDate=israelMorning(),enabled=true;
- try{enabled=localStorage.getItem('shacharit-mode')!=='all'}catch{}
+ let chazan=recall(leaderKey)==='on',activeDate=israelMorning(),enabled=recall('shacharit-mode')!=='all';
  date.value=activeDate;
  function apply(){
   const cal=morning(date.value),d=cal?.day,f=cal?.flags||0;
@@ -113,37 +110,39 @@ function setupToday(){
   document.dispatchEvent(new Event('calendar-applied'));
   if(location.hash&&hide.has(el(location.hash.slice(1))))history.replaceState(null,'',location.pathname);
  }
+ // Leave the full siddur and any manual choice, and follow the date again.
+ function followDate(){enabled=true;choice.value='';remember('shacharit-mode',null);update()}
  function update(){settle();apply();el('todayBox').scrollIntoView()}
  leader.onclick=()=>{
   settle();
-  const line=scrollY>150&&lineAt(102),y=line&&line.getBoundingClientRect().top;
-  let head=line||null;
+  const line=scrollY>150?lineAt(102):null,restore=keepLine(line);
+  let head=line;
   while(head&&head.parentElement!==book)head=head.parentElement;
   while(head&&!head.dataset.tier)head=head.previousElementSibling;
   chazan=!chazan;
-  try{localStorage.setItem(leaderKey,chazan?'on':'off')}catch{}
+  remember(leaderKey,chazan?'on':'off');
   // A reading chosen by hand stays when only the mode changes.
   const reading=field.value;
   apply();
   if(field.value!==reading){field.value=reading;field.onchange()}
-  jumped=true;bar.classList.remove('tucked');
+  showBar();
   if(!line)return;
-  if(line.offsetHeight){scrollBy(0,line.getBoundingClientRect().top-y);return}
+  if(line.offsetHeight){restore();return}
   // The line belongs to the other mode. Stay in its prayer, or in the same blessing of the other Amidah.
   const twin=id=>el(id==='repeat'?'s8_0':id.startsWith('r_')?id.slice(2):'r_'+id);
   const place=head&&[head,twin(head.id)].find(h=>h?.offsetHeight);
   (place||el('s8_0')).scrollIntoView()
  };
- mode.onclick=()=>{enabled=!enabled;try{localStorage.setItem('shacharit-mode',enabled?'date':'all')}catch{}update()};
+ mode.onclick=()=>{enabled=!enabled;remember('shacharit-mode',enabled?'date':'all');update()};
  // A manual choice (a brit, a bridegroom, a house of mourning) holds for one date only.
  choice.onchange=()=>{apply();el('dayPanel').open=true};
  purimDay.onchange=()=>{
-  try{localStorage.setItem('siddur-purim',purimDay.value)}catch{}
+  remember('siddur-purim',purimDay.value);
   apply();el('dayPanel').open=true
  };
- date.onchange=()=>{if(date.validity.valid&&date.value){enabled=true;choice.value='';try{localStorage.removeItem('shacharit-mode')}catch{}update()}};
+ date.onchange=()=>{if(date.validity.valid&&date.value)followDate()};
  document.querySelector('header a[href="#todayBox"]').onclick=()=>{el('dayPanel').open=true};
- el('resetDay').onclick=()=>{date.value=activeDate=israelMorning();enabled=true;choice.value='';try{localStorage.removeItem('shacharit-mode')}catch{}update()};
+ el('resetDay').onclick=()=>{date.value=activeDate=israelMorning();followDate()};
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&date.value===activeDate&&israelMorning()!==activeDate){date.value=activeDate=israelMorning();choice.value='';apply()}});
  apply()
 }

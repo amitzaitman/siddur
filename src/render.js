@@ -1,3 +1,6 @@
+// Choices are kept on the device. Storage can be blocked, and then they last until a reload.
+function recall(key){try{return localStorage.getItem(key)}catch{return null}}
+function remember(key,value){try{value===null?localStorage.removeItem(key):localStorage.setItem(key,value)}catch{}}
 // The book is one long page. Laying out all of it at once freezes a phone, so at first
 // only the blocks near the screen are laid out and the rest follow in short steps.
 // settle() completes the work at once. Call it before anything that needs exact positions.
@@ -13,8 +16,9 @@ function lineAt(edge,selector='.l,h2,h3,small'){
   if(line)return line
  }
 }
-function keepLine(){
- const line=lineAt(102),y=line?.getBoundingClientRect().top;
+// Remember where a line is. The function returned puts it back there after a change.
+function keepLine(line=lineAt(102)){
+ const y=line?.getBoundingClientRect().top;
  return ()=>{if(line?.offsetHeight){const d=line.getBoundingClientRect().top-y;if(d){scrollBy(0,d);ownScroll=scrollY}}}
 }
 function release(list){for(const e of list)e.classList.remove('later')}

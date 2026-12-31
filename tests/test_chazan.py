@@ -1,10 +1,7 @@
 """Exercise the leader's mode: marks, the repetition, and what each mode leaves out."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, reader, ready, set_day
 
-reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 # Letters of the lines that are shown under a heading, up to the next heading.
 WORDS = """id=>{let e=document.getElementById(id),t='';
     if(!e.offsetHeight)return null;
@@ -12,24 +9,20 @@ WORDS = """id=>{let e=document.getElementById(id),t='';
         for(const n of [e,...e.querySelectorAll('.l,h3,small')])
             if(n.matches('.l,h3,small')&&n.offsetHeight)t+=n.innerText.replace(/[^א-ת]/g,'');
     return t}"""
+# The lines of the prayer as written, with their points.
+LINES = """id=>{let e=document.getElementById(id),t='';while((e=e.nextElementSibling)&&!e.dataset.tier)
+    for(const n of [e,...e.querySelectorAll('.l')])if(n.matches('.l')&&n.offsetHeight)t+=n.innerText.replace(/\\*/g,'');return t}"""
 PRAYERS = 's8_1 s8_7 s8_33 s8_39 s8_41 s8_43 s8_45 s8_53 s8_61 s8_63 s8_69 s8_71 s8_73 s8_75 s8_81 s8_115'.split()
 
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320, 390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        page.set_default_timeout(5000)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
-
-        def ready():
-            page.wait_for_function("!document.documentElement.classList.contains('loading')")
-            page.evaluate('settle()')
+        page, errors = open_reader(browser, width, timeout=5000)
+        ready(page)
 
         def day(value):
-            page.evaluate("""v=>{const d=document.querySelector('#morningDate');d.value=v;
-                d.dispatchEvent(new Event('change'));settle()}""", value)
+            set_day(page, value)
+            page.evaluate('settle()')
 
         def words(id):
             return page.evaluate(WORDS, id)
@@ -38,8 +31,6 @@ with sync_playwright() as api:
             page.evaluate("id=>{settle();document.getElementById(id).scrollIntoView()}", id)
 
         top = "id=>document.getElementById(id).getBoundingClientRect().top"
-        page.goto('https://reader.test/')
-        ready()
         day('2026-12-28')  # An ordinary Monday.
         button = page.locator('#chazan')
         tint = "getComputedStyle(document.querySelector('#s6_5~.deep .aloud')).backgroundColor"
@@ -89,9 +80,7 @@ with sync_playwright() as api:
                     else:
                         assert a and b, (date, id)
                         # Explanations in small letters belong to the silent prayer only.
-                        lines = """id=>{let e=document.getElementById(id),t='';while((e=e.nextElementSibling)&&!e.dataset.tier)
-                            for(const n of [e,...e.querySelectorAll('.l')])if(n.matches('.l')&&n.offsetHeight)t+=n.innerText.replace(/\\*/g,'');return t}"""
-                        assert page.evaluate(lines, id) == page.evaluate(lines, 'r_' + id), (date, id)
+                        assert page.evaluate(LINES, id) == page.evaluate(LINES, 'r_' + id), (date, id)
                 assert 'נקדישך' in words('r_s8_20') and 'יברכך' in words('r_kohanim')
                 assert 'אלהיכלבשר' not in words('r_s8_91') and 'אדירבמרום' not in words('r_kohanim')
         page.evaluate('switchDepth()')
@@ -118,7 +107,7 @@ with sync_playwright() as api:
         assert page.evaluate('portion.value') == '4' and page.locator('#weekly .l').count()
         button.click()
         page.reload()
-        ready()
+        ready(page)
         assert button.get_attribute('aria-pressed') == 'true' and page.locator('#chazanHint').is_visible()
 
         # The full siddur shows the leader's parts in either mode.

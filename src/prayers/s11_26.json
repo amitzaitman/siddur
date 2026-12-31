@@ -25,12 +25,12 @@
     {
       "type": "markup",
       "html": "<aside class=\"study\">״שמה רבא״ עובר מדברי שליח הציבור אל תשובת הקהל. ״יתברך״ ממשיך את ״מברך״ שבמענה.</aside>",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -101,7 +101,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -129,7 +129,7 @@
     {
       "type": "note",
       "text": "הקהל עונה:",
-      "when": "!chazan && !fullSiddur"
+      "when": "!leaderText"
     },
     {
       "type": "layout",
@@ -183,7 +183,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -226,7 +226,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -254,7 +254,7 @@
     {
       "type": "markup",
       "html": "<article>",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "paragraph"

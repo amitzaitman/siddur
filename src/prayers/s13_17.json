@@ -19,12 +19,12 @@
     {
       "type": "markup",
       "html": "<aside class=\"study\">״תתקבל״ אוספת אל הקדיש את תפילות כל בית ישראל. בבקשת השלום שאחריה חוזר הצירוף ״עלינו ועל כל ישראל״.</aside>",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -95,7 +95,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -123,7 +123,7 @@
     {
       "type": "note",
       "text": "הקהל עונה:",
-      "when": "!chazan && !fullSiddur"
+      "when": "!leaderText"
     },
     {
       "type": "layout",
@@ -177,7 +177,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -244,7 +244,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -290,7 +290,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",
@@ -319,7 +319,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",
@@ -341,7 +341,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",
@@ -376,7 +376,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",
@@ -398,7 +398,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",
@@ -427,7 +427,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && (chazan || fullSiddur)"
+      "when": "!roshChodesh && !cholHamoed && leaderText"
     },
     {
       "type": "markup",

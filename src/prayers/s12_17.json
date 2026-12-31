@@ -36262,7 +36262,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36291,7 +36291,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36313,7 +36313,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36342,7 +36342,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36364,7 +36364,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36401,7 +36401,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36423,7 +36423,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",
@@ -36458,7 +36458,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "chazan || fullSiddur"
+      "when": "leaderText"
     },
     {
       "type": "markup",

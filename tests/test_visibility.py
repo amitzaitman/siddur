@@ -1,8 +1,6 @@
 """Hide prayers from the text itself, undo, and check where the settings live."""
-from pathlib import Path
-import os
-import shutil
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, LAID_OUT
 
 # Contrast of a faint heading, with its opacity, against the page.
 CONTRAST = """()=>{
@@ -13,18 +11,11 @@ CONTRAST = """()=>{
     const page=paint(getComputedStyle(document.querySelector('main')).backgroundColor,1),ink=paint(h.color,Number(h.opacity));
     return (Math.max(page,ink)+.05)/(Math.min(page,ink)+.05)
 }"""
-reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320, 390, 1280):
-        page = browser.new_page(viewport={'width': width, 'height': 844}, offline=True)
-        page.set_default_timeout(4000)
-        errors = []
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
-        page.goto('https://reader.test/')
-        # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
-        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        page, errors = open_reader(browser, width)
+        page.wait_for_function(LAID_OUT)
         top = "id=>document.getElementById(id).getBoundingClientRect().top"
         heading, following = page.locator('#s5_14'), page.locator('#s5_16')
         notice, menu = page.locator('.notice'), page.locator('.headingMenu')
@@ -48,7 +39,7 @@ with sync_playwright() as api:
             page.evaluate("k=>localStorage.setItem('siddur-layout',k)", old)
             page.reload()
             assert page.locator('body').get_attribute('data-skin') == 'light'
-        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        page.wait_for_function(LAID_OUT)
         detail = page.locator('#s7_22')
         detail.evaluate('e=>e.scrollIntoView()')
         assert 90 <= page.evaluate(top, 's7_22') <= 131

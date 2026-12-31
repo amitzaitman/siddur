@@ -1,13 +1,14 @@
 """Check the layers that show the structure of the text, and that they add no text."""
 from playwright.sync_api import sync_playwright
+from common import launch, open_reader, reader
 from pathlib import Path
-import os, re, shutil, sys
+import sys
 
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root))
 import build
 
-plain = lambda html: re.sub(r'<[^>]+>','',html)
+plain = build.plain
 sections = build.load_sections()
 analysed = [s for s in sections if any(b['type']=='line' for b in s['blocks'])]
 # The repetition of the Amidah is built from the silent one. The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
@@ -66,13 +67,9 @@ STYLE = """()=>{const css=(s,p,e)=>getComputedStyle(document.querySelector(s),e)
  seal:css('main .deep .part-seal','color'),reason:css('main .deep .part-reason','color'),plain:css('main .deep .l:not([class*=part])','color'),
  bracket:css('main .par-first','content',':after'),lead:css('main .deep .lead1','backgroundColor')}}"""
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
+    browser = launch(api)
     for width in (320,390,1280):
-        page = browser.new_page(viewport={'width':width,'height':844},offline=True)
-        page.set_default_timeout(3000)
-        errors = []
-        page.on('pageerror',lambda e:errors.append(str(e)))
-        page.goto((root/'Shacharit.html').as_uri())
+        page, errors = open_reader(browser,width,3000,reader.as_uri())
         text = page.evaluate("document.querySelector('main').textContent")
         off = page.evaluate(STYLE)
         assert off['bracket'] == 'none' and off['reason'] == off['plain'], off

@@ -1,14 +1,18 @@
 
 const portion=document.getElementById('portion'),weekly=document.getElementById('weekly');
-portion.onchange=()=>{const tpl=document.getElementById('reading'+portion.value);weekly.replaceChildren();if(tpl)weekly.append(tpl.content.cloneNode(true))};
+let reading='';
+portion.onchange=()=>{
+ if(portion.value===reading)return;
+ reading=portion.value;
+ const tpl=document.getElementById('reading'+portion.value);weekly.replaceChildren();if(tpl)weekly.append(tpl.content.cloneNode(true))
+};
 
 function toggleNotes(){
 settle();
-const el=lineAt(110);
-const y=el?.getBoundingClientRect().top;
+const restore=keepLine(lineAt(110));
 const hidden=document.body.classList.toggle('quiet');
 document.getElementById('mode').setAttribute('aria-pressed',String(!hidden));
-if(el)scrollBy(0,el.getBoundingClientRect().top-y);
+restore();
 }
 
 const sizeKey='siddur-size-v2';
@@ -22,7 +26,7 @@ function openDisplay(){displaySize();paintLeading();document.getElementById('opt
 function size(d){
  const n=Math.min(39,Math.max(15,displaySize()+d));
  relayout(()=>{document.body.style.setProperty('--size',n+'px');displaySize()});
- try{localStorage.setItem(sizeKey,String(n))}catch{}
+ remember(sizeKey,String(n));
 }
 // Line spacing in percent of the design's own spacing. At 90 the points still clear the line above.
 const leadingKey='siddur-leading-v1';
@@ -35,19 +39,19 @@ function paintLeading(){
 }
 function leading(d){
  spacing=Math.min(150,Math.max(90,spacing+10*d));relayout(paintLeading);
- try{localStorage.setItem(leadingKey,String(spacing))}catch{}
+ remember(leadingKey,String(spacing));
 }
-try{const n=Number(localStorage.getItem(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}catch{}
+{const n=Number(recall(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}
 paintLeading();
-try{
- let n=Number(localStorage.getItem(sizeKey));
+{
+ let n=Number(recall(sizeKey));
  if(!n){
   // Phones used to open at 24 and now open at 19. Keep an earlier choice in the same proportion.
-  n=Number(localStorage.getItem('siddur-size'));
+  n=Number(recall('siddur-size'));
   if(n&&getComputedStyle(document.body).getPropertyValue('--phone'))n=Math.max(15,Math.round(n*19/24))
  }
  if(n>=15&&n<=39)document.body.style.setProperty('--size',n+'px')
-}catch{}
+}
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
 // On a phone a single layout block can span many screens. Find the same
 // passage by counting letters, since line breaks differ between layouts.
@@ -104,11 +108,10 @@ function paintLayers(){
 try{for(const name of JSON.parse(localStorage.getItem(layersKey)||'[]'))if(layerButtons.some(b=>b.dataset.layer===name))document.body.classList.add('show-'+name)}catch{}
 for(const b of layerButtons)b.onclick=()=>{
  settle();
- const line=lineAt(102);
- const y=line?.getBoundingClientRect().top;
+ const restore=keepLine();
  document.body.classList.toggle('show-'+b.dataset.layer);paintLayers();
- try{localStorage.setItem(layersKey,JSON.stringify(layerButtons.filter(x=>x.getAttribute('aria-pressed')==='true').map(x=>x.dataset.layer)))}catch{}
- if(line)scrollBy(0,line.getBoundingClientRect().top-y)
+ remember(layersKey,JSON.stringify(layerButtons.filter(x=>x.getAttribute('aria-pressed')==='true').map(x=>x.dataset.layer)));
+ restore()
 };
 paintLayers();
 const bar=document.querySelector('body>header'),strip=bar.querySelector('section');
@@ -134,6 +137,7 @@ function active(){
 // Reading on hides the whole header. Scrolling back a little, following a link or reaching the top shows it.
 // Moves made by the page itself, and moves of a whole screen, are not reading.
 let turn=0,seen=0,jumped=false;
+function showBar(){jumped=true;bar.classList.remove('tucked')}
 function tuck(){
  const y=scrollY,d=y-seen;seen=y;
  if(jumped||y<150||Math.abs(d)>innerHeight*.8){jumped=false;bar.classList.remove('tucked');turn=y;return}
@@ -150,8 +154,7 @@ function tuck(){
  }
 }
 addEventListener('click',e=>{
- if(!e.target.closest?.('a[href^="#"]'))return;
- jumped=true;bar.classList.remove('tucked')
+ if(e.target.closest?.('a[href^="#"]'))showBar()
 });
 strip.addEventListener('wheel',e=>{
  if(Math.abs(e.deltaY)<=Math.abs(e.deltaX)||e.ctrlKey)return;
@@ -163,17 +166,15 @@ function paintLook(key){
  document.querySelectorAll('.looks button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skin===key)))
 }
 // Designs of earlier versions give way to the light one.
-let initial='light';
-try{let saved=localStorage.getItem('siddur-layout');if(stylesList.includes(saved))initial=saved}catch{}
-paintLook(initial);
+const savedLook=recall('siddur-layout');
+paintLook(stylesList.includes(savedLook)?savedLook:'light');
 async function changeLook(key){
- const anchor=lineAt(115,'h2,h3,.l,small,aside,summary');
- const y=anchor?.getBoundingClientRect().top;
+ const restore=keepLine(lineAt(115,'h2,h3,.l,small,aside,summary'));
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());
  paintLook(key);
- try{localStorage.setItem('siddur-layout',key)}catch{}
+ remember('siddur-layout',key);
  if(!currentFace)defaultFace();
- const adjust=()=>{if(anchor && document.body.dataset.skin===key)scrollBy(0,anchor.getBoundingClientRect().top-y)};
+ const adjust=()=>{if(document.body.dataset.skin===key)restore()};
  adjust();await document.fonts.ready;adjust();active()
 }
 const faceButtons=[...document.querySelectorAll('button[data-face]')],faceKey='siddur-face-v1';
@@ -182,13 +183,12 @@ function paintFace(name){
  for(const b of faceButtons)b.setAttribute('aria-pressed',String(b.dataset.face===name))
 }
 {
- let saved;
- try{saved=localStorage.getItem(faceKey)}catch{}
+ const saved=recall(faceKey);
  paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'shofar')
 }
 for(const b of faceButtons)b.onclick=()=>{
  relayout(()=>paintFace(b.dataset.face),()=>document.fonts.ready);
- try{localStorage.setItem(faceKey,b.dataset.face)}catch{}
+ remember(faceKey,b.dataset.face);
  if(!currentFace)defaultFace()
 };
 const filePicker=document.querySelector('#fontFile'),resetFont=document.querySelector('#fontReset'),fontState=document.querySelector('#fontState');
@@ -224,7 +224,7 @@ filePicker.onchange=async()=>{
 resetFont.onclick=async()=>{
  settle();
  const restore=phonePosition();
- try{localStorage.removeItem(storageKey)}catch{}
+ remember(storageKey,null);
  if(currentFace)document.fonts.delete(currentFace);
  currentFace=null;resetFont.hidden=true;
  restore?.();await defaultFace()
@@ -232,7 +232,7 @@ resetFont.onclick=async()=>{
 // Load the fonts of the text before it is shown, then lay out what is near the screen.
 function textFonts(){
  const face=getComputedStyle(document.body).getPropertyValue('--face').trim();
- return Promise.allSettled([face,'prayer','Frank',...(face==='Hadasim'?['Shofar']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
+ return Promise.allSettled([face,'prayer',...(face==='Hadasim'?['Shofar']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
   .concat(document.fonts.load('700 24px SiddurHeading','א')))
 }
 // Keep native HTML controls available in file previews that do not run scripts.

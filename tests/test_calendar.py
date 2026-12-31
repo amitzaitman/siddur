@@ -1,7 +1,6 @@
 """Check which prayers the calendar shows on ordinary, festive and disputed days."""
 from playwright.sync_api import sync_playwright
-from pathlib import Path
-import shutil, os
+from common import launch, open_reader, reader, set_day
 
 # date: (tachanun, varies, lamnatzeach, avinu malkeinu, mizmor letodah, long tachanun)
 DAYS = {
@@ -47,7 +46,6 @@ STATE = """() => {
   tefilah:shown('תפלהלדודהטה'), m49:shown('למנצחלבניקרחמזמורשמעו'), m16:shown('מכתםלדוד'),
   ten:shown('אבינומלכנוכתבנו'), fast:shown('אבינומלכנוזכרנולחיים')};
 }"""
-SET = "d=>{const i=document.getElementById('morningDate');i.value=d;i.onchange()}"
 # Check rendered words, including alternatives within a single line. textContent
 # includes both alternatives even when the reader sees only one.
 WORDS = """id=>{
@@ -61,15 +59,11 @@ WORDS = """id=>{
 }"""
 
 with sync_playwright() as api:
-    browser = api.chromium.launch(executable_path=os.getenv('CHROME') or shutil.which('chromium'))
-    page = browser.new_page(viewport={'width':390,'height':844},offline=True)
-    page.set_default_timeout(3000)
-    errors = []
-    page.on('pageerror',lambda e:errors.append(str(e)))
-    page.goto((Path(__file__).resolve().parents[1] / 'Shacharit.html').resolve().as_uri())
+    browser = launch(api)
+    page, errors = open_reader(browser,390,3000,reader.as_uri())
 
     for date, want in DAYS.items():
-        page.evaluate(SET,date)
+        set_day(page,date)
         assert page.locator('#songLink').is_visible(), date
         s = page.evaluate(STATE)
         got = tuple(int(s[k]) for k in ('tachanun','varies','lamnatzeach','avinu','todah','long'))
@@ -79,9 +73,9 @@ with sync_playwright() as api:
         assert s['erech'] == (s['reading'] and s['lamnatzeach']), (date,s)
         assert s['kaddish'] and s['uva'], (date,s)
         assert not (s['ten'] and s['fast']) and (s['ten'] or s['fast']) == s['avinu'], (date,s)
-    page.evaluate(SET,'2024-10-06')
+    set_day(page,'2024-10-06')
     assert page.evaluate(STATE)['ten']
-    page.evaluate(SET,'2025-01-10')
+    set_day(page,'2025-01-10')
     assert page.evaluate(STATE)['fast']
 
     def words(section):
@@ -94,7 +88,7 @@ with sync_playwright() as api:
         if classic:
             page.evaluate('switchDepth()')
         for date,ten in [('2024-10-06',True),('2024-10-15',False)]:
-            page.evaluate(SET,date)
+            set_day(page,date)
             # The first date is also the postponed Fast of Gedaliah.
             assert page.locator('#r_s8_45~small').filter(has_text='בתענית ציבור אומר כאן').first.is_visible()==(date=='2024-10-06')
             for section in ('s4_3','s6_5','s11_26','s13_17','hoshienu','s17_0','s18_12','s19_5'):
@@ -115,7 +109,7 @@ with sync_playwright() as api:
                 assert (line in words(section))==ten, (date,section)
         for date,occasion in [('2024-01-02',''),('2024-04-25','חגהמצותהזה'),('2024-10-18','חגהסכותהזה'),
                               ('2024-12-31','ראשהחדשהזה'),('2024-03-24',''),('2024-08-13','')]:
-            page.evaluate(SET,date)
+            set_day(page,date)
             prayer=words('s8_81')
             assert ('יעלהויבא' in prayer)==bool(occasion)
             for label in ('חגהמצותהזה','חגהסכותהזה','ראשהחדשהזה'):
@@ -129,7 +123,7 @@ with sync_playwright() as api:
     page.evaluate('switchDepth()')
     for date,winter,rain in [('2024-10-18',False,False),('2024-10-25',True,False),
                              ('2024-11-07',True,False),('2024-11-08',True,True),('2024-03-24',True,True)]:
-        page.evaluate(SET,date)
+        set_day(page,date)
         seasonal,request=words('s8_7'),words('s8_53')
         assert ('משיבהרוח' in seasonal)==winter and ('מורידהטל' in seasonal)!=winter
         assert ('ותןטלומטרלברכה' in request)==rain and ('ותןברכה' in request)!=rain
@@ -137,26 +131,26 @@ with sync_playwright() as api:
     page.select_option('#purimDay','15')
     assert 'בימימרדכיואסתר' not in words('s8_91')
     assert not page.evaluate(STATE)['reading']
-    page.evaluate(SET,'2024-03-25')
+    set_day(page,'2024-03-25')
     assert 'בימימרדכיואסתר' in words('s8_91')
     assert page.evaluate(STATE)['reading']
 
     # A manual choice overrides the calendar for the displayed date only.
     choice = page.locator('#tachanunChoice')
-    page.evaluate(SET,'2024-01-01')
+    set_day(page,'2024-01-01')
     page.click('header a[href="#todayBox"]')
     choice.select_option('no')
     s = page.evaluate(STATE)
     assert not s['tachanun'] and not s['long'] and s['lamnatzeach'] and s['m16'], s
     assert 'בחירה ידנית' in page.locator('#todayDesc').inner_text()
     assert choice.is_visible()
-    page.evaluate(SET,'2024-01-02')
+    set_day(page,'2024-01-02')
     assert choice.input_value() == '' and page.evaluate(STATE)['tachanun']
 
     # The full siddur and Shabbat show everything.
-    page.evaluate(SET,'2024-01-06')
+    set_day(page,'2024-01-06')
     assert not page.locator('main>h2.omitted').count() and choice.is_disabled()
-    page.evaluate(SET,'2024-01-11')
+    set_day(page,'2024-01-11')
     page.click('header a[href="#todayBox"]')
     page.click('#dayMode')
     assert not page.locator('main>h2.omitted').count() and choice.is_disabled()
