@@ -28,13 +28,10 @@ function setupVisibility(){
  document.querySelector('#shown').append(box);
  const count=box.querySelector('span'),reset=box.querySelector('button');
  const rows=[...main.children],bounds=new Map();
- // Include the introductory instructions with the prayer that follows them.
- const lead=new Set('s-1_5 s-1_17 s3_3 s3_22 s3_28 s4_3 s5_7 s5_12 s5_14 s5_16 s5_18 s5_20 s5_22 s5_24 s5_26 s5_28 s5_33 s5_37 s6_5 s7_6 s7_15 s8_0 s8_20 s9_11 s11_26 s12_17 s13_3 s13_5 s13_17 s13_24 day1 day2 day3 day4 day5 day6 s18_12 s19_5'.split(' '));
+ // The introductory instructions belong to the prayer that follows them. build.py marks where they begin.
  for(const x of items){
-  let i=rows.indexOf(x.h);
-  if(i<0)continue;
-  if(lead.has(x.id))while(i>0&&rows[i-1].matches('small:not([id]),details.explain:not([id])')&&!rows[i-1].querySelector('.prayerBody'))i--;
-  bounds.set(i,x)
+  const i=rows.indexOf(main.querySelector(`[data-intro="${x.id}"]`)||x.h);
+  if(i>=0)bounds.set(i,x)
  }
  let current=null;
  for(const [i,n] of rows.entries()){

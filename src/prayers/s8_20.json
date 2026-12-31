@@ -13,14 +13,23 @@
       ]
     }
   ],
+  "intro": [
+    {
+      "type": "note",
+      "text": "בחזרת הש\"ץ אומרים כאן קדושה:"
+    }
+  ],
   "blocks": [
     {
-      "type": "markup",
-      "html": "<aside class=\"study\">״ואמר״, ״ואומרים״ ו״לאמר״ פותחים שלושה ציטוטים. בכל פעם עוברים מדברי המתפללים אל לשון הפסוק.</aside>"
+      "type": "aside",
+      "study": true,
+      "text": "״ואמר״, ״ואומרים״ ו״לאמר״ פותחים שלושה ציטוטים. בכל פעם עוברים מדברי המתפללים אל לשון הפסוק."
     },
     {
-      "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s8_33\">בתפילת לחש · לקדושת השם</a></nav>"
+      "type": "links",
+      "links": {
+        "s8_33": "בתפילת לחש · לקדושת השם"
+      }
     },
     {
       "type": "note",
@@ -89,8 +98,9 @@
       "text": "קהל וחזן:"
     },
     {
-      "type": "markup",
-      "html": "<h3 class=\"verse peak\"><span>קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ</span> <span><span class=\"name\">יְהֹוָה</span> צְבָאוֹת</span> <span>מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</span></h3>"
+      "type": "heading",
+      "peak": true,
+      "text": "<span>קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ</span> <span><span class=\"name\">יְהֹוָה</span> צְבָאוֹת</span> <span>מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</span>"
     },
     {
       "type": "note",
@@ -118,8 +128,9 @@
       "text": "קהל וחזן:"
     },
     {
-      "type": "markup",
-      "html": "<h3 class=\"verse peak\"><span>בָּרוּךְ כְּבוֹד <span class=\"name\">יְהֹוָה</span></span> <span>מִמְּ֒קוֹמוֹ:</span></h3>"
+      "type": "heading",
+      "peak": true,
+      "text": "<span>בָּרוּךְ כְּבוֹד <span class=\"name\">יְהֹוָה</span></span> <span>מִמְּ֒קוֹמוֹ:</span>"
     },
     {
       "type": "note",

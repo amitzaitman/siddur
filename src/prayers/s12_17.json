@@ -20,10 +20,17 @@
       ]
     }
   ],
+  "intro": [
+    {
+      "type": "note",
+      "text": "כשקורין אותו לתורה יאמר זה:"
+    }
+  ],
   "blocks": [
     {
-      "type": "markup",
-      "html": "<aside class=\"study\">לפני הקריאה אומרים ״ונתן לנו״ ואחריה ״אשר נתן לנו״. בשתי החתימות מתחלף זמן העבר בבינוני ״נותן התורה״.</aside>"
+      "type": "aside",
+      "study": true,
+      "text": "לפני הקריאה אומרים ״ונתן לנו״ ואחריה ״אשר נתן לנו״. בשתי החתימות מתחלף זמן העבר בבינוני ״נותן התורה״."
     },
     {
       "type": "markup",
@@ -167,8 +174,8 @@
       "html": "<div id=\"weekly\"></div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading1\">",
+      "type": "reading",
+      "id": "reading1",
       "leadWords": [
         {
           "root": "סלת",
@@ -753,12 +760,11 @@
       "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "</template>"
+      "type": "readingEnd"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading3\">",
+      "type": "reading",
+      "id": "reading3",
       "leadWords": [
         {
           "root": "לוח",
@@ -1442,12 +1448,11 @@
       "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "</template>"
+      "type": "readingEnd"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading2\">",
+      "type": "reading",
+      "id": "reading2",
       "leadWords": [
         {
           "root": "אור",
@@ -2019,11 +2024,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading4\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading4",
       "leadWords": [
         {
           "root": "ארץ",
@@ -2651,11 +2659,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading6\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading6",
       "leadWords": [
         {
           "root": "ארץ",
@@ -3225,11 +3236,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading8\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading8",
       "leadWords": [
         {
           "root": "ר־א־ה",
@@ -3846,11 +3860,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading10\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading10",
       "leadWords": [
         {
           "root": "קבר",
@@ -4551,11 +4568,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading12\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading12",
       "leadWords": [
         {
           "root": "עשו",
@@ -5490,11 +5510,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading14\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading14",
       "leadWords": [
         {
           "root": "מקום",
@@ -6098,11 +6121,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading16\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading16",
       "leadWords": [
         {
           "root": "אדון",
@@ -6588,11 +6614,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading18\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading18",
       "leadWords": [
         {
           "root": "אח",
@@ -7108,11 +7137,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading20\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading20",
       "leadWords": [
         {
           "root": "שבע",
@@ -7749,11 +7781,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading22\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading22",
       "leadWords": [
         {
           "root": "עבד",
@@ -8339,11 +8374,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading24\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading24",
       "leadWords": [
         {
           "root": "מצרים",
@@ -8966,11 +9004,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading26\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading26",
       "leadWords": [
         {
           "root": "מצרים",
@@ -9566,11 +9607,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading28\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading28",
       "leadWords": [
         {
           "root": "מצרים",
@@ -10100,11 +10144,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading30\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading30",
       "leadWords": [
         {
           "root": "אות",
@@ -10644,11 +10691,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading32\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading32",
       "leadWords": [
         {
           "root": "דרך",
@@ -11249,11 +11299,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading34\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading34",
       "leadWords": [
         {
           "root": "חותן",
@@ -11813,11 +11866,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading36\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading36",
       "leadWords": [
         {
           "root": "מ־ו־ת",
@@ -12573,11 +12629,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading38\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading38",
       "leadWords": [
         {
           "root": "זהב",
@@ -13173,11 +13232,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading40\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading40",
       "leadWords": [
         {
           "root": "בגד",
@@ -13809,11 +13871,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading42\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading42",
       "leadWords": [
         {
           "root": "שקל",
@@ -14256,11 +14321,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading44\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading44",
       "leadWords": [
         {
           "root": "משכן",
@@ -15076,11 +15144,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading46\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading46",
       "leadWords": [
         {
           "root": "קדש",
@@ -15656,11 +15727,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading48\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading48",
       "leadWords": [
         {
           "root": "מזבח",
@@ -16234,11 +16308,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading50\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading50",
       "leadWords": [
         {
           "root": "מזבח",
@@ -16719,11 +16796,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading52\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading52",
       "leadWords": [
         {
           "root": "מזבח",
@@ -17418,11 +17498,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading54\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading54",
       "leadWords": [
         {
           "root": "נגע",
@@ -17974,11 +18057,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading56\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading56",
       "leadWords": [
         {
           "root": "צפור",
@@ -18526,11 +18612,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading58\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading58",
       "leadWords": [
         {
           "root": "כ־פ־ר",
@@ -19342,11 +19431,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading60\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading60",
       "leadWords": [
         {
           "root": "אני",
@@ -19908,11 +20000,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading62\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading62",
       "leadWords": [
         {
           "root": "ט־מ־א",
@@ -20535,11 +20630,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading64\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading64",
       "leadWords": [
         {
           "root": "שבת",
@@ -21111,11 +21209,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading66\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading66",
       "leadWords": [
         {
           "root": "נ־ת־ן",
@@ -21538,11 +21639,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading68\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading68",
       "leadWords": [
         {
           "root": "שם",
@@ -22019,11 +22123,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading70\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading70",
       "leadWords": [
         {
           "root": "עבודה",
@@ -22762,11 +22869,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading72\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading72",
       "leadWords": [
         {
           "root": "לוי",
@@ -23327,11 +23437,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading74\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading74",
       "leadWords": [
         {
           "root": "ארץ",
@@ -24065,11 +24178,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading76\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading76",
       "leadWords": [
         {
           "root": "רב",
@@ -24627,11 +24743,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading78\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading78",
       "leadWords": [
         {
           "root": "פרה",
@@ -25402,11 +25521,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading80\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading80",
       "leadWords": [
         {
           "root": "עם",
@@ -25927,11 +26049,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading82\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading82",
       "leadWords": [
         {
           "root": "ק־נ־א",
@@ -26435,11 +26560,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading84\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading84",
       "leadWords": [
         {
           "root": "אסר",
@@ -27183,11 +27311,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading86\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading86",
       "leadWords": [
         {
           "root": "נ־ס־ע",
@@ -27631,11 +27762,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading88\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading88",
       "leadWords": [
         {
           "root": "ד־ב־ר",
@@ -28151,11 +28285,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading90\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading90",
       "leadWords": [
         {
           "root": "ארץ",
@@ -28862,11 +28999,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading92\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading92",
       "leadWords": [
         {
           "root": "ארץ",
@@ -30018,11 +30158,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading94\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading94",
       "leadWords": [
         {
           "root": "נ־ת־ן",
@@ -30829,11 +30972,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading96\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading96",
       "leadWords": [
         {
           "root": "משפט",
@@ -31690,11 +31836,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading98\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading98",
       "leadWords": [
         {
           "root": "בכור",
@@ -32263,11 +32412,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading100\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading100",
       "leadWords": [
         {
           "root": "ארץ",
@@ -33008,11 +33160,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading102\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading102",
       "leadWords": [
         {
           "root": "היום",
@@ -33969,11 +34124,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading104\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading104",
       "leadWords": [
         {
           "root": "פנים",
@@ -34616,11 +34774,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading106\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading106",
       "leadWords": [
         {
           "root": "אב",
@@ -35135,11 +35296,14 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
     },
     {
-      "type": "markup",
-      "html": "<template id=\"reading108\">",
+      "type": "readingEnd"
+    },
+    {
+      "type": "reading",
+      "id": "reading108",
       "leadWords": [
         {
           "root": "מגד",
@@ -35864,7 +36028,10 @@
     },
     {
       "type": "markup",
-      "html": "</div></template>"
+      "html": "</div>"
+    },
+    {
+      "type": "readingEnd"
     },
     {
       "type": "markup",
@@ -35954,16 +36121,14 @@
       "html": "</article></div>"
     },
     {
-      "type": "markup",
-      "html": "<details class=\"explain\"><summary>ארבעה צריכים להודות יורדי הים כשעלו…</summary>"
-    },
-    {
-      "type": "note",
-      "text": "ארבעה צריכים להודות יורדי הים כשעלו ממנה והולכי מדברות כשיגיעו ליישוב ומי שהיה חולה ונתרפא ומי שהיה חבוש בבית האסורים ויצא. ואומרה על הס\"ת לאחר ברכה אחרונה. אם איחר יש לו תשלומין לברך כל זמן שירצה ונכון שלא לאחר שלשה ימים (שו\"ע או\"ח ריט)."
-    },
-    {
-      "type": "markup",
-      "html": "</details>"
+      "type": "explain",
+      "summary": "ארבעה צריכים להודות יורדי הים כשעלו…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "ארבעה צריכים להודות יורדי הים כשעלו ממנה והולכי מדברות כשיגיעו ליישוב ומי שהיה חולה ונתרפא ומי שהיה חבוש בבית האסורים ויצא. ואומרה על הס\"ת לאחר ברכה אחרונה. אם איחר יש לו תשלומין לברך כל זמן שירצה ונכון שלא לאחר שלשה ימים (שו\"ע או\"ח ריט)."
+        }
+      ]
     },
     {
       "type": "layout",
@@ -36104,16 +36269,14 @@
       "html": "</article>"
     },
     {
-      "type": "markup",
-      "html": "<details class=\"explain\"><summary>בעת הגבהת ס\"ת לאחר הקריאה היה…</summary>"
-    },
-    {
-      "type": "note",
-      "text": "בעת הגבהת ס\"ת לאחר הקריאה היה האר\"י ז\"ל מסתכל באותיות היטב עד שהיה מכירם לקרות והיה אומר שנמשך אור גדול על האדם ע\"י הסתכלות התורה מקרוב עד שיוכל לקרות האותיות היטב. לכן המגביה הס\"ת גולל הס\"ת על ג' דפין ומגביה ומראה כתיבתה לעם. ובעת ראייתם יש לכרוע ולומר וזאת התורה. ואין לומר וזאת התורה רק נגד הכתב של הס\"ת:"
-    },
-    {
-      "type": "markup",
-      "html": "</details>"
+      "type": "explain",
+      "summary": "בעת הגבהת ס\"ת לאחר הקריאה היה…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "בעת הגבהת ס\"ת לאחר הקריאה היה האר\"י ז\"ל מסתכל באותיות היטב עד שהיה מכירם לקרות והיה אומר שנמשך אור גדול על האדם ע\"י הסתכלות התורה מקרוב עד שיוכל לקרות האותיות היטב. לכן המגביה הס\"ת גולל הס\"ת על ג' דפין ומגביה ומראה כתיבתה לעם. ובעת ראייתם יש לכרוע ולומר וזאת התורה. ואין לומר וזאת התורה רק נגד הכתב של הס\"ת:"
+        }
+      ]
     },
     {
       "type": "layout",

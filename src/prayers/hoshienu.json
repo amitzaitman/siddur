@@ -21,8 +21,9 @@
   ],
   "blocks": [
     {
-      "type": "markup",
-      "html": "<aside class=\"study\">״ואמר כל העם אמן״ מתאר את מענה הציבור. בקדיש הבא אחריו ״ואמרו אמן״ מזמין את הציבור להשיב.</aside>"
+      "type": "aside",
+      "study": true,
+      "text": "״ואמר כל העם אמן״ מתאר את מענה הציבור. בקדיש הבא אחריו ״ואמרו אמן״ מזמין את הציבור להשיב."
     },
     {
       "type": "layout",
@@ -465,8 +466,10 @@
       "html": "</article></div>\n</div></details>"
     },
     {
-      "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s18_0\">המשך לקוה</a></nav>"
+      "type": "links",
+      "links": {
+        "s18_0": "המשך לקוה"
+      }
     }
   ]
 }

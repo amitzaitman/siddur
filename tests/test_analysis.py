@@ -14,7 +14,7 @@ analysed = [s for s in sections if any(b['type']=='line' for b in s['blocks'])]
 # The repetition of the Amidah is built from the silent one. The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
 assert {s['id'] for s in sections if s not in analysed} == {'s15_0','repeat'}
 assert {s['id'] for s in analysed if not s.get('leadWords')} == {'s8_0'}
-readings = [b for s in sections for b in s['blocks'] if b.get('html','').startswith('<template ')]
+readings = [b for s in sections for b in s['blocks'] if b['type']=='reading']
 assert len(readings)==56 and all(b.get('leadWords') for b in readings)
 for section in analysed:
     # The analysis only adds classes and spans: the words stay exactly as written.
@@ -24,7 +24,7 @@ for section in analysed:
     if any(b.get('role')=='closing' for b in section['blocks']):
         assert 'seal' in parts, section['id']
     if not section['id'].startswith('s8_'):
-        assert any('<aside' in b.get('html','') for b in section['blocks']), section['id']
+        assert any(b['type']=='aside' for b in section['blocks']), section['id']
     # Moving a line break must preserve even the vowels, cantillation and maqaf.
     mode = None
     lines = {}
@@ -44,8 +44,8 @@ for section in analysed:
 
 line = lambda text, **extra: {'type':'line','text':text,**extra}
 # A reader can swap passages without borrowing motifs from the surrounding blessings.
-template = {'type':'markup','html':'<template id="reading1">','leadWords':[{'root':'ב','forms':['ב']}]}
-end = {'type':'markup','html':'</template>'}
+template = {'type':'reading','id':'reading1','leadWords':[{'root':'ב','forms':['ב']}]}
+end = {'type':'readingEnd'}
 section = {'leadWords':[{'root':'א','forms':['א']}],
            'blocks':[line('א ב'),template,line('א ב'),end,line('א ב')]}
 before,_,during,_,after = build.analyse(section)

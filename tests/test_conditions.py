@@ -18,7 +18,11 @@ for bad in (part(when='wintr'), part(when='winter &&'), part(when='winter rain')
             part({'type':'line','text':'<span data-when="tenDay">שלום</span>'}),
             part(layout('deep',when='winter'),close,layout('old'),close),
             part(layout('deep')), part(close),
-            part({'type':'markup','html':'</div>','when':'winter'})):
+            part({'type':'markup','html':'</div>','when':'winter'}),
+            part({'type':'explain','summary':'x','blocks':[{'type':'note','text':'x','when':'wintr'}]}),
+            part({'type':'markup','html':'<aside>x</aside>'}),
+            part({'type':'note','text':'x','always':True}), part({'type':'note','text':'x','peak':True}),
+            part(intro=[{'type':'note','text':'x'},{'type':'note','text':'x','always':True}])):
     try:
         build.validate(bad,known)
     except ValueError:

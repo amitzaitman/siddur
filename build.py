@@ -59,17 +59,17 @@ def analyse(section):
         # Each selectable Torah reading has its own pair of motifs. The blessings
         # before and after the reading share the section's vocabulary.
         if 'leadWords' in b:
-            if outer or not b.get('html','').startswith('<template '):
+            if outer or b['type'] != 'reading':
                 raise ValueError('local leading words belong on a reading template')
             outer = forms, found
             forms, found = vocabulary(b)
-        if outer and '</template>' in b.get('html',''):
+        if outer and b['type'] == 'readingEnd':
             check_forms()
             forms, found = outer
             outer = None
         if b['type'] == 'layout':
             part, container = None, b['mode']
-        elif b['type'] == 'note':
+        elif b['type'] in ('note','explain'):
             part = container = None
         elif b['type'] == 'markup' and re.search('</(article|div)>',b['html']):
             part = None
@@ -127,18 +127,11 @@ def for_repetition(blocks):
     Study notes, explanations and links are left out. A block with "repeat": false belongs
     only to the silent prayer, and a string there replaces its condition.
     """
-    result, inside = [], False
+    result = []
     for source in blocks:
         b = dict(source)
         repeat = b.pop('repeat', None)
-        html = b.get('html','')
-        if re.search('.<(aside|nav|details)|</details>.',html,re.S):
-            raise ValueError('a note, a list of links or an explanation needs a block of its own')
-        inside = inside or html.startswith('<details')
-        skip = inside or repeat is False or html.startswith(('<aside','<nav'))
-        if '</details>' in html:
-            inside = False
-        if skip:
+        if repeat is False or b['type'] in ('aside','explain','links'):
             continue
         if repeat:
             b['when'] = repeat
@@ -160,9 +153,13 @@ def add_repetition(sections):
         opening = for_repetition(by_id[ids[0]]['blocks'])
         result.append({**section,'blocks':section['blocks']+opening})
         for key in ids[1:]:
-            source = by_id[key]
+            # The instructions before a heading and its place in the menu belong to the silent prayer.
+            source = {k:v for k, v in by_id[key].items() if k not in ('intro','chapter','also')}
             result.append({**source,'id':'r_'+key,'when':section['when'],'blocks':for_repetition(source['blocks'])})
     return result
+
+def anchors(links):
+    return ''.join(f'<a href="#{key}">{label}</a>' for key, label in links.items())
 
 def render_plain(b):
     kind = b['type']
@@ -173,6 +170,14 @@ def render_plain(b):
     if kind == 'layout':
         assert b['mode'] in ('deep','old')
         return '<div class="'+b['mode']+'">'
+    if kind == 'explain':
+        return '<details class="explain"><summary>'+b['summary']+'</summary>'+''.join(map(render,b['blocks']))+'</details>'
+    if kind == 'links':
+        return '<nav class="jump">'+anchors(b['links'])+'</nav>'
+    if kind == 'reading':
+        return '<template id="'+b['id']+'">'
+    if kind == 'readingEnd':
+        return '</template>'
     text = b['text']  # trusted inline emphasis and Hebrew name spans
     if kind == 'line':
         cls = 'l'
@@ -187,6 +192,10 @@ def render_plain(b):
         if b.get('aloud'):
             text = '<span class="aloud">'+text+'</span>'
         return f'<div class="{cls}">{text}</div>'
+    if kind == 'aside':
+        return '<aside class="study">'+text+'</aside>' if b.get('study') else '<aside>'+text+'</aside>'
+    if kind == 'heading' and b.get('peak'):
+        return '<h3 class="verse peak">'+text+'</h3>'
     tag = {'note':'small','heading':'h3'}[kind]
     return f'<{tag}>{text}</{tag}>'
 
@@ -235,14 +244,20 @@ class Balance(HTMLParser):
 def validate(section, known):
     try:
         blocks = section.get('intro',[])+section['blocks']
-        for holder in [section]+blocks:
+        notes = [note for b in blocks if b['type'] == 'explain' for note in b['blocks']]
+        for holder in [section]+blocks+notes:
             if 'when' in holder:
                 check_condition(holder['when'], known)
             if holder.get('repeat'):
                 check_condition(holder['repeat'], known)
-            for mark in ('aloud','peak'):
-                if mark in holder and holder['type'] != 'line':
-                    raise ValueError('only a line can be marked as '+mark)
+            if re.search('<(aside|nav|template)',holder.get('html','')):
+                raise ValueError('a note, links or a reading needs a block of its own type')
+            for mark, kinds in {'aloud':('line',),'peak':('line','heading')}.items():
+                if mark in holder and holder['type'] not in kinds:
+                    raise ValueError(mark+' belongs on a '+' or a '.join(kinds))
+        states = [bool(b.get('always')) for b in section.get('intro',[])]
+        if states != sorted(states, reverse=True) or any('always' in b for b in section['blocks']):
+            raise ValueError('always belongs on the first blocks of an intro')
         # The two layouts hold the same text, so they need the same condition and the same marks.
         layouts = [i for i, b in enumerate(blocks) if b['type'] == 'layout']
         def inside(i):
@@ -267,7 +282,14 @@ def validate(section, known):
         raise ValueError(section['id']+': '+str(error)) from None
 
 def load_sections():
-    """Load src/prayers/<id>.json in the order given by index.json."""
+    """Load src/prayers/<id>.json in the order given by index.json.
+
+    The index also gives the look of the heading and the place in the menu.
+    tier: station opens a stage of the service. part names a step inside a continuous prayer,
+    so it stays small and to the side. Every other heading names a prayer of its own.
+    chapter: the title of the chapter of the menu that starts here.
+    also: more links after this prayer in the menu, by the id of their target.
+    """
     index = json.loads(read('prayers/index.json'))
     listed = {entry['id'] for entry in index}
     found = {p.stem for p in (root / 'src' / 'prayers').glob('*.json')} - {'index'}
@@ -279,22 +301,21 @@ def load_sections():
         section = json.loads(read('prayers/'+entry['id']+'.json'))
         if (section['id'], section['title']) != (entry['id'], entry['title']):
             raise ValueError('id or title differs from index.json: '+entry['id'])
+        if entry.get('tier') not in (None,'station','part'):
+            raise ValueError('unknown tier: '+entry['tier'])
         validate(section, known)
-        result.append(section)
+        result.append({**section,**entry})
     return result
 
-# The look of a heading follows its role. A station opens a stage of the service.
-# A part names a step inside a continuous prayer, so it stays small and to the side.
-# Every other heading names a prayer of its own.
-HEADING_STATIONS = set("""
-    s-5_0 s-2_0 s0_0 s3_0 s5_0 s7_0 s7_16 s8_0 repeat s9_0 s12_0 s13_0 s15_0 s18_0 s19_0
-""".split())
-HEADING_PARTS = set("""
-    s1_7 s7_15 s7_22 s7_23 s7_24 s7_26
-    s8_1 s8_7 s8_33 s8_39 s8_41 s8_43 s8_45 s8_48 s8_53 s8_61 s8_63 s8_69 s8_71 s8_73
-    s8_75 s8_77 s8_81 s8_91 s8_115 s8_121
-    s12_17 s13_3 s13_5 s18_1 s18_2
-""".split())
+def order(sections):
+    """The menu of the whole service, by chapters. Its labels are the titles without points."""
+    chapters = []
+    for section in sections:
+        if 'chapter' in section:
+            kind = 'chapter repeatChapter' if 'repeats' in section else 'chapter'
+            chapters.append((kind, section['chapter'], {}))
+        chapters[-1][2].update({section['id']:consonants(section['title']),**section.get('also',{})})
+    return ''.join(f'<details class="{kind}"><summary>{title}</summary>{anchors(links)}</details>' for kind, title, links in chapters)
 
 def main():
     sections = add_repetition(load_sections())
@@ -306,22 +327,25 @@ def main():
             raise ValueError(key)
         seen.add(key)
         tag = 'h'+str(section.get('level',2))
-        role = key.removeprefix('r_')
-        tier = 'station' if role in HEADING_STATIONS else 'part' if role in HEADING_PARTS else 'own'
+        tier = section.get('tier','own')
         heading = f'<{tag} id="{escape(key)}" data-tier="{tier}">{section["title"]}</{tag}>'
-        html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,analyse(section)))
-        content.append(tagged(html,'scope',section.get('when','')))
-    unknown = (HEADING_STATIONS | HEADING_PARTS) - seen
-    if unknown:
-        raise ValueError('unknown heading: '+', '.join(sorted(unknown)))
+        intro = section.get('intro',[])
+        # Instructions that are shown on every day come first, before the condition of the prayer applies.
+        always = [b for b in intro if b.get('always')]
+        parts = [*map(render,intro),heading+''.join(map(render,analyse(section)))]
+        parts[len(always)] = tagged(parts[len(always)],'scope',section.get('when',''))
+        if always:
+            parts[0] = tagged(parts[0],'scope','')
+        if intro:
+            # visibility.js hides the instructions together with their prayer.
+            parts[0] = tagged(parts[0],'intro',key)
+        content.append(''.join(parts))
     style = read('style.css')
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,style)
     basic = re.sub(r'\{\{([^{}]+)\}\}',lambda m:declarations(style,m[1]),read('basic.css'))
-    # The menu lists the repetition by the names of the blessings, without points.
-    links = ''.join(f'<a href="#{s["id"]}">{consonants(s["title"])}</a>' for s in sections if s['id'].startswith('r_'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
                       ('luach','conditions','render','calendar','bookmark','visibility','settings'))
-    page = read('reader.html').replace('{{STYLE}}',css).replace('{{BASIC}}',basic).replace('{{REPEAT}}',links).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
+    page = read('reader.html').replace('{{STYLE}}',css).replace('{{BASIC}}',basic).replace('{{ORDER}}',order(sections)).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
     # The offline copy and the GitHub Pages homepage are the same document.
     document = page.encode('utf8')
     for name in ('Shacharit.html', 'index.html'):

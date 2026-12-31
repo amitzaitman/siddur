@@ -278,7 +278,7 @@ main p{margin-top:.2em}
 main article{margin:.3em 0}
 main hr{margin:.2em 0}
 main h3:not(.verse){margin:.8em auto .25em}
-/* The role of a heading sets its size, place and strength. The roles are listed in build.py. */
+/* The role of a heading sets its size, place and strength. The roles are listed in src/prayers/index.json. */
 body[data-skin] main>[data-tier][id]{text-align:start;color:var(--ink);line-height:1.25}
 body[data-skin] main>[data-tier=station][id]{font-size:clamp(26px,1.4em,42px);letter-spacing:-.01em;margin:1.5em 0 .4em}
 body[data-skin] main>[data-tier=own][id]{font-size:clamp(17px,.85em,26px);margin:1.5em 0 .25em}
