@@ -8,8 +8,9 @@ h2,h3{text-align:center;font-weight:400;color:var(--gold);scroll-margin-top:108p
 aside,small{display:block;font:15px/1.55 Arial;color:#5a6566;margin:1em 0}aside{border-right:2px solid #bc9255;padding:3px 13px;color:#78522e}
 small{font-size:16px}p{margin:.55em 0 0}article{margin:.9em 0}hr{border:0;margin:.7em 0}
 .l{text-wrap:pretty;padding-right:.65em;text-indent:-.65em;overflow-wrap:anywhere}.d1{margin-right:1.05em}.d2{margin-right:2.1em}
-em,strong{font-style:normal;font-weight:400;color:var(--gold)}strong{-webkit-text-stroke:.6px}
-.quiet aside{display:none}.quiet em,.quiet strong{color:inherit;-webkit-text-stroke:0}
+/* Color belongs to a role: the Name, a request or a seal. A recurring word has none, and an acrostic letter is bold. */
+em,strong{font-style:normal;font-weight:400;color:inherit}strong{-webkit-text-stroke:.6px}
+.quiet aside{display:none}.quiet strong{-webkit-text-stroke:0}
 dialog{background:var(--paper);color:inherit;border:1px solid var(--line);border-radius:14px;width:min(92%,440px);max-height:80dvh;padding:0 18px 20px}dialog::backdrop{background:#10273388}dialog a{display:block;border-bottom:1px solid var(--line);padding:13px}dialog nav{position:sticky;top:0;background:var(--paper)}footer{font:15px/1.6 Arial;border-top:1px solid var(--line);margin-top:3em;padding-top:1em}footer a{text-decoration:underline;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:370px){body{--size:21px}header span{display:none}section{gap:3vw}}
 
@@ -335,7 +336,7 @@ body[data-face][data-skin] main{font-size:calc(var(--size) * var(--scale));font-
 /* Torah passages with cantillation. Hadasim has no accents, so there they appear in Shofar.
    Accents stand above and below the points, so these lines are a little higher. */
 main .l.taam,#weekly .l{line-height:max(1.29,calc(max(var(--line-base),1.42) * var(--leading)))}
-:is(body[data-face=hadasim],body:has([name=typeface][value=hadasim]:checked)) :is(main .l.taam,#weekly .l){--line-base:1.44;font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",Shofar,prayer,serif;font-size:1.067em}
+:is(body[data-face=hadasim],body:has([name=typeface][value=hadasim]:checked)) :is(main .l.taam,#weekly .l){--line-base:1.44;font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",Shofar,prayer,serif;font-size:calc(1.067em * var(--peak,1))}
 header:has([name=textSize][value=small]:checked)~main{--size:18px}
 header:has([name=textSize][value=large]:checked)~main{--size:29px}
 header:has([name=textSize][value=larger]:checked)~main{--size:35px}
@@ -354,6 +355,15 @@ header:has([name=textSize][value=larger]:checked)~main{--size:35px}
 .typeLine+.typeLine{margin-top:8px}
 .faces{margin-top:10px}
 .stepper output{min-width:48px}
+
+/* The peaks of the prayer: Shema Yisrael and the verses of Kedusha. They are larger, with room around them. */
+main .peak{--peak:1.35}
+body main .l.peak,body main h3.peak{font-size:calc(1em * var(--peak));line-height:calc(1.6 * var(--leading))}
+body main h3.peak{margin:.75em 0;color:var(--ink);text-align:start;font-weight:400}
+main h3.peak>span{display:block}
+main .l.peak{margin-top:.75em}
+main .peak+.l.peak,main .peak+p+.l.peak{margin-top:0}
+main .l.peak:not(:has(+.peak,+p+.peak)){margin-bottom:.75em}
 
 /* Loading. render.js lays out the text near the screen first. */
 .loading main{display:none}

@@ -91,7 +91,7 @@
     },
     {
       "type": "markup",
-      "html": "<h3 class=\"verse\">קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</h3>"
+      "html": "<h3 class=\"verse peak\"><span>קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ</span> <span><span class=\"name\">יְהֹוָה</span> צְבָאוֹת</span> <span>מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</span></h3>"
     },
     {
       "type": "note",
@@ -120,7 +120,7 @@
     },
     {
       "type": "markup",
-      "html": "<h3 class=\"verse\">בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּ֒קוֹמוֹ:</h3>"
+      "html": "<h3 class=\"verse peak\"><span>בָּרוּךְ כְּבוֹד <span class=\"name\">יְהֹוָה</span></span> <span>מִמְּ֒קוֹמוֹ:</span></h3>"
     },
     {
       "type": "note",
@@ -157,6 +157,7 @@
     {
       "type": "line",
       "text": "יִמְלֹךְ <span class=\"name\">יְהֹוָה</span> <em>לְעוֹלָם</em> אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר:",
+      "peak": true,
       "indent": 0,
       "part": "praise"
     },
@@ -166,6 +167,7 @@
     {
       "type": "line",
       "text": "הַלְ֒לוּיָהּ:",
+      "peak": true,
       "indent": 0
     },
     {

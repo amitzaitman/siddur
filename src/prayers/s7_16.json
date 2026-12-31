@@ -52,7 +52,8 @@
       "text": "שְׁמַ֖ע יִשְׂרָאֵ֑ל",
       "indent": 0,
       "cantillated": true,
-      "aloud": true
+      "aloud": true,
+      "peak": true
     },
     {
       "type": "line",
@@ -60,7 +61,8 @@
       "indent": 1,
       "cantillated": true,
       "parallel": "first",
-      "aloud": true
+      "aloud": true,
+      "peak": true
     },
     {
       "type": "line",
@@ -68,7 +70,8 @@
       "indent": 1,
       "cantillated": true,
       "parallel": "next",
-      "aloud": true
+      "aloud": true,
+      "peak": true
     },
     {
       "type": "note",

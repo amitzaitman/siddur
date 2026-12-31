@@ -184,6 +184,8 @@ def render_plain(b):
         cls += {None:'','opening':' seal-start','closing':' seal-end'}[b.get('role')]
         if b.get('cantillated'):
             cls += ' taam'
+        if b.get('peak'):
+            cls += ' peak'
         cls += ''.join(' '+c for c in b.get('classes',[]))
         if b.get('aloud'):
             text = '<span class="aloud">'+text+'</span>'
@@ -236,6 +238,8 @@ def validate(section, known):
                 check_condition(holder['repeat'], known)
             if 'aloud' in holder and holder['type'] != 'line':
                 raise ValueError('only a line can be marked as said aloud')
+            if 'peak' in holder and holder['type'] != 'line':
+                raise ValueError('only a line can be marked as a peak')
         # The two layouts hold the same text, so they need the same condition.
         layouts = [b for b in blocks if b['type'] == 'layout']
         places = [i for i, b in enumerate(blocks) if b['type'] == 'layout']+[len(blocks)]

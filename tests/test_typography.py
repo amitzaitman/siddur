@@ -18,6 +18,18 @@ ROOM = """() => {
     }
     return {ink: (up + down) / 100, line: parseFloat(s.lineHeight) / parseFloat(s.fontSize)}
 }"""
+# The peaks: their size against the prayer, and room for their points and accents.
+PEAKS = """() => {
+    const c = document.createElement('canvas').getContext('2d');
+    const base = parseFloat(getComputedStyle(document.querySelector('main')).fontSize);
+    return [...document.querySelectorAll('main .peak')].filter(e => e.offsetHeight).map(e => {
+        const s = getComputedStyle(e);
+        c.font = s.fontWeight + ' 100px ' + s.fontFamily;
+        const m = c.measureText(e.textContent);
+        return {ratio: parseFloat(s.fontSize) / base, line: parseFloat(s.lineHeight) / parseFloat(s.fontSize),
+                ink: (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 100}
+    })
+}"""
 FACES = {'shofar': 'Shofar', 'david': 'TaameyDavid', 'hadasim': 'Hadasim', 'frank': 'TaameyFrank'}
 # Every point used in the prayers must leave ink. Compare a letter with and without it.
 MARKS = """() => {
@@ -94,7 +106,15 @@ with sync_playwright() as api:
             room = page.evaluate(cantillated(ROOM))
             assert room['line'] >= room['ink'], ('cantillation', face, room)
             assert page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
+            peaks = page.evaluate(PEAKS)
+            assert len(peaks) >= 7, peaks
+            assert all(1.3 < p['ratio'] < 1.5 and p['line'] >= p['ink'] for p in peaks), (face, peaks)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        # A recurring word has no color of its own. The Name, a request and a seal do.
+        color = "q=>{const e=document.querySelector(q);return getComputedStyle(e).color===getComputedStyle(e.closest('.l')).color}"
+        assert page.evaluate(color, 'main .l:not(.seal-end) em')
+        assert not page.evaluate(color, 'main .l .name')
+        assert not page.evaluate(color, 'main .l .request')
         page.reload()
         assert page.evaluate("document.body.dataset.face") == 'frank'
         # A typeface that is no longer offered gives way to the default.
