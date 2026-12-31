@@ -43,12 +43,14 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -59,25 +61,29 @@
       "text": "יוֹצֵר אוֹר",
       "indent": 1,
       "part": "praise",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> חֽשֶׁךְ",
       "indent": 2,
-      "parallel": "inside"
+      "parallel": "inside",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "עֹשֶׂה שָׁלוֹם",
       "indent": 1,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> אֶת הַכֹּל:",
       "indent": 2,
-      "parallel": "inside"
+      "parallel": "inside",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -90,12 +96,14 @@
     {
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -104,22 +112,26 @@
     {
       "type": "line",
       "text": "יוֹצֵר אוֹר",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> חֽשֶׁךְ",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "עֹשֶׂה שָׁלוֹם",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<em>וּבוֹרֵא</em> אֶת הַכֹּל:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -790,13 +802,15 @@
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "role": "opening",
-      "part": "seal"
+      "part": "seal",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "יוֹצֵר הַמְּ֒אוֹרוֹת:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -926,13 +940,15 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "יוֹצֵר הַמְּ֒אוֹרוֹת:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",

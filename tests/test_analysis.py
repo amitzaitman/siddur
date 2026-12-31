@@ -10,8 +10,8 @@ import build
 plain = lambda html: re.sub(r'<[^>]+>','',html)
 sections = build.load_sections()
 analysed = [s for s in sections if any(b['type']=='line' for b in s['blocks'])]
-# The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
-assert {s['id'] for s in sections if s not in analysed} == {'s15_0'}
+# The repetition of the Amidah is built from the silent one. The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
+assert {s['id'] for s in sections if s not in analysed} == {'s15_0','repeat'}
 assert {s['id'] for s in analysed if not s.get('leadWords')} == {'s8_0'}
 readings = [b for s in sections for b in s['blocks'] if b.get('html','').startswith('<template ')]
 assert len(readings)==56 and all(b.get('leadWords') for b in readings)

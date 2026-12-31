@@ -56,7 +56,8 @@
     {
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯ אֱ֯מֶת:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -825,23 +826,27 @@
       "text": "מִי כָמֹֽכָה בָּאֵלִם <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "part": "praise",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ",
       "indent": 0,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "נוֹרָא תְהִלֹּת",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "עֹֽשֵׂה פֶֽלֶא:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -867,7 +872,8 @@
       "type": "line",
       "text": "<span class=\"name\">יְהֹוָה</span> יִמְלֹךְ <em>לְעוֹלָם</em> <em>וָעֶד:</em>",
       "indent": 0,
-      "part": "praise"
+      "part": "praise",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -880,12 +886,14 @@
       "type": "line",
       "text": "צוּר יִשְׂרָאֵל קֽוּמָה בְּעֶזְרַת יִשְׂרָאֵל וּפְדֵה כִנְאֻמֶֽךָ יְהוּדָה וְיִשְׂרָאֵל,",
       "indent": 0,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "גֹּאֲלֵֽנוּ <span class=\"name\">יְהֹוָה</span> צְבָאוֹת שְׁמוֹ קְדוֹשׁ יִשְׂרָאֵל:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "paragraph"
@@ -895,13 +903,15 @@
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "role": "opening",
-      "part": "seal"
+      "part": "seal",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "גָּאַל יִשְׂרָאֵל:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",

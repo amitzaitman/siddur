@@ -20,7 +20,8 @@
     },
     {
       "type": "markup",
-      "html": "<nav class=\"jump\"><a href=\"#s8_33\">בתפילת לחש · לקדושת השם</a></nav>"
+      "html": "<nav class=\"jump\"><a href=\"#s8_33\">בתפילת לחש · לקדושת השם</a></nav>",
+      "repeat": false
     },
     {
       "type": "note",
@@ -171,5 +172,6 @@
       "type": "markup",
       "html": "</article>"
     }
-  ]
+  ],
+  "when": "!chazan"
 }

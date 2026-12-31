@@ -88,13 +88,15 @@ with sync_playwright() as api:
         return page.evaluate(WORDS,section)
 
     page.locator('details:has(.prayerBody)').evaluate_all('items=>items.forEach(d=>d.open=true)')
+    # The whole Kaddish and the note about Anenu are shown to the leader.
+    page.click('#chazan')
     for classic in (False,True):
         if classic:
             page.evaluate('switchDepth()')
         for date,ten in [('2024-10-06',True),('2024-10-15',False)]:
             page.evaluate(SET,date)
             # The first date is also the postponed Fast of Gedaliah.
-            assert page.get_by_text('בתענית ציבור אומר כאן',exact=False).is_visible()==(date=='2024-10-06')
+            assert page.locator('#r_s8_45~small').filter(has_text='בתענית ציבור אומר כאן').first.is_visible()==(date=='2024-10-06')
             for section in ('s4_3','s6_5','s11_26','s13_17','hoshienu','s17_0','s18_12','s19_5'):
                 kaddish = words(section)
                 assert ('לעלאולעלאמכלברכתא' in kaddish)==ten, (date,section)

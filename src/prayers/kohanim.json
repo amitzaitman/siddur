@@ -21,15 +21,21 @@
   "blocks": [
     {
       "type": "markup",
-      "html": "<aside class=\"study\">שלוש הברכות בנות שלוש, חמש ושבע מילים. בכל אחת מהן שם ה׳ הוא המילה השנייה, והמילה החותמת את הברכה השלישית היא ״שלום״.</aside>"
+      "html": "<aside class=\"study\">שלוש הברכות בנות שלוש, חמש ושבע מילים. בכל אחת מהן שם ה׳ הוא המילה השנייה, והמילה החותמת את הברכה השלישית היא ״שלום״.</aside>",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "note",
-      "text": "שליח ציבור:"
+      "text": "שליח ציבור:",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article>",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "paragraph"
@@ -51,7 +57,9 @@
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article>",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "paragraph"
@@ -67,7 +75,9 @@
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article>",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "paragraph"
@@ -83,7 +93,9 @@
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "markup",
@@ -110,7 +122,9 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "fullSiddur",
+      "repeat": "chazan"
     },
     {
       "type": "markup",
@@ -130,11 +144,14 @@
     },
     {
       "type": "note",
-      "text": "לאחר ברכת כהנים יאמרו הציבור:"
+      "text": "לאחר ברכת כהנים יאמרו הציבור:",
+      "repeat": false
     },
     {
       "type": "note",
-      "text": "אַדִּיר בַּמָּרוֹם שׁוֹכֵן בִּגְ֒בוּרָה, אַתָּה שָׁלוֹם וְשִׁמְךָ שָׁלוֹם. יְהִי רָצוֹן שֶׁתָּשִׂים עָלֵֽינוּ וְעַל כָּל עַמְּ֒ךָ בֵּית יִשְׂרָאֵל חַיִּים וּבְרָכָה לְמִשְׁמֶֽרֶת שָׁלוֹם:"
+      "text": "אַדִּיר בַּמָּרוֹם שׁוֹכֵן בִּגְ֒בוּרָה, אַתָּה שָׁלוֹם וְשִׁמְךָ שָׁלוֹם. יְהִי רָצוֹן שֶׁתָּשִׂים עָלֵֽינוּ וְעַל כָּל עַמְּ֒ךָ בֵּית יִשְׂרָאֵל חַיִּים וּבְרָכָה לְמִשְׁמֶֽרֶת שָׁלוֹם:",
+      "repeat": false
     }
-  ]
+  ],
+  "when": "!chazan"
 }

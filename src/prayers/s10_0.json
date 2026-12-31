@@ -771,13 +771,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">הַחֲזִירֵֽנוּ</span> בִּתְ֒שׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -797,7 +799,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">הַחֲזִירֵֽנוּ</span> בִּתְ֒שׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -818,13 +821,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">שְׁלַח</span> רְפוּאָה שְׁלֵמָה לְחוֹלֵי עַמֶּֽךָ:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -844,7 +849,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">שְׁלַח</span> רְפוּאָה שְׁלֵמָה לְחוֹלֵי עַמֶּֽךָ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -865,13 +871,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">קְרַע</span> רֹֽעַ גְּזַר דִּינֵֽנוּ:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -891,7 +899,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">קְרַע</span> רֹֽעַ גְּזַר דִּינֵֽנוּ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -912,13 +921,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> בְּזִכָּרוֹן טוֹב לְפָנֶֽיךָ:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -938,7 +949,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> בְּזִכָּרוֹן טוֹב לְפָנֶֽיךָ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -965,13 +977,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר חַיִּים טוֹבִים:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -992,7 +1006,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר חַיִּים טוֹבִים:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1014,13 +1029,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר גְּאֻלָּה וִישׁוּעָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1041,7 +1058,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר גְּאֻלָּה וִישׁוּעָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1063,13 +1081,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר פַּרְנָסָה וְכַלְכָּלָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1090,7 +1110,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר פַּרְנָסָה וְכַלְכָּלָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1112,13 +1133,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר זְכֻיּוֹת:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1139,7 +1162,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר זְכֻיּוֹת:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1161,13 +1185,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר סְלִיחָה וּמְ֒חִילָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1188,7 +1214,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">כָּתְ֒בֵֽנוּ</span> בְּסֵֽפֶר סְלִיחָה וּמְ֒חִילָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1215,13 +1242,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> לְחַיִּים טוֹבִים:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1242,7 +1271,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> לְחַיִּים טוֹבִים:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1264,13 +1294,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> לִגְ֒אֻלָּה וִישׁוּעָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1291,7 +1323,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> לִגְ֒אֻלָּה וִישׁוּעָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1313,13 +1346,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> לְפַרְנָסָה וְכַלְכָּלָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1340,7 +1375,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> לְפַרְנָסָה וְכַלְכָּלָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1362,13 +1398,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> לִזְ֒כֻיּוֹת:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1389,7 +1427,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> לִזְ֒כֻיּוֹת:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1411,13 +1450,15 @@
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em>",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">זָכְ֒רֵֽנוּ</span> לִסְ֒לִיחָה וּמְ֒חִילָה:",
       "indent": 1,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -1438,7 +1479,8 @@
     {
       "type": "line",
       "text": "<em>אָבִֽינוּ</em> <em>מַלְכֵּֽנוּ</em> <span class=\"request\">זָכְ֒רֵֽנוּ</span> לִסְ֒לִיחָה וּמְ֒חִילָה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",

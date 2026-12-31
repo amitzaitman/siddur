@@ -420,3 +420,18 @@ body.show-parallels:not(.classic) main .par:not(.par-last)+p{margin:0}
 body:not(.classic) main .confession{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(5.4em,100%),1fr));gap:.18em .4em}
 body:not(.classic) main .confession p{display:none}
 body:not(.classic) main .confession .l{padding:0;text-indent:0}
+
+/* The leader's mode. Words said aloud have a tinted background, in both layouts. */
+body{--aloud:#f6e2bd}
+[data-skin="night"]{--aloud:#5a4a35}
+body.chazan .aloud{background:var(--aloud);border-radius:.2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#chazanHint{margin-top:8px;font:15px/1.6 Arial,sans-serif;color:var(--ink)}
+#chazanHint b{font:inherit;font-weight:700}
+#chazanHint .aloud{padding:1px 4px}
+body>header nav{grid-template-columns:auto minmax(0,1fr) auto auto}
+body>header nav #chazan{justify-self:end;gap:0;min-height:34px;padding:0 10px;margin-inline-end:4px;border:1px solid var(--line);border-radius:99px}
+body>header nav #chazan span{font:inherit;color:inherit;white-space:pre}
+body>header nav #chazan[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:600px){body>header nav #chazan span{display:none}}
+/* Without scripts the ordinary prayer is shown, without the leader's repetition. */
+html:not(.interactive) :is(#chazan,a[href="#repeat"],.repeatChapter,#repeat,#repeat~:not(#s9_0,#s9_0~*)){display:none}

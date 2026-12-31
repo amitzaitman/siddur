@@ -106,7 +106,8 @@
     {
       "type": "note",
       "text": "(בתענית ציבור אומר כאן הש\"ץ עֲנֵֽנוּ)",
-      "when": "fast"
+      "when": "fast && fullSiddur",
+      "repeat": "fast"
     }
   ]
 }

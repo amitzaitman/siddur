@@ -568,7 +568,8 @@
     {
       "type": "line",
       "text": "וַיַּעֲבֹר <span class=\"name\">יְהֺוָה</span> עַל פָּנָיו וַיִּקְרָא:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -585,7 +586,8 @@
       "type": "line",
       "text": "<span class=\"name\">יְהֺוָה</span> <span class=\"name\">יְהֺוָה</span> אֵל רַחוּם וְחַנּוּן אֶֽרֶךְ אַפַּֽיִם וְרַב־חֶֽסֶד וֶאֱמֶת:",
       "indent": 0,
-      "part": "praise"
+      "part": "praise",
+      "aloud": true
     },
     {
       "type": "paragraph"
@@ -593,7 +595,8 @@
     {
       "type": "line",
       "text": "נֹצֵר חֶֽסֶד לָאֲלָפִים נֹשֵׂא עָוֹן וָפֶֽשַׁע וְחַטָּאָה וְנַקֵּה:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -610,7 +613,8 @@
       "type": "line",
       "text": "<span class=\"request\">וְסָלַחְתָּ</span> לַעֲוֺנֵֽנוּ וּלְ֒חַטָּאתֵֽנוּ וּנְ֒חַלְתָּֽנוּ:",
       "indent": 0,
-      "part": "request"
+      "part": "request",
+      "aloud": true
     },
     {
       "type": "paragraph"

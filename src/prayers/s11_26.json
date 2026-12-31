@@ -24,11 +24,13 @@
   "blocks": [
     {
       "type": "markup",
-      "html": "<aside class=\"study\">״שמה רבא״ עובר מדברי שליח הציבור אל תשובת הקהל. ״יתברך״ ממשיך את ״מברך״ שבמענה.</aside>"
+      "html": "<aside class=\"study\">״שמה רבא״ עובר מדברי שליח הציבור אל תשובת הקהל. ״יתברך״ ממשיך את ״מברך״ שבמענה.</aside>",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -41,48 +43,56 @@
       "type": "line",
       "text": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בְּעָלְ֒מָא דִּי בְרָא כִרְעוּתֵהּ",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְיַמְלִיךְ</span> מַלְכוּתֵהּ",
       "indent": 1,
       "part": "request",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְיַצְמַח</span> פּוּרְקָנֵהּ",
       "indent": 0,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וִיקָרֵב</span> (קֵץ) מְשִׁיחֵהּ",
       "indent": 1,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
       "indent": 1,
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל,",
       "indent": 0,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -90,7 +100,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -102,16 +113,23 @@
     {
       "type": "line",
       "text": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְ֒מָא דִּי בְרָא כִרְעוּתֵהּ <span class=\"request\">וְיַמְלִיךְ</span> מַלְכוּתֵהּ <span class=\"request\">וְיַצְמַח</span> פּוּרְקָנֵהּ <span class=\"request\">וִיקָרֵב</span> (קֵץ) מְשִׁיחֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
       "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "הקהל עונה:",
+      "when": "!chazan && !fullSiddur"
     },
     {
       "type": "layout",
@@ -128,12 +146,14 @@
       "type": "line",
       "text": "<span class=\"request\">יְהֵא</span> שְׁמֵהּ רַבָּא מְבָרַךְ",
       "indent": 0,
-      "part": "praise"
+      "part": "praise",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -153,7 +173,8 @@
     {
       "type": "line",
       "text": "<span class=\"request\">יְהֵא</span> שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -161,7 +182,8 @@
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -175,23 +197,27 @@
       "text": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם",
       "indent": 0,
       "part": "praise",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל",
       "indent": 0,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "שְׁמֵהּ דְקוּדְשָׁא,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בְּרִיךְ הוּא",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -199,7 +225,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -211,12 +238,14 @@
     {
       "type": "line",
       "text": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בְּרִיךְ הוּא",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -224,7 +253,8 @@
     },
     {
       "type": "markup",
-      "html": "<article>"
+      "html": "<article>",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "paragraph"
@@ -233,22 +263,26 @@
       "type": "line",
       "text": "לְעֵֽלָּא <span data-when=\"fullSiddur\">(בעשי\"ת </span><span data-when=\"tenDays\">וּלְ֒עֵֽלָּא מִכָּל</span><span data-when=\"fullSiddur\">)</span><span data-when=\"!tenDays\"> מִן כָּל</span> בִּרְכָתָא וְשִׁירָתָא,",
       "indent": 0,
-      "part": "praise"
+      "part": "praise",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "תֻּשְׁבְּחָתָא וְנֶחֱמָתָא,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "דַּאֲמִירָן בְּעָלְ֒מָא,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "וְאִמְרוּ אָמֵן:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",

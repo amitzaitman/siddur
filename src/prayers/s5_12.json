@@ -41,7 +41,8 @@
       "text": "בָּרוּךְ שֶׁאָמַר וְהָיָה הָעוֹלָם,",
       "indent": 0,
       "part": "praise",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
@@ -201,13 +202,15 @@
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "role": "opening",
-      "part": "seal"
+      "part": "seal",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "מֶֽלֶךְ מְהֻלָּל בַּתִּשְׁבָּחוֹת:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -227,7 +230,8 @@
     {
       "type": "line",
       "text": "בָּרוּךְ שֶׁאָמַר וְהָיָה הָעוֹלָם,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
@@ -309,13 +313,15 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "מֶֽלֶךְ מְהֻלָּל בַּתִּשְׁבָּחוֹת:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",

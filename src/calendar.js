@@ -41,14 +41,14 @@ function customs(cal){
 }
 // Values for the names in src/conditions.json. A name that is left out is undecided,
 // and the text that depends on it stays visible.
-function dayContext(cal,choice='',purimDay=14){
- if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true};
+function dayContext(cal,choice='',purimDay=14,chazan=false){
+ if(!cal||cal.day===7||cal.flags&32)return {fullSiddur:true,chazan};
  const f=cal.flags,rule=customs(cal);
  // In Israel the mention of rain starts before the request for rain (7 Cheshvan).
  const winter=!!(f&1),cholHamoed=!!(f&64);
  const purim=!!(f&256)&&cal.dayOfMonth===purimDay,mondayThursday=[2,5].includes(cal.day);
  const context={
-  fullSiddur:false,
+  fullSiddur:false,chazan,
   winter,rain:winter&&cal.month!=='תשרי'&&(cal.month!=='חשון'||cal.dayOfMonth>=7),
   tenDays:!!(f&4),roshChodesh:!!(f&8),fast:!!(f&16),chanukah:!!(f&128),
   cholHamoed,pesach:cholHamoed&&cal.month==='ניסן',sukkot:cholHamoed&&cal.month==='תשרי',
@@ -65,16 +65,22 @@ function setupToday(){
  const conditional=conditionalNodes(document.querySelector('main')),purimDay=el('purimDay');
  const kaddish=el('s13_17'),title=kaddish.textContent;
  try{if(localStorage.getItem('siddur-purim')==='15')purimDay.value='15'}catch{}
+ // The leader's mode marks what is said aloud and adds the repetition of the Amidah.
+ const leader=el('chazan'),leaderKey='siddur-chazan-v1';
+ let chazan=false;
+ try{chazan=localStorage.getItem(leaderKey)==='on'}catch{}
  let activeDate=israelMorning(),enabled=true;
  try{enabled=localStorage.getItem('shacharit-mode')!=='all'}catch{}
  date.value=activeDate;
  function apply(){
   const cal=morning(date.value),d=cal?.day,f=cal?.flags||0;
   const work=cal&&d!==7&&!(f&32),auto=enabled&&work;
-  const context=dayContext(auto?cal:null,choice.value,Number(purimDay.value)),rule=auto?customs(cal):null,said=context.tachanun;
+  const context=dayContext(auto?cal:null,choice.value,Number(purimDay.value),chazan),rule=auto?customs(cal):null,said=context.tachanun;
   // Both Adar dates are flagged in the table. Only the local Purim has a special reading.
   const r=auto&&(f&256)&&!context.purim?0:cal?.portion||0;
   const hide=hiddenNodes(conditional,context);
+  document.body.classList.toggle('chazan',chazan);
+  leader.setAttribute('aria-pressed',String(chazan));el('chazanHint').hidden=!chazan;
   choice.disabled=!auto;
   purimDay.parentElement.hidden=!(auto&&f&256);
   const name=context.roshChodesh||context.cholHamoed?'חצי קדיש':title;
@@ -108,6 +114,26 @@ function setupToday(){
   if(location.hash&&hide.has(el(location.hash.slice(1))))history.replaceState(null,'',location.pathname);
  }
  function update(){settle();apply();el('todayBox').scrollIntoView()}
+ leader.onclick=()=>{
+  settle();
+  const line=scrollY>150&&lineAt(102),y=line&&line.getBoundingClientRect().top;
+  let head=line||null;
+  while(head&&head.parentElement!==book)head=head.parentElement;
+  while(head&&!head.dataset.tier)head=head.previousElementSibling;
+  chazan=!chazan;
+  try{localStorage.setItem(leaderKey,chazan?'on':'off')}catch{}
+  // A reading chosen by hand stays when only the mode changes.
+  const reading=field.value;
+  apply();
+  if(field.value!==reading){field.value=reading;field.onchange()}
+  jumped=true;bar.classList.remove('tucked');
+  if(!line)return;
+  if(line.offsetHeight){scrollBy(0,line.getBoundingClientRect().top-y);return}
+  // The line belongs to the other mode. Stay in its prayer, or in the same blessing of the other Amidah.
+  const twin=id=>el(id==='repeat'?'s8_0':id.startsWith('r_')?id.slice(2):'r_'+id);
+  const place=head&&[head,twin(head.id)].find(h=>h?.offsetHeight);
+  (place||el('s8_0')).scrollIntoView()
+ };
  mode.onclick=()=>{enabled=!enabled;try{localStorage.setItem('shacharit-mode',enabled?'date':'all')}catch{}update()};
  // A manual choice (a brit, a bridegroom, a house of mourning) holds for one date only.
  choice.onchange=()=>{apply();el('dayPanel').open=true};

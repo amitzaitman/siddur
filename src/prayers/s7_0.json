@@ -35,7 +35,8 @@
       "type": "line",
       "text": "בָּרְ֒כוּ אֶת <span class=\"name\">יְהֹוָה</span> הַמְּ֒בֹרָךְ:",
       "indent": 0,
-      "part": "opening"
+      "part": "opening",
+      "aloud": true
     },
     {
       "type": "markup",

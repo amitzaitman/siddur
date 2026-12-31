@@ -247,12 +247,14 @@
     {
       "type": "line",
       "text": "וַאֲנַֽחְנוּ לֺא נֵדַע מַה נַּעֲשֶׂה",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "כִּי עָלֶֽיךָ עֵינֵֽינוּ:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "paragraph"
@@ -417,7 +419,8 @@
     {
       "type": "line",
       "text": "וַאֲנַֽחְנוּ לֺא נֵדַע מַה נַּעֲשֶׂה כִּי עָלֶֽיךָ עֵינֵֽינוּ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "paragraph"

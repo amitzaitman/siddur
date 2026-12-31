@@ -277,13 +277,15 @@
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "role": "opening",
-      "part": "seal"
+      "part": "seal",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -370,13 +372,15 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",

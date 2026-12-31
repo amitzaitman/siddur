@@ -507,13 +507,15 @@
       "text": "גַּדְּ֒לוּ לַיהוָֹה אִתִּי",
       "indent": 0,
       "part": "praise",
-      "parallel": "first"
+      "parallel": "first",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "וּנְ֒רוֹמְ֒מָה שְׁמוֹ יַחְדָּו:",
       "indent": 1,
-      "parallel": "next"
+      "parallel": "next",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -533,7 +535,8 @@
     {
       "type": "line",
       "text": "גַּדְּ֒לוּ לַיהוָֹה אִתִּי וּנְ֒רוֹמְ֒מָה שְׁמוֹ יַחְדָּו:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -704,11 +707,13 @@
     },
     {
       "type": "note",
-      "text": "חזן:"
+      "text": "חזן:",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "layout",
-      "mode": "deep"
+      "mode": "deep",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -720,47 +725,56 @@
     {
       "type": "line",
       "text": "וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "עָלֵֽינוּ בִּזְ֒מַן קָרוֹב",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "<span class=\"request\">וְיָחוֹן</span> פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "וְנֹאמַר אָמֵן,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "הַכֹּל הָבוּ גֹֽדֶל לֵאלֺהֵֽינוּ וּתְ֒נוּ כָבוֹד לַתּוֹרָה,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "כֹּהֵן קְרָב,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "יַעֲמֹד (פב\"פ) הַכֹּהֵן,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְ֒דֻשָּׁתוֹ:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -768,7 +782,8 @@
     },
     {
       "type": "layout",
-      "mode": "old"
+      "mode": "old",
+      "when": "chazan || fullSiddur"
     },
     {
       "type": "markup",
@@ -780,27 +795,32 @@
     {
       "type": "line",
       "text": "וְתִגָּלֶה וְתֵרָאֶה מַלְכוּתוֹ עָלֵֽינוּ בִּזְ֒מַן קָרוֹב <span class=\"request\">וְיָחוֹן</span> פְּלֵטָתֵֽנוּ וּפְ֒לֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְ֒חֶֽסֶד וּלְ֒רַחֲמִים וּלְ֒רָצוֹן וְנֹאמַר אָמֵן,",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "הַכֹּל הָבוּ גֹֽדֶל לֵאלֺהֵֽינוּ וּתְ֒נוּ כָבוֹד לַתּוֹרָה,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "כֹּהֵן קְרָב,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "יַעֲמֹד (פב\"פ) הַכֹּהֵן,",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְ֒דֻשָּׁתוֹ:",
-      "indent": 1
+      "indent": 1,
+      "aloud": true
     },
     {
       "type": "markup",

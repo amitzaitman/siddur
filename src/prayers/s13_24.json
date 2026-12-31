@@ -41,7 +41,8 @@
     {
       "type": "line",
       "text": "יְהַלְ֒לוּ אֶת־שֵׁם <span class=\"name\">יְהֹוָה</span> כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",

@@ -135,47 +135,56 @@
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
       "role": "opening",
-      "part": "seal"
+      "part": "seal",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֵל מֶֽלֶךְ גָּדוֹל וּמְהֻלָּל בַּתִּשְׁבָּחוֹת",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֵל הַהוֹדָאוֹת",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֲדוֹן הַנִּפְלָאוֹת",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "בּוֹרֵא כָּל הַנְּ֒שָׁמוֹת",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "רִבּוֹן כָּל הַמַעֲשִׂים",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "הַבּוֹחֵר בְּשִׁירֵי זִמְרָה",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "מֶֽלֶךְ יָחִיד",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֵל חֵי הָעוֹלָמִים:",
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",
@@ -214,13 +223,15 @@
       "type": "line",
       "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
       "indent": 0,
-      "role": "opening"
+      "role": "opening",
+      "aloud": true
     },
     {
       "type": "line",
       "text": "אֵל מֶֽלֶךְ גָּדוֹל וּמְהֻלָּל בַּתִּשְׁבָּחוֹת אֵל הַהוֹדָאוֹת אֲדוֹן הַנִּפְלָאוֹת בּוֹרֵא כָּל הַנְּ֒שָׁמוֹת רִבּוֹן כָּל הַמַעֲשִׂים הַבּוֹחֵר בְּשִׁירֵי זִמְרָה מֶֽלֶךְ יָחִיד אֵל חֵי הָעוֹלָמִים:",
       "indent": 1,
-      "role": "closing"
+      "role": "closing",
+      "aloud": true
     },
     {
       "type": "markup",

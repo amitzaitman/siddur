@@ -345,7 +345,8 @@
     {
       "type": "line",
       "text": "וְנֶאֱמַר וְהָיָה <span class=\"name\">יְהֹוָה</span> לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה <span class=\"name\">יְהֹוָה</span> אֶחָד וּשְׁמוֹ אֶחָד:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
@@ -416,7 +417,8 @@
     {
       "type": "line",
       "text": "וְנֶאֱמַר וְהָיָה <span class=\"name\">יְהֹוָה</span> לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה <span class=\"name\">יְהֹוָה</span> אֶחָד וּשְׁמוֹ אֶחָד:",
-      "indent": 0
+      "indent": 0,
+      "aloud": true
     },
     {
       "type": "markup",
