@@ -162,7 +162,7 @@ strip.addEventListener('wheel',e=>{
 },{passive:false});
 const stylesList=['light','night'];
 function paintLook(key){
- document.body.dataset.skin=key;
+ tint(key);
  document.querySelectorAll('.looks button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skin===key)))
 }
 // Designs of earlier versions give way to the light one.

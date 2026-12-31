@@ -1,6 +1,6 @@
 """The page is laid out in steps. Positions must stay exact while the work is not done."""
 from playwright.sync_api import sync_playwright
-from common import launch, open_reader, reader, SHOWN
+from common import launch, open_reader, reader, SHOWN, URL
 
 book = reader.as_uri()
 DONE = SHOWN + "&&!waiting.length&&!document.querySelector('.later')"
@@ -61,4 +61,22 @@ with sync_playwright() as api:
         assert not errors, errors
         print(width, 'loading OK')
         page.close()
+
+    # The saved design and the color of the status bar are set before the page is painted.
+    page = browser.new_page(viewport={'width': 390, 'height': 844})
+    page.route(URL, lambda route: route.fulfill(path=reader))
+    page.goto(URL)
+    BAR = "document.querySelector('meta[name=theme-color]').content"
+    BACK = 'getComputedStyle(document.body).backgroundColor'
+    assert page.evaluate(BAR) == '#fffdf8'
+    for skin, bar, back in (('night', '#20293c', 'rgb(32, 41, 60)'), ('light', '#fffdf8', 'rgb(255, 253, 248)')):
+        page.evaluate('s=>changeLook(s)', skin)
+        assert (page.evaluate(BAR), page.evaluate(BACK)) == (bar, back)
+    page.evaluate("changeLook('night')")
+    page.add_init_script("""new MutationObserver((_,o)=>{if(document.querySelector('header')){
+        window.first=[document.body.dataset.skin,document.querySelector('meta[name=theme-color]').content];o.disconnect()
+    }}).observe(document,{childList:true,subtree:true})""")
+    page.reload()
+    assert page.evaluate('first') == ['night', '#20293c']
+    print('status bar color OK')
     browser.close()
