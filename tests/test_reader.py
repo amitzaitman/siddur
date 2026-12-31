@@ -22,8 +22,13 @@ with sync_playwright() as api:
         page.reload()
         # Opening the page scrolls to its start, so wait for that before moving to a line.
         page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
-        assert page.evaluate("localStorage.getItem('siddur-size')") == ('20' if phone else '25')
+        assert page.evaluate("localStorage.getItem('siddur-size-v2')") == ('20' if phone else '25')
         assert page.locator('header a[href="#s7_16"].userHidden').count()
+        # A size chosen before phones opened at 19 keeps its proportion to the default.
+        page.evaluate("localStorage.removeItem('siddur-size-v2');localStorage.setItem('siddur-size','24')")
+        page.reload()
+        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
+        assert page.evaluate('displaySize()') == (19 if phone else 24)
         assert page.evaluate("Array.from(document.querySelectorAll('header section a')).every(a=>document.querySelector(a.hash))")
         assert page.locator('#dateLine').inner_text()!='לוח התפילה'
         if phone:

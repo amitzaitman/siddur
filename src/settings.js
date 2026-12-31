@@ -11,6 +11,7 @@ document.getElementById('mode').setAttribute('aria-pressed',String(!hidden));
 if(el)scrollBy(0,el.getBoundingClientRect().top-y);
 }
 
+const sizeKey='siddur-size-v2';
 function displaySize(){
  const n=parseFloat(getComputedStyle(document.body).getPropertyValue('--size'));
  document.getElementById('fontValue').textContent=n;
@@ -21,7 +22,7 @@ function openDisplay(){displaySize();paintLeading();document.getElementById('opt
 function size(d){
  const n=Math.min(39,Math.max(15,displaySize()+d));
  relayout(()=>{document.body.style.setProperty('--size',n+'px');displaySize()});
- try{localStorage.setItem('siddur-size',String(n))}catch{}
+ try{localStorage.setItem(sizeKey,String(n))}catch{}
 }
 // Line spacing in percent of the design's own spacing. At 90 the points still clear the line above.
 const leadingKey='siddur-leading-v1';
@@ -38,7 +39,15 @@ function leading(d){
 }
 try{const n=Number(localStorage.getItem(leadingKey));if(n>=90&&n<=150&&n%10===0)spacing=n}catch{}
 paintLeading();
-try{const n=Number(localStorage.getItem('siddur-size'));if(n>=15&&n<=39)document.body.style.setProperty('--size',n+'px')}catch{}
+try{
+ let n=Number(localStorage.getItem(sizeKey));
+ if(!n){
+  // Phones used to open at 24 and now open at 19. Keep an earlier choice in the same proportion.
+  n=Number(localStorage.getItem('siddur-size'));
+  if(n&&getComputedStyle(document.body).getPropertyValue('--phone'))n=Math.max(15,Math.round(n*19/24))
+ }
+ if(n>=15&&n<=39)document.body.style.setProperty('--size',n+'px')
+}catch{}
 document.querySelectorAll('.chapter').forEach(c=>c.addEventListener('toggle',()=>{if(c.open)document.querySelectorAll('.chapter').forEach(d=>{if(c!==d)d.open=false})}));document.querySelectorAll('dialog a').forEach(a=>a.onclick=()=>document.querySelector('dialog').close());
 // On a phone a single layout block can span many screens. Find the same
 // passage by counting letters, since line breaks differ between layouts.
