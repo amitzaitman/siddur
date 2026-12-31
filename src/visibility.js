@@ -24,7 +24,7 @@ function setupVisibility(){
  let hidden=new Set(),stored=true;
  try{hidden=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>known.has(id)))}catch{}
  const box=document.createElement('div');box.className='visibilityHelp';
- box.innerHTML='<div>לחיצה על כותרת בתוך התפילה מסתירה אותה. מחזירים אותה בעין שלידה בתפריט הסדר.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
+ box.innerHTML='<div>לחיצה על כותרת בתוך התפילה פותחת תפריט להסתרה ולסימנייה. מחזירים תפילה שהוסתרה בעין שלידה בתפריט הסדר.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
  document.querySelector('#shown').append(box);
  const count=box.querySelector('span'),reset=box.querySelector('button');
  const rows=[...main.children],bounds=new Map();
@@ -44,12 +44,10 @@ function setupVisibility(){
  }
  const shortcuts=[...document.querySelectorAll('header a[href^="#"],main a[href^="#"]')];
  const refreshSearch=setupPrayerSearch(menu,groups,x=>change([x],false));
- const refreshBookmark=setupBookmark(menu,items);
+ const bookmark=setupBookmark(menu,items);
  function render(){
   for(const x of items){
    const off=hidden.has(x.id);
-   const button=x.h.querySelector('.hideHere');
-   if(button)button.title='לחיצה מסתירה את '+x.title;
    for(const n of x.nodes||[])n.classList.toggle('userHidden',off);
    x.row.classList.toggle('muted',off);x.row.hidden=x.h.classList.contains('omitted')&&!off;
    describe(x.b,x.title,off);
@@ -67,7 +65,7 @@ function setupVisibility(){
   count.textContent=(hidden.size?hidden.size===1?'הוסתר קטע אחד':'הוסתרו '+hidden.size+' קטעים':'אין הסתרות אישיות')+(stored?'':' · השמירה זמינה רק עד לרענון');
   reset.hidden=!hidden.size;
   if(location.hash&&byId(location.hash.slice(1))?.classList.contains('userHidden'))history.replaceState(null,'',location.pathname+location.search);
-  refreshSearch();refreshBookmark();
+  refreshSearch();bookmark.refresh();
   active()
  }
  function change(list,off){
@@ -82,32 +80,73 @@ function setupVisibility(){
    else (rows.slice(rows.indexOf(anchor)).find(n=>n.offsetHeight&&n.tagName!=='FOOTER')||byId('todayBox')).scrollIntoView({block:'start'})
   }
  }
- // Tapping a heading hides its prayer. The notice offers to undo or to hide the whole section.
- const notice=document.createElement('div');notice.className='hideNotice';notice.hidden=true;
- notice.innerHTML='<span role="status"></span><div><button type="button">ביטול</button><button type="button"></button></div>';
+ // The notice reports a change made from a heading and offers to undo it.
+ const notice=document.createElement('div');notice.className='notice';notice.hidden=true;
+ notice.innerHTML='<span role="status"></span><div><button type="button">ביטול</button><button type="button">הסתרת כל המדור</button></div>';
  document.body.append(notice);
  const said=notice.querySelector('span'),[undo,more]=notice.querySelectorAll('button');
  let timer;
  function dismiss(){clearTimeout(timer);notice.hidden=true}
  function wait(){clearTimeout(timer);timer=setTimeout(()=>notice.matches(':focus-within,:hover')?wait():dismiss(),8000)}
+ function announce(text,whole){said.textContent=text;more.hidden=!whole;notice.hidden=false;wait()}
  function hideHere(x,g){
   settle();
   const before=new Set(hidden),y=x.h.getBoundingClientRect().top;
-  const announce=(text,whole)=>{said.textContent=text;more.hidden=whole;notice.hidden=false;wait()};
   change([x],true);
-  more.textContent='הסתרת כל המדור';
-  announce('הוסתר: '+x.title,g.items.every(i=>i===x||i.row.hidden||hidden.has(i.id)));
-  more.onclick=()=>{change(g.items,true);announce('הוסתר המדור '+g.title,true);undo.focus({preventScroll:true})};
+  announce('הוסתר: '+x.title,!g.items.every(i=>i===x||i.row.hidden||hidden.has(i.id)));
+  more.onclick=()=>{change(g.items,true);announce('הוסתר המדור '+g.title);undo.focus({preventScroll:true})};
   undo.onclick=()=>{
    change(g.items.filter(i=>!before.has(i.id)),false);dismiss();
    scrollBy(0,x.h.getBoundingClientRect().top-y);x.h.firstChild.focus({preventScroll:true})
   }
  }
- for(const g of groups)for(const x of g.items){
-  const b=document.createElement('button');b.type='button';b.className='hideHere';
-  b.append(...x.h.childNodes);x.h.append(b);b.onclick=()=>hideHere(x,g)
+ function markHere(x){
+  const before=bookmark.mark,here=bookmark.isAt(x);
+  bookmark.store(here?null:bookmark.start(x));
+  announce((here?'הסימנייה נמחקה: ':'הסימנייה נשמרה: ')+x.title+(bookmark.temporary?' · עד לרענון בלבד':''));
+  undo.onclick=()=>{bookmark.store(before);dismiss();x.h.firstChild.focus({preventScroll:true})};
+  x.h.firstChild.focus({preventScroll:true})
  }
- for(const d of document.querySelectorAll('dialog'))d.addEventListener('toggle',dismiss);
+ // Tapping a heading opens a small menu, so that a stray touch changes nothing.
+ const tools=document.createElement('div');tools.className='headingMenu';tools.id='headingMenu';
+ tools.setAttribute('role','group');
+ tools.innerHTML='<button type="button">הסתרת התפילה</button><button type="button"></button>';
+ const [hide,keep]=tools.children;
+ let opener;
+ function closeTools(){
+  if(!opener)return;
+  tools.remove();opener.setAttribute('aria-expanded','false');opener=null
+ }
+ function openTools(x,g){
+  const again=opener===x.h.firstChild;
+  closeTools();
+  if(again)return;
+  dismiss();settle();
+  opener=x.h.firstChild;opener.setAttribute('aria-expanded','true');
+  tools.setAttribute('aria-label',x.title);
+  keep.textContent=bookmark.isAt(x)?'מחיקת הסימנייה מכאן':bookmark.mark?'העברת הסימנייה לכאן':'שמירת סימנייה כאן';
+  hide.onclick=()=>{closeTools();hideHere(x,g)};
+  keep.onclick=()=>{closeTools();markHere(x)};
+  // Keep the menu next to its heading in the reading order.
+  x.h.after(tools);
+  const r=opener.getBoundingClientRect(),w=tools.offsetWidth,h=tools.offsetHeight,wide=document.documentElement.clientWidth;
+  const left=Math.max(12,Math.min(wide-w-12,x.h.dataset.tier==='part'?r.right-w:r.left+(r.width-w)/2));
+  const top=r.bottom+6+h>innerHeight-12&&r.top-h-6>110?r.top-h-6:r.bottom+6;
+  const base=tools.offsetParent.getBoundingClientRect();
+  tools.style.left=left-base.left+'px';tools.style.top=top-base.top+'px';
+  hide.focus({preventScroll:true})
+ }
+ document.addEventListener('pointerdown',e=>{if(opener&&!tools.contains(e.target)&&!opener.contains(e.target))closeTools()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&opener){const back=opener;closeTools();back.focus({preventScroll:true})}});
+ // Safari does not focus a button on click, so only a real move of the focus closes the menu.
+ tools.addEventListener('focusout',e=>{if(e.relatedTarget&&!tools.contains(e.relatedTarget)&&e.relatedTarget!==opener)closeTools()});
+ addEventListener('resize',closeTools);
+ for(const g of groups)for(const x of g.items){
+  const b=document.createElement('button');b.type='button';b.className='headingButton';
+  b.setAttribute('aria-expanded','false');b.title='הסתרה וסימנייה';
+  b.append(...x.h.childNodes);x.h.append(b);b.onclick=()=>openTools(x,g)
+ }
+ for(const d of document.querySelectorAll('dialog'))d.addEventListener('toggle',()=>{dismiss();closeTools()});
  reset.onclick=()=>change(items,false);
  for(const g of groups){
   g.toggle.onclick=e=>{e.preventDefault();e.stopPropagation();change(g.items,!g.items.every(x=>hidden.has(x.id)))};
@@ -116,7 +155,7 @@ function setupVisibility(){
    x.a.addEventListener('click',e=>{if(hidden.has(x.id)){e.preventDefault();e.stopImmediatePropagation();change([x],false)}},true);
   }
  }
- document.addEventListener('calendar-applied',render);
+ document.addEventListener('calendar-applied',()=>{closeTools();render()});
  render()
 }
 

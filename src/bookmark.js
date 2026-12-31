@@ -36,7 +36,8 @@ function setupBookmark(menu,items){
  // A saved phrase can now start mid-line or span several shorter lines.
  // Search only within its original block, without counting paired layouts twice.
  function savedLine(block){
-  if(mark.row===-1)return block.textContent.trim()===mark.text?block:null;
+  // The title of a prayer can change with the date.
+  if(mark.row===-1)return block.id===mark.id||block.textContent.trim()===mark.text?block:null;
   if(mark.row<0||typeof mark.text!=='string'||!mark.text.trim())return;
   const rows=[...block.querySelectorAll(selector)];
   if(rows[mark.row]?.textContent.trim()===mark.text)return rows[mark.row];
@@ -88,13 +89,16 @@ function setupBookmark(menu,items){
   }
   status.textContent=temporary?'השינוי יישמר עד לרענון בלבד':''
  }
- function update(next){
+ function store(next){
   mark=next;
   try{
    if(mark)localStorage.setItem(key,JSON.stringify(mark));else localStorage.removeItem(key);
    temporary=false
   }catch{temporary=true}
-  refresh();
+  refresh()
+ }
+ function update(next){
+  store(next);
   (mark?resume:save.hidden?menu.querySelector('input'):save).focus({preventScroll:true})
  }
  save.onclick=()=>{const here=current();if(here)update(here)};
@@ -109,5 +113,12 @@ function setupBookmark(menu,items){
   active()
  };
  new MutationObserver(()=>{if(menu.open){refresh();menu.scrollTop=0}}).observe(menu,{attributes:true,attributeFilter:['open']});
- return refresh
+ // The menu of a heading saves the start of its prayer.
+ return {
+  refresh,store,
+  get mark(){return mark},
+  get temporary(){return temporary},
+  isAt:item=>mark?.id===item.id&&mark.row===-1&&mark.block===blocks(item).indexOf(item.h),
+  start:item=>({id:item.id,block:blocks(item).indexOf(item.h),row:-1,text:item.h.textContent.trim(),portion:null})
+ }
 }

@@ -171,8 +171,8 @@ function paintFace(name){
  let saved;
  try{saved=localStorage.getItem(faceKey)}catch{}
  // An earlier version could follow the design, which had a typeface of its own.
- if(saved==='skin')saved={dawn:'david',olive:'frank'}[document.body.dataset.skin]||'noto';
- paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'hadasim')
+ if(saved==='skin')saved={dawn:'david',olive:'frank'}[document.body.dataset.skin]||'shofar';
+ paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'shofar')
 }
 for(const b of faceButtons)b.onclick=()=>{
  relayout(()=>paintFace(b.dataset.face),()=>document.fonts.ready);
@@ -220,7 +220,7 @@ resetFont.onclick=async()=>{
 // Load the fonts of the text before it is shown, then lay out what is near the screen.
 function textFonts(){
  const face=getComputedStyle(document.body).getPropertyValue('--face').trim();
- return Promise.allSettled([face,'prayer','Frank',...(face==='Hadasim'?['Keter']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
+ return Promise.allSettled([face,'prayer','Frank',...(face==='Hadasim'?['Shofar']:[])].map(f=>document.fonts.load('24px '+f,'אָ'))
   .concat(document.fonts.load('700 24px SiddurHeading','א')))
 }
 // Keep native HTML controls available in file previews that do not run scripts.

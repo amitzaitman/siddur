@@ -18,7 +18,7 @@ ROOM = """() => {
     }
     return {ink: (up + down) / 100, line: parseFloat(s.lineHeight) / parseFloat(s.fontSize)}
 }"""
-FACES = {'hadasim': 'Hadasim', 'keter': 'Keter', 'david': 'TaameyDavid', 'frank': 'TaameyFrank', 'noto': 'prayer', 'shofar': 'Shofar'}
+FACES = {'shofar': 'Shofar', 'david': 'TaameyDavid', 'hadasim': 'Hadasim', 'frank': 'TaameyFrank'}
 # Every point used in the prayers must leave ink. Compare a letter with and without it.
 MARKS = """() => {
     const c = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
@@ -54,13 +54,15 @@ with sync_playwright() as api:
         page.on('pageerror', lambda e: errors.append(str(e)))
         page.route('https://reader.test/', lambda route: route.fulfill(path=reader))
         page.goto('https://reader.test/')
-        ready = "document.fonts.ready.then(()=>document.fonts.check('24px Hadasim','אָ'))"
+        ready = "document.fonts.ready.then(()=>document.fonts.check('24px Shofar','אָ'))"
         assert page.evaluate(ready)
         # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
         page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
         top = "document.getElementById('s5_18').getBoundingClientRect().top"
         page.evaluate("document.getElementById('s5_18').scrollIntoView()")
         y = page.evaluate(top)
+        assert page.locator('button[data-face]').evaluate_all('e=>e.map(b=>b.dataset.face)') == list(FACES)
+        assert page.evaluate('document.body.dataset.face') == 'shofar'
         page.click('.displayBtn')
         less, more = page.locator('#leading button').all()
         assert page.locator('#leading output').inner_text() == '100%'
@@ -94,7 +96,12 @@ with sync_playwright() as api:
             assert page.evaluate(cantillated(MARKS)) == [], ('cantillation', face)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.reload()
-        assert page.evaluate("document.body.dataset.face") == 'shofar'
+        assert page.evaluate("document.body.dataset.face") == 'frank'
+        # A typeface that is no longer offered gives way to the default.
+        for old in ('keter', 'noto'):
+            page.evaluate("f=>localStorage.setItem('siddur-face-v1',f)", old)
+            page.reload()
+            assert page.evaluate("document.body.dataset.face") == 'shofar'
         assert page.evaluate("document.body.style.getPropertyValue('--leading')") == '0.9'
         assert not errors, errors
         print(width, 'typography OK', page.evaluate(ROOM))

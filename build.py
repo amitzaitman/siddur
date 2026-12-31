@@ -208,16 +208,17 @@ def load_sections():
         result.append(section)
     return result
 
-# Keep major transitions and liturgical cues in the reading view. Other
-# section titles remain in the index and appear with the structure layer.
-LANDMARKS = set("""
-    s-5_0 s-4_0 s-3_0 s-2_0 s-1_0
-    s0_0 s1_0 s2_1 s3_0 s4_3
-    s5_0 s5_12 s5_14 s5_18 s5_37 s6_0 s6_5
-    s7_6 s7_16 s8_0 s8_20 kohanim
-    s9_0 s9_11 s10_0 s11_0 s11_26 s12_0
-    s13_0 s13_17 s13_24 s15_0 s16_0 s17_0
-    s18_0 s18_12 s19_0 s19_5 six principles
+# The look of a heading follows its role. A station opens a stage of the service.
+# A part names a step inside a continuous prayer, so it stays small and to the side.
+# Every other heading names a prayer of its own.
+HEADING_STATIONS = set("""
+    s-5_0 s-2_0 s0_0 s3_0 s5_0 s7_0 s7_16 s8_0 s9_0 s12_0 s13_0 s15_0 s18_0 s19_0
+""".split())
+HEADING_PARTS = set("""
+    s1_7 s7_15 s7_22 s7_23 s7_24 s7_26
+    s8_1 s8_7 s8_33 s8_39 s8_41 s8_43 s8_45 s8_48 s8_53 s8_61 s8_63 s8_69 s8_71 s8_73
+    s8_75 s8_77 s8_81 s8_91 s8_115 s8_121
+    s12_17 s13_3 s13_5 s18_1 s18_2
 """.split())
 
 def main():
@@ -230,10 +231,13 @@ def main():
             raise ValueError(key)
         seen.add(key)
         tag = 'h'+str(section.get('level',2))
-        detail = '' if key in LANDMARKS else ' class="subheading"'
-        heading = f'<{tag} id="{escape(key)}"{detail}>{section["title"]}</{tag}>'
+        tier = 'station' if key in HEADING_STATIONS else 'part' if key in HEADING_PARTS else 'own'
+        heading = f'<{tag} id="{escape(key)}" data-tier="{tier}">{section["title"]}</{tag}>'
         html = ''.join(map(render,section.get('intro',[])))+heading+''.join(map(render,analyse(section)))
         content.append(tagged(html,'scope',section.get('when','')))
+    unknown = (HEADING_STATIONS | HEADING_PARTS) - seen
+    if unknown:
+        raise ValueError('unknown heading: '+', '.join(sorted(unknown)))
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,read('style.css'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
                       ('luach','conditions','render','calendar','bookmark','visibility','settings'))

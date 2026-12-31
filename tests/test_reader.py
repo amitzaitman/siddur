@@ -20,6 +20,8 @@ with sync_playwright() as api:
         page.click('header nav button')
         page.evaluate("""document.querySelector('dialog a[href="#s7_16"]').nextElementSibling.click()""")
         page.reload()
+        # Opening the page scrolls to its start, so wait for that before moving to a line.
+        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
         assert page.evaluate("localStorage.getItem('siddur-size')") == ('22' if width == 320 else '25')
         assert page.locator('header a[href="#s7_16"].userHidden').count()
         assert page.evaluate("Array.from(document.querySelectorAll('header section a')).every(a=>document.querySelector(a.hash))")

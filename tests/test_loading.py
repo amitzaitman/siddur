@@ -20,7 +20,7 @@ with sync_playwright() as api:
         page.goto(book)
         page.wait_for_function(SHOWN)
         # The fonts are ready before the text is shown.
-        assert page.evaluate("document.fonts.check('24px Hadasim','אָ')&&document.fonts.check('24px Keter','אָ')")
+        assert page.evaluate("document.fonts.check('24px Shofar','אָ')")
         page.wait_for_function(DONE)
         height = page.evaluate("document.querySelector('main').offsetHeight")
         expected = page.evaluate(TOP, 's8_0') + page.evaluate('scrollY')
@@ -45,7 +45,7 @@ with sync_playwright() as api:
         page.wait_for_function(DONE)
         page.evaluate('scrollBy(0,4000)')
         for change in ('size(1)', 'leading(1)', "document.querySelector('button[data-face=david]').click()",
-                       "document.querySelector('button[data-face=hadasim]').click()", 'leading(-1)', 'size(-1)'):
+                       "document.querySelector('button[data-face=shofar]').click()", 'leading(-1)', 'size(-1)'):
             y = page.evaluate(LINE)
             page.evaluate(change)
             page.wait_for_function(DONE)

@@ -118,7 +118,6 @@ body:not(.quiet) main .name{color:var(--name)}
 body:not(.quiet) main .request{color:var(--request)}
 body:not(.quiet) main .seal-end,body:not(.quiet) main .seal-end em{color:var(--closing)}
 @font-face{font-family:TaameyDavid;src:url(fonts/face2.ttf) format("truetype");font-display:swap}
-@font-face{font-family:Keter;src:url(fonts/KeterYG.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Shofar;src:url(fonts/Shofar.ttf) format("truetype");font-display:swap}
 @font-face{font-family:Hadasim;src:url(fonts/Hadasim.ttf) format("truetype");font-display:swap}
 @font-face{font-family:TaameyFrank;src:url(fonts/face3.ttf) format("truetype");font-display:swap}
@@ -241,15 +240,18 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 .toggles button:only-child{grid-column:1/-1}
 
 /* A heading in the text hides its prayer. */
-.hideHere{font:inherit;color:inherit;letter-spacing:inherit;line-height:inherit;text-align:center;text-wrap:inherit;background:none;border:0;padding:0;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent;position:relative}
-.hideHere:after{content:"";position:absolute;inset:-6px -10px}
-.hideHere:active{color:var(--accent)}
-.hideNotice{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:460px;margin:auto;z-index:20;background:var(--ink);color:var(--paper);border-radius:13px;box-shadow:0 6px 28px #0004;padding:10px 16px 4px;font:16px/1.4 Arial}
-.hideNotice[hidden]{display:none}
-.hideNotice div{display:flex;gap:18px}
-.hideNotice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
-.hideNotice button[hidden]{display:none}
-@media print{.hideNotice{display:none}}
+.headingButton{font:inherit;color:inherit;letter-spacing:inherit;line-height:inherit;text-align:center;text-wrap:inherit;background:none;border:0;padding:0;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent;position:relative}
+.headingButton:after{content:"";position:absolute;inset:-6px -10px}
+.headingButton:active{color:var(--accent)}
+.headingMenu{position:absolute;z-index:3;display:flex;flex-direction:column;min-width:190px;max-width:calc(100% - 24px);padding:5px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:13px;box-shadow:0 6px 28px #0004}
+.headingMenu button{font:16px/1.3 Arial;color:inherit;text-align:start;background:none;border:0;border-radius:9px;min-height:44px;padding:8px 14px;cursor:pointer}
+.headingMenu button:is(:hover,:focus-visible){background:var(--hint)}
+.notice{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:460px;margin:auto;z-index:20;background:var(--ink);color:var(--paper);border-radius:13px;box-shadow:0 6px 28px #0004;padding:10px 16px 4px;font:16px/1.4 Arial}
+.notice[hidden]{display:none}
+.notice div{display:flex;gap:18px}
+.notice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
+.notice button[hidden]{display:none}
+@media print{.headingMenu,.notice{display:none}}
 @media(prefers-reduced-motion:reduce){body>header:before,body>header section{transition:none!important}}
 
 /* Phone reader, including touch phones turned sideways. */
@@ -357,10 +359,11 @@ main hr{margin:.2em 0}
 body main h2[id]{margin:.95em auto .25em;line-height:1.3}
 body main #todayBox+h2[id]{margin-top:.2em}
 main h3:not(.verse){margin:.8em auto .25em}
-/* Keep a scroll target for links and bookmarks. Keyboard focus reveals the title. */
-body:is(:not(.show-structure),.classic) main>.subheading[id]:not(:focus-within){
- height:1px;overflow:hidden;clip-path:inset(50%);margin:.55em auto 0
-}
+/* The role of a heading sets its size, place and strength. The roles are listed in build.py. */
+body[data-skin] main>[data-tier=station][id]{font-size:clamp(25px,1.2em,36px);margin:1.5em auto .45em;color:var(--ink)}
+body[data-skin] main>[data-tier=own][id]{display:block;font-size:clamp(18px,.8em,25px);margin:1.05em auto .25em;color:var(--accent)}
+body[data-skin] main>[data-tier=part][id]{display:block;font-size:clamp(13px,.56em,17px);line-height:1.3;margin:.55em 0 0;text-align:start;font-weight:400;color:var(--caption);opacity:.92}
+body[data-skin] main>:is([data-tier=own],[data-tier=part])[id]:is(:before,:after){display:none}
 body main small,body main small:lang(he){margin-block:.35em;line-height:1.42}
 main aside{margin:.3em 0 .5em}
 main details.explain{margin:3px 0}
@@ -370,20 +373,18 @@ body.show-structure:not(.classic) main .l.part-start{margin-top:.5em}
 /* Prayer typefaces. Size and line spacing are matched so that every face takes about the same room
    and, at the tightest setting, its points clear the line above. */
 body[data-face=hadasim],.faces [data-face=hadasim]{--face:Hadasim;--scale:1.05;--line-base:1.28}
-body[data-face=keter],.faces [data-face=keter]{--face:Keter;--scale:1.12;--line-base:1.3}
 body[data-face=david],.faces [data-face=david]{--face:TaameyDavid;--scale:1.1;--line-base:1.3}
 body[data-face=frank],.faces [data-face=frank]{--face:TaameyFrank;--scale:1.12;--line-base:1.3}
-body[data-face=noto],.faces [data-face=noto]{--face:prayer;--scale:1.08;--line-base:1.3}
 body[data-face=shofar],.faces [data-face=shofar]{--face:Shofar;--scale:1.12;--line-base:1.44}
 body[data-face][data-skin] main{font-size:calc(var(--size) * var(--scale));font-weight:400}
 /* At 90% spacing WebKit measures pointed Hadasim at 1.19em on phones. */
 @media (max-width:600px), (pointer:coarse) and (max-width:939px) and (max-height:500px){
  body[data-face=hadasim] main,body[data-face=hadasim] main .prayerBody{line-height:max(1.2,calc(var(--line-base) * var(--leading)))}
 }
-/* Torah passages with cantillation. Hadasim has no accents, so there they appear in Keter.
+/* Torah passages with cantillation. Hadasim has no accents, so there they appear in Shofar.
    Accents stand above and below the points, so these lines are a little higher. */
 main .l.taam,#weekly .l{line-height:max(1.29,calc(max(var(--line-base),1.42) * var(--leading)))}
-body[data-face=hadasim] :is(main .l.taam,#weekly .l){font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",Keter,prayer,serif;font-size:1.067em}
+:is(body[data-face=hadasim],body:has([name=typeface][value=hadasim]:checked)) :is(main .l.taam,#weekly .l){--line-base:1.44;font-family:PersonalSiddur,LocalKoren,"Koren Siddur MF","Koren Siddur","Koren MF",Shofar,prayer,serif;font-size:1.067em}
 .faces button:before{display:none}
 .faces button{font:21px/1.5 var(--face),serif;padding:2px 6px}
 .typeLine+.typeLine{margin-top:8px}
@@ -421,6 +422,7 @@ header nav>a.basic,#basicDisplay summary{
 .basicPanel fieldset div{display:flex;gap:6px;flex-wrap:wrap}
 .basicPanel label{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer}
 .basicPanel fieldset label{flex:1;justify-content:center;min-width:60px;border:1px solid var(--line);border-radius:10px}
+.basicPanel fieldset label:has([name=typeface]){min-width:40%}
 .basicPanel label:has(:checked){color:var(--markText)}
 .basicPanel fieldset label:has(:checked){background:var(--mark);border-color:var(--rule)}
 .basicPanel input{margin:0;width:16px;height:16px}
@@ -428,8 +430,9 @@ header nav>a.basic,#basicDisplay summary{
 header:has([name=textSize][value=small]:checked)~main{--size:18px}
 header:has([name=textSize][value=large]:checked)~main{--size:29px}
 header:has([name=textSize][value=larger]:checked)~main{--size:35px}
-header:has([name=typeface][value=keter]:checked)~main{--face:Keter;--scale:1.12;--line-base:1.3}
-header:has([name=typeface][value=shofar]:checked)~main{--face:Shofar;--scale:1.12;--line-base:1.44}
+header:has([name=typeface][value=david]:checked)~main{--face:TaameyDavid;--scale:1.1;--line-base:1.3}
+header:has([name=typeface][value=hadasim]:checked)~main{--face:Hadasim;--scale:1.05;--line-base:1.28}
+header:has([name=typeface][value=frank]:checked)~main{--face:TaameyFrank;--scale:1.12;--line-base:1.3}
 header:has(#basicSpace:checked)~main{--leading:1.3}
 
 /* Personal reading bookmark in the order dialog. */
