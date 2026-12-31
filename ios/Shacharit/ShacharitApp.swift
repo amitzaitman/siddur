@@ -7,14 +7,14 @@ struct ShacharitApp: App {
         WindowGroup {
             ReaderView()
                 .environment(\.layoutDirection, .rightToLeft)
-                .preferredColorScheme(.dark) // Light status icons over the dark header.
         }
     }
 }
 
 private struct ReaderView: View {
-    @State private var bar = Color(red: 28/255, green: 51/255, blue: 80/255)
+    @State private var bar = Color(red: 1, green: 253/255, blue: 248/255)
     @State private var paper = Color(red: 1, green: 253/255, blue: 248/255)
+    @State private var dark = false
     @State private var license: License?
     @State private var failed = false
 
@@ -34,9 +34,10 @@ private struct ReaderView: View {
                 .padding()
                 .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 16))
             } else {
-                PrayerReader(bar: $bar, paper: $paper, license: $license, failed: $failed)
+                PrayerReader(bar: $bar, paper: $paper, dark: $dark, license: $license, failed: $failed)
             }
         }
+        .preferredColorScheme(dark ? .dark : .light) // Status icons that stand out from the header.
         .sheet(item: $license) { item in
             NavigationStack {
                 ScrollView {
@@ -62,6 +63,7 @@ private struct License: Identifiable {
 private struct PrayerReader: UIViewRepresentable {
     @Binding var bar: Color
     @Binding var paper: Color
+    @Binding var dark: Bool
     @Binding var license: License?
     @Binding var failed: Bool
 
@@ -133,6 +135,8 @@ private struct PrayerReader: UIViewRepresentable {
             guard colors.count == 2 else { return }
             reader.bar = colors[0]
             reader.paper = colors[1]
+            // The red channel is enough to tell the light header from the night one.
+            reader.dark = (UInt32(values[0].dropFirst(), radix: 16) ?? 0) >> 16 < 128
         }
 
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,

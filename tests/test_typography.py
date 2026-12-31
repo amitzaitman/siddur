@@ -77,7 +77,7 @@ with sync_playwright() as api:
         # At the tightest setting the points clear the line above in every face.
         for face in FACES:
             page.click(f'button[data-face={face}]')
-            for skin in ('dawn', 'olive', 'night', 'original'):
+            for skin in ('light', 'night'):
                 page.evaluate('s=>changeLook(s)', skin)
                 assert page.evaluate("getComputedStyle(document.querySelector('main')).getPropertyValue('--face')").strip() == FACES[face]
                 room = page.evaluate(ROOM)

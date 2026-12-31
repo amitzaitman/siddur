@@ -144,12 +144,13 @@ strip.addEventListener('wheel',e=>{
  if(Math.abs(e.deltaY)<=Math.abs(e.deltaX)||e.ctrlKey)return;
  e.preventDefault();strip.scrollLeft-=e.deltaY
 },{passive:false});
-const stylesList=['dawn','olive','night','original'];
+const stylesList=['light','night'];
 function paintLook(key){
  document.body.dataset.skin=key;
  document.querySelectorAll('.looks button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skin===key)))
 }
-let initial='dawn';
+// Designs of earlier versions give way to the light one.
+let initial='light';
 try{let saved=localStorage.getItem('siddur-layout');if(stylesList.includes(saved))initial=saved}catch{}
 paintLook(initial);
 async function changeLook(key){
@@ -170,8 +171,6 @@ function paintFace(name){
 {
  let saved;
  try{saved=localStorage.getItem(faceKey)}catch{}
- // An earlier version could follow the design, which had a typeface of its own.
- if(saved==='skin')saved={dawn:'david',olive:'frank'}[document.body.dataset.skin]||'shofar';
  paintFace(faceButtons.some(b=>b.dataset.face===saved)?saved:'shofar')
 }
 for(const b of faceButtons)b.onclick=()=>{

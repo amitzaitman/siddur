@@ -36,13 +36,19 @@ with sync_playwright() as api:
             .every(h=>h.matches('.omitted')||h.offsetHeight>10)""")
         assert page.evaluate("""()=>[...document.querySelectorAll('header section a')]
             .every(a=>a.hash==='#todayBox'||document.querySelector(a.hash).dataset.tier!=='part')""")
-        for skin in ('dawn', 'olive', 'night', 'original'):
+        for skin in ('light', 'night'):
             page.evaluate('s=>changeLook(s)', skin)
             sizes = page.evaluate("""()=>['s8_0','s0_1','s8_39'].map(id=>parseFloat(getComputedStyle(document.getElementById(id)).fontSize))""")
             assert sizes[0] > sizes[1] > sizes[2] >= 13, (skin, sizes)
             # The faint headings keep a readable contrast against the page.
             assert page.evaluate(CONTRAST) >= 4.5, (skin, page.evaluate(CONTRAST))
-        page.evaluate("changeLook('dawn')")
+        # Two designs are offered, and a choice from an earlier version gives way to the light one.
+        assert page.locator('.looks button').evaluate_all('e=>e.map(b=>b.dataset.skin)') == ['light', 'night']
+        for old in ('dawn', 'olive', 'original'):
+            page.evaluate("k=>localStorage.setItem('siddur-layout',k)", old)
+            page.reload()
+            assert page.locator('body').get_attribute('data-skin') == 'light'
+        page.wait_for_function("!document.documentElement.classList.contains('loading')&&!waiting.length")
         detail = page.locator('#s7_22')
         detail.evaluate('e=>e.scrollIntoView()')
         assert 90 <= page.evaluate(top, 's7_22') <= 131

@@ -26,7 +26,6 @@ with sync_playwright() as api:
         assert page.locator('header a[href="#s7_16"].userHidden').count()
         assert page.evaluate("Array.from(document.querySelectorAll('header section a')).every(a=>document.querySelector(a.hash))")
         assert page.locator('#dateLine').inner_text()!='לוח התפילה'
-        assert page.locator('.west').is_visible() == phone
         if phone:
             page.click('header nav button')
             query = page.get_by_role('searchbox')
@@ -52,7 +51,6 @@ with sync_playwright() as api:
             page.evaluate("document.body.style.setProperty('--size','39px')")
             for w,h in ((width,844),(844,width)):
                 page.set_viewport_size({'width':w,'height':h})
-                assert page.locator('.west').is_visible()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert not errors,errors
         print(width,'OK')

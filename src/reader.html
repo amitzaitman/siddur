@@ -1,8 +1,8 @@
 <!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>שחרית · נוסח ספרד</title>
 <style>{{STYLE}}</style>
 <script>/* The text waits for its fonts, so it is laid out once. The timer is a safeguard. */document.documentElement.classList.add('loading');setTimeout(()=>document.documentElement.classList.remove('loading'),4000)</script>
-<body data-skin="dawn" data-face="shofar">
-<header><nav aria-label="כלי הסידור"><a class="basic" href="#order">סדר</a><button aria-haspopup="dialog" aria-controls="order" onclick="document.querySelector('dialog').showModal()"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 5H18M2 10H18M7 15H18"/></svg> סדר</button><button class="brand" aria-label="שחרית · בחירת עיצוב" onclick="openDisplay()"><svg width="32" height="28" viewBox="0 0 36 30" fill="none" stroke="#efca8e" stroke-linecap="round" stroke-width="1.45"><path d="M2 21h32M8 25h20M14 29h8M9 21a9 9 0 0 1 18 0M18 2v6M9 5l3 5M2 12l5 3M27 5l-3 5M34 12l-5 3"/></svg><b>שחרית</b> <span>נוסח ספרד</span></button><button class="displayBtn" aria-haspopup="dialog" aria-controls="options" onclick="openDisplay()"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h3m5 0h8M2 14h8m5 0h3"/><circle cx="7.5" cy="6" r="2.4"/><circle cx="12.5" cy="14" r="2.4"/></svg>תצוגה</button>
+<body data-skin="light" data-face="shofar">
+<header><nav aria-label="כלי הסידור"><a class="basic" href="#order">סדר</a><button aria-haspopup="dialog" aria-controls="order" onclick="document.querySelector('dialog').showModal()"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 5H18M2 10H18M7 15H18"/></svg> סדר</button><button class="brand" aria-label="שחרית · בחירת עיצוב" onclick="openDisplay()"><svg width="32" height="28" viewBox="0 0 36 30" fill="none" stroke-linecap="round" stroke-width="1.45"><path d="M2 21h32M8 25h20M14 29h8M9 21a9 9 0 0 1 18 0M18 2v6M9 5l3 5M2 12l5 3M27 5l-3 5M34 12l-5 3"/></svg><b>שחרית</b> <span>נוסח ספרד</span></button><button class="displayBtn" aria-haspopup="dialog" aria-controls="options" onclick="openDisplay()"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h3m5 0h8M2 14h8m5 0h3"/><circle cx="7.5" cy="6" r="2.4"/><circle cx="12.5" cy="14" r="2.4"/></svg>תצוגה</button>
 <details id="basicDisplay" class="basic">
  <summary>
   <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M2 6h3m5 0h8M2 14h8m5 0h3"/><circle cx="7.5" cy="6" r="2.4"/><circle cx="12.5" cy="14" r="2.4"/></svg>
@@ -39,30 +39,7 @@
 <output id="fontState" aria-live="polite"></output>
 <small>אפשר לבחור קובץ גופן מהמכשיר. הקובץ נשמר בדפדפן הזה בלבד.</small>
 <input id="fontFile" aria-label="בחירת גופן" type="file" accept=".woff2,.woff,.ttf,.otf">
-<button id="fontReset" hidden>חזרה לגופן ברירת המחדל</button></details></div><div role="group" class="reader" aria-labelledby="structureLabel"><div class="groupLabel" id="structureLabel">פריסה ומבנה</div><div class="toggles"><button id="depth" aria-pressed="true" onclick="switchDepth()">עומק</button><button data-layer="structure" aria-pressed="false">מבנה</button><button data-layer="parallels" aria-pressed="false">תקבולות</button><button data-layer="leads" aria-pressed="false">מילה מנחה</button></div></div><div role="group" class="reader" id="shown" aria-labelledby="shownLabel"><div class="groupLabel" id="shownLabel">מה מוצג</div><div class="toggles"><button id="mode" aria-pressed="true" onclick="toggleNotes()">עיון</button></div></div><div class="groupLabel">ערכת עיצוב</div><div class="looks"><button data-skin="dawn" onclick="changeLook(this.dataset.skin)"><b>שחר</b><span>אוֹר חָדָשׁ</span></button><button data-skin="olive" onclick="changeLook(this.dataset.skin)"><b>זית</b><span>אוֹר חָדָשׁ</span></button><button data-skin="night" onclick="changeLook(this.dataset.skin)"><b>לילה</b><span>אוֹר חָדָשׁ</span></button><button data-skin="original" onclick="changeLook(this.dataset.skin)"><b>מקורי</b><span>אוֹר חָדָשׁ</span></button></div></dialog><main><div id="todayBox">
-<!-- The two edges scale independently, leaving space for the calendar. -->
-<svg class="hills west" viewBox="0 0 210 120" aria-hidden="true" focusable="false">
- <g fill="var(--sunrise)">
-  <circle cx="56" cy="62" r="45" opacity=".12"/>
-  <circle cx="56" cy="62" r="34" opacity=".22"/>
-  <circle cx="56" cy="62" r="23"/>
- </g>
- <path opacity=".20" d="M0 55Q18 51 43 65T97 69T151 82L210 120H0Z"/>
- <path opacity=".36" d="M0 86Q25 82 60 70T127 76T177 98L210 120H0Z"/>
- <path opacity=".48" d="M0 72Q28 74 66 88T134 98L210 120H0Z"/>
- <path opacity=".7" d="M0 103Q28 86 73 94T137 111L210 120H0Z"/>
- <path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M93 34q4-1 7 3 1-5 6-6M112 24q3 0 5 2 1-3 4-4M113 43q3-1 5 2 1-3 5-5"/>
-</svg>
-<svg class="hills east" viewBox="0 0 210 120" aria-hidden="true" focusable="false">
- <path opacity=".18" d="M0 120Q59 89 84 74T148 65T210 44V120Z"/>
- <path opacity=".32" d="M0 120Q58 102 93 85T166 71T210 62V120Z"/>
- <path opacity=".5" d="M0 120Q48 101 99 96T166 81T210 74V120Z"/>
- <g opacity=".85">
-  <path d="M170 99v-9q-8-2 1-55 9 53 1 55v9ZM183 94v-9q-7-2 1-40 8 38 1 40v9ZM147 106v-8q-6-2 1-35 7 33 1 35v8Z"/>
-  <path d="M0 120Q105 113 154 96T210 87V120Z"/>
- </g>
-</svg>
-
+<button id="fontReset" hidden>חזרה לגופן ברירת המחדל</button></details></div><div role="group" class="reader" aria-labelledby="structureLabel"><div class="groupLabel" id="structureLabel">פריסה ומבנה</div><div class="toggles"><button id="depth" aria-pressed="true" onclick="switchDepth()">עומק</button><button data-layer="structure" aria-pressed="false">מבנה</button><button data-layer="parallels" aria-pressed="false">תקבולות</button><button data-layer="leads" aria-pressed="false">מילה מנחה</button></div></div><div role="group" class="reader" id="shown" aria-labelledby="shownLabel"><div class="groupLabel" id="shownLabel">מה מוצג</div><div class="toggles"><button id="mode" aria-pressed="true" onclick="toggleNotes()">עיון</button></div></div><div class="groupLabel">ערכת עיצוב</div><div class="looks"><button data-skin="light" onclick="changeLook(this.dataset.skin)"><b>בהיר</b><span>אוֹר חָדָשׁ</span></button><button data-skin="night" onclick="changeLook(this.dataset.skin)"><b>לילה</b><span>אוֹר חָדָשׁ</span></button></div></dialog><main><div id="todayBox">
 <div class="basic">בתצוגה מקדימה מוצג הסידור המלא ללא התאמה לתאריך.</div>
 <details id="dayPanel"><summary id="dateLine">לוח התפילה</summary>
 <label>תאריך התפילה <input id="morningDate" type="date" min="2024-01-01" max="2050-12-31"></label>

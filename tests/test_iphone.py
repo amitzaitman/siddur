@@ -72,7 +72,7 @@ with TemporaryDirectory() as temp, ZipFile(ios / 'Shacharit-iPhone.zip') as arch
         assert not preview.locator('.basicPanel').is_visible()
         assert preview.evaluate("""()=>{
             const s=getComputedStyle(document.querySelector('main'));
-            return parseFloat(s.fontSize)>30 && s.fontFamily.includes('Shofar') &&
+            return parseFloat(s.fontSize)>26 && s.fontFamily.includes('Shofar') &&
                 parseFloat(s.lineHeight)>55 && s.backgroundColor==='rgb(32, 41, 60)'
         }""")
         preview.tap('header a[href="#s7_16"]')

@@ -130,7 +130,7 @@ function setupVisibility(){
   // Keep the menu next to its heading in the reading order.
   x.h.after(tools);
   const r=opener.getBoundingClientRect(),w=tools.offsetWidth,h=tools.offsetHeight,wide=document.documentElement.clientWidth;
-  const left=Math.max(12,Math.min(wide-w-12,x.h.dataset.tier==='part'?r.right-w:r.left+(r.width-w)/2));
+  const left=Math.max(12,Math.min(wide-w-12,r.right-w));
   const top=r.bottom+6+h>innerHeight-12&&r.top-h-6>110?r.top-h-6:r.bottom+6;
   const base=tools.offsetParent.getBoundingClientRect();
   tools.style.left=left-base.left+'px';tools.style.top=top-base.top+'px';
