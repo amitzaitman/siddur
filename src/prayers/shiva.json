@@ -1,0 +1,232 @@
+{
+  "id": "shiva",
+  "title": "שיר המעלות",
+  "leadWords": [
+    {
+      "root": "ש־ו־ב",
+      "forms": [
+        "בשוב",
+        "שיבת",
+        "שובה",
+        "שביתנו"
+      ]
+    },
+    {
+      "root": "ר־נ־ן",
+      "forms": [
+        "רנה",
+        "ברנה"
+      ]
+    }
+  ],
+  "intro": [
+    {
+      "type": "note",
+      "text": "ביום שאין אומרים בו תחנון:",
+      "when": "fullSiddur"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "הדמעה והרינה נפגשות פעמיים. פעם בזורעים ובקוצרים, ופעם באדם ההולך ושב."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁיר הַמַּעֲלוֹת",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "בְּשׁוּב <span class=\"name\">יְהֹוָה</span> אֶת־שִׁיבַת צִיּוֹן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הָיִֽינוּ כְּחֹלְ֒מִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָז יִמָּלֵא שְׂחוֹק פִּֽינוּ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּלְשׁוֹנֵֽנוּ רִנָּה,",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "אָז יֹאמְ֒רוּ בַגּוֹיִם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הִגְדִּיל <span class=\"name\">יְהֹוָה</span> לַעֲשׂוֹת עִם־אֵֽלֶּה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִגְדִּיל <span class=\"name\">יְהֹוָה</span> לַעֲשׂוֹת עִמָּֽנוּ,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "הָיִֽינוּ שְׂמֵחִים:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> אֶת־שְׁבִיתֵֽנוּ",
+      "indent": 0,
+      "part": "request"
+    },
+    {
+      "type": "line",
+      "text": "כַּאֲפִיקִים בַּנֶּֽגֶב:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַזֹּרְ֒עִים בְּדִמְעָה,",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "בְּרִנָּה יִקְצֹֽרוּ:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָלוֹךְ יֵלֵךְ וּבָכֹה,",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "נֹשֵׂא מֶֽשֶׁךְ־הַזָּֽרַע,",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "בֹּא־יָבֹא בְרִנָּה,",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "נֹשֵׂא אֲלֻמֹּתָיו:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁיר הַמַּעֲלוֹת בְּשׁוּב <span class=\"name\">יְהֹוָה</span> אֶת־שִׁיבַת צִיּוֹן הָיִֽינוּ כְּחֹלְ֒מִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אָז יִמָּלֵא שְׂחוֹק פִּֽינוּ וּלְשׁוֹנֵֽנוּ רִנָּה,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אָז יֹאמְ֒רוּ בַגּוֹיִם הִגְדִּיל <span class=\"name\">יְהֹוָה</span> לַעֲשׂוֹת עִם־אֵֽלֶּה:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִגְדִּיל <span class=\"name\">יְהֹוָה</span> לַעֲשׂוֹת עִמָּֽנוּ, הָיִֽינוּ שְׂמֵחִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">שׁוּבָה</span> <span class=\"name\">יְהֹוָה</span> אֶת־שְׁבִיתֵֽנוּ כַּאֲפִיקִים בַּנֶּֽגֶב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַזֹּרְ֒עִים בְּדִמְעָה, בְּרִנָּה יִקְצֹֽרוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָלוֹךְ יֵלֵךְ וּבָכֹה, נֹשֵׂא מֶֽשֶׁךְ־הַזָּֽרַע, בֹּא־יָבֹא בְרִנָּה,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "נֹשֵׂא אֲלֻמֹּתָיו:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "zimun",
+  "title": "זימון",
+  "leadWords": [
+    {
+      "root": "ב־ר־ך",
+      "forms": [
+        "נברך",
+        "מברך",
+        "ברוך",
+        "וברוך"
+      ]
+    },
+    {
+      "root": "א־כ־ל",
+      "forms": [
+        "שאכלנו"
+      ]
+    }
+  ],
+  "intro": [
+    {
+      "type": "explain",
+      "summary": "מים אחרונים חובה קודם ברכת המזון, ולא…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "מים אחרונים חובה קודם ברכת המזון, ולא להפסיק בין נטילה לברכת המזון אף בדברי תורה. וישים מגבעתו על ראשו כשמברך ברכת המזון משום הכון לקראת אלהיך ישראל. כשנוטל כוס לברך ברהמ\"ז נוהגין לומר וקודם שיברך יאמר:"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "הזימון בנוי כקריאה ומענה. המזמן פותח ב״נברך״, והמסובים עונים ״מבורך״ ו״ברוך״."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִנְנִי מוּכָן וּמְזֻמָּן",
+      "indent": 0,
+      "part": "opening"
+    },
+    {
+      "type": "line",
+      "text": "לְקַיֵּם מִצְוַת עֲשֵׂה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "שֶׁל בִּרְכַּת הַמָּזוֹן",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "שֶׁנֶּאֱמַר,",
+      "indent": 0,
+      "part": "reason"
+    },
+    {
+      "type": "line",
+      "text": "וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "אֶת <span class=\"name\">יְהֹוָה</span> אֱלֹהֶיךָ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עַל הָאָרֶץ הַטּוֹבָה, אֲשֶׁר נָתַן לָךְ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִנְנִי מוּכָן וּמְזֻמָּן לְקַיֵּם מִצְוַת עֲשֵׂה שֶׁל בִּרְכַּת הַמָּזוֹן שֶׁנֶּאֱמַר,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ אֶת <span class=\"name\">יְהֹוָה</span> אֱלֹהֶיךָ,",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עַל הָאָרֶץ הַטּוֹבָה, אֲשֶׁר נָתַן לָךְ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "שלושה שאכלו יחד מזמנים. המזמן אומר:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "רַבּוֹתַי נְבָרֵךְ:",
+      "indent": 0,
+      "part": "opening"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "המסובים עונים:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "וחוזר המזמן:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְהִי שֵׁם <span class=\"name\">יְהֹוָה</span> מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בִּרְשׁוּת מָרָנָן וְרַבָּנָן וְרַבּוֹתַי",
+      "indent": 0,
+      "part": "opening"
+    },
+    {
+      "type": "line",
+      "text": "נְבָרֵךְ (בעשרה אֱלֺהֵֽינוּ)",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בִּרְשׁוּת מָרָנָן וְרַבָּנָן וְרַבּוֹתַי נְבָרֵךְ (בעשרה אֱלֺהֵֽינוּ) שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "המסובים עונים:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ (בעשרה אֱלֺהֵֽינוּ)",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּבְטוּבוֹ חָיִֽינוּ:",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ (בעשרה אֱלֺהֵֽינוּ) שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "וחוזר המזמן:"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ (בעשרה אֱלֺהֵֽינוּ)",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּבְטוּבוֹ חָיִֽינוּ:",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ (בעשרה אֱלֺהֵֽינוּ) שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "note",
+      "text": "מי שלא אכל עונה:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ הוּא וּבָרוּךְ שְׁמוֹ:",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    }
+  ]
+}

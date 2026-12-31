@@ -42,6 +42,107 @@
       "parallel": "next"
     },
     {
+      "type": "line",
+      "text": "<span data-when=\"fullSiddur\">במוצאי שבת ויום טוב: </span>אַתָּה חוֹנַנְתָּֽנוּ לְמַדַּע תּוֹרָתֶֽךָ.",
+      "indent": 0,
+      "part": "praise",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "וַתְּ֒לַמְּ֒דֵֽנוּ לַעֲשׂוֹת חֻקֵּי רְצוֹנֶֽךָ.",
+      "indent": 0,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "וַתַּבְדֵּל <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין קֹֽדֶשׁ לְחֹל",
+      "indent": 1,
+      "parallel": "first",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין אוֹר לְחֽשֶׁךְ",
+      "indent": 1,
+      "parallel": "next",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין יִשְׂרָאֵל לָעַמִּים",
+      "indent": 1,
+      "parallel": "next",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין יוֹם הַשְּׁ֒בִיעִי",
+      "indent": 1,
+      "parallel": "next",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "לְשֵֽׁשֶׁת יְמֵי הַמַּעֲשֶׂה.",
+      "indent": 2,
+      "parallel": "inside",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "אָבִֽינוּ מַלְכֵּֽנוּ",
+      "indent": 0,
+      "part": "request",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "הָחֵל עָלֵֽינוּ הַיָּמִים הַבָּאִים לִקְרָאתֵֽנוּ לְשָׁלוֹם",
+      "indent": 0,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "חֲשׂוּכִים מִכָּל חֵטְא",
+      "indent": 1,
+      "parallel": "first",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "וּמְנֻקִּים מִכָּל עָוֹן",
+      "indent": 1,
+      "parallel": "next",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "וּמְדֻבָּקִים בְּיִרְאָתֶֽךָ:",
+      "indent": 1,
+      "parallel": "next",
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
       "type": "markup",
       "html": "<hr>"
     },
@@ -49,7 +150,15 @@
       "type": "line",
       "text": "<span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ",
       "indent": 0,
-      "part": "request"
+      "part": "request",
+      "service": "shacharit mincha"
+    },
+    {
+      "type": "line",
+      "text": "<span data-when=\"motzaei\">וְ</span><span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ",
+      "indent": 0,
+      "part": "request",
+      "service": "maariv"
     },
     {
       "type": "line",
@@ -94,12 +203,40 @@
       "indent": 0
     },
     {
+      "type": "line",
+      "text": "<span data-when=\"fullSiddur\">במוצאי שבת ויום טוב: </span>אַתָּה חוֹנַנְתָּֽנוּ לְמַדַּע תּוֹרָתֶֽךָ. וַתְּ֒לַמְּ֒דֵֽנוּ לַעֲשׂוֹת חֻקֵּי רְצוֹנֶֽךָ.",
+      "indent": 0,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "וַתַּבְדֵּל <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ בֵּין קֹֽדֶשׁ לְחֹל בֵּין אוֹר לְחֽשֶׁךְ בֵּין יִשְׂרָאֵל לָעַמִּים בֵּין יוֹם הַשְּׁ֒בִיעִי לְשֵֽׁשֶׁת יְמֵי הַמַּעֲשֶׂה.",
+      "indent": 1,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
+      "type": "line",
+      "text": "אָבִֽינוּ מַלְכֵּֽנוּ הָחֵל עָלֵֽינוּ הַיָּמִים הַבָּאִים לִקְרָאתֵֽנוּ לְשָׁלוֹם חֲשׂוּכִים מִכָּל חֵטְא וּמְנֻקִּים מִכָּל עָוֹן וּמְדֻבָּקִים בְּיִרְאָתֶֽךָ:",
+      "indent": 1,
+      "service": "maariv",
+      "when": "motzaei"
+    },
+    {
       "type": "paragraph"
     },
     {
       "type": "line",
       "text": "<span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ חָכְמָה בִּינָה וָדָּעַת:",
-      "indent": 0
+      "indent": 0,
+      "service": "shacharit mincha"
+    },
+    {
+      "type": "line",
+      "text": "<span data-when=\"motzaei\">וְ</span><span class=\"request\">חָנֵּֽנוּ</span> מֵאִתְּ֒ךָ חָכְמָה בִּינָה וָדָּעַת:",
+      "indent": 0,
+      "service": "maariv"
     },
     {
       "type": "paragraph"

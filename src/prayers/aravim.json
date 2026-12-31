@@ -1,0 +1,211 @@
+{
+  "id": "aravim",
+  "title": "המעריב ערבים",
+  "leadWords": [
+    {
+      "root": "ע־ר־ב",
+      "forms": [
+        "מעריב",
+        "ערבים",
+        "המעריב"
+      ]
+    },
+    {
+      "root": "יום",
+      "forms": [
+        "יום"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "פעלים בהווה, ״פותח״, ״משנה״, ״מחליף״ ו״גולל״. חילופי היום והלילה מתוארים כמעשה מתמשך."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0,
+      "part": "opening"
+    },
+    {
+      "type": "line",
+      "text": "מֶֽלֶךְ הָעוֹלָם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּבִתְבוּנָה מְשַׁנֶּה עִתִּים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמַחֲלִיף אֶת הַזְּ֒מַנִּים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמְסַדֵּר אֶת הַכּוֹכָבִים",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "בְּמִשְׁמְ֒רוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ.",
+      "indent": 2,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בּוֹרֵא יוֹם וָלָֽיְלָה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "גּוֹלֵל אוֹר מִפְּ֒נֵי חֽשֶׁךְ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְחֽשֶׁךְ מִפְּ֒נֵי אוֹר",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמַעֲבִיר יוֹם",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּמֵבִיא לָֽיְלָה",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> צְבָאוֹת שְׁמוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵל חַי וְקַיָּם",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּעֲרִיב עֲרָבִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה עִתִּים וּמַחֲלִיף אֶת הַזְּ֒מַנִּים וּמְסַדֵּר אֶת הַכּוֹכָבִים בְּמִשְׁמְ֒רוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בּוֹרֵא יוֹם וָלָֽיְלָה גּוֹלֵל אוֹר מִפְּ֒נֵי חֽשֶׁךְ וְחֽשֶׁךְ מִפְּ֒נֵי אוֹר וּמַעֲבִיר יוֹם וּמֵבִיא לָֽיְלָה וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה <span class=\"name\">יְהֹוָה</span> צְבָאוֹת שְׁמוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֵל חַי וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּעֲרִיב עֲרָבִים:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

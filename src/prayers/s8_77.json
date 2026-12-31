@@ -83,6 +83,130 @@
     },
     {
       "type": "line",
+      "text": "<span data-when=\"fullSiddur\">בתענית ציבור: </span>עֲנֵֽנוּ <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "part": "request",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ.",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ.",
+      "indent": 1,
+      "part": "reason",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ",
+      "indent": 0,
+      "part": "request",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "וְאַל תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "יְהִי נָא חַסְדְּ֒ךָ לְנַחֲמֵֽנוּ",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ.",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "paragraph",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כַּדָּבָר שֶׁנֶּאֱמַר",
+      "indent": 0,
+      "part": "reason",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה.",
+      "indent": 1,
+      "parallel": "first",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "עוֹד הֵם מְדַבְּ֒רִים וַאֲנִי אֶשְׁמָע.",
+      "indent": 1,
+      "parallel": "next",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה <span class=\"name\">יְהֹוָה</span> הָעוֹנֶה בְּעֵת צָרָה.",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה:",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
       "text": "כִּי אַתָּה שׁוֹמֵֽעַ תְּפִלַּת כָּל פֶּה",
       "indent": 1,
       "part": "reason"
@@ -136,7 +260,66 @@
     {
       "type": "line",
       "text": "<span class=\"request\">חָנֵּֽנוּ</span> וַעֲנֵֽנוּ וּשְׁמַע תְּפִלָתֵֽנוּ* כִּי אַתָּה שׁוֹמֵֽעַ תְּפִלַּת כָּל פֶּה עַמְּ֒ךָ יִשְׂרָאֵל בְּרַחֲמִים:",
-      "indent": 1
+      "indent": 1,
+      "service": "shacharit maariv"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">חָנֵּֽנוּ</span> וַעֲנֵֽנוּ וּשְׁמַע תְּפִלָתֵֽנוּ*",
+      "indent": 1,
+      "service": "mincha"
+    },
+    {
+      "type": "line",
+      "text": "<span data-when=\"fullSiddur\">בתענית ציבור: </span>עֲנֵֽנוּ <span class=\"name\">יְהֹוָה</span> עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ.",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ וְאַל תִּתְעַלַּם מִתְּ֒חִנָּתֵֽנוּ הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ יְהִי נָא חַסְדְּ֒ךָ לְנַחֲמֵֽנוּ טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ.",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "paragraph",
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כַּדָּבָר שֶׁנֶּאֱמַר וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה.",
+      "indent": 0,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "עוֹד הֵם מְדַבְּ֒רִים וַאֲנִי אֶשְׁמָע. כִּי אַתָּה <span class=\"name\">יְהֹוָה</span> הָעוֹנֶה בְּעֵת צָרָה.",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה:",
+      "indent": 1,
+      "service": "mincha",
+      "when": "fast",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כִּי אַתָּה שׁוֹמֵֽעַ תְּפִלַּת כָּל פֶּה עַמְּ֒ךָ יִשְׂרָאֵל בְּרַחֲמִים:",
+      "indent": 1,
+      "service": "mincha"
     },
     {
       "type": "paragraph"

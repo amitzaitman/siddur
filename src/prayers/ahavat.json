@@ -1,0 +1,214 @@
+{
+  "id": "ahavat",
+  "title": "אהבת עולם",
+  "leadWords": [
+    {
+      "root": "א־ה־ב",
+      "forms": [
+        "אהבת",
+        "ואהבתך",
+        "אוהב"
+      ]
+    },
+    {
+      "root": "תורה",
+      "forms": [
+        "תורה",
+        "תורתך"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "״אהבת״ פותחת וחוזרת מיד. התורה והמצוות הן הלשון שבה נאמרת האהבה."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַהֲבַת עוֹלָם",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "בֵּית יִשְׂרָאֵל עַמְּ֒ךָ אָהָֽבְתָּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "תּוֹרָה וּמִצְוֹת",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "חֻקִּים וּמִשְׁפָּטִים",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "אוֹתָֽנוּ לִמַּֽדְתָּ.",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל כֵּן <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 0,
+      "part": "thanks"
+    },
+    {
+      "type": "line",
+      "text": "בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "נָשִֽׂיחַ בְּחֻקֶּֽיךָ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְנִשְׂמַח בְּדִבְרֵי תַלמוּד תּוֹרָתֶֽךָ",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּבְמִצְוֹתֶֽיךָ לְעוֹלָם וָעֶד.",
+      "indent": 2,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הֵם חַיֵּֽינוּ",
+      "indent": 0,
+      "part": "reason",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְאֹֽרֶךְ יָמֵֽינוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְאַהֲבָתְ֒ךָ אַל תָּסִיר מִמֶּֽנּוּ",
+      "indent": 0,
+      "part": "request"
+    },
+    {
+      "type": "line",
+      "text": "לְעוֹלָמִים.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "אוֹהֵב עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַהֲבַת עוֹלָם בֵּית יִשְׂרָאֵל עַמְּ֒ךָ אָהָֽבְתָּ תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָֽנוּ לִמַּֽדְתָּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עַל כֵּן <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ נָשִֽׂיחַ בְּחֻקֶּֽיךָ וְנִשְׂמַח בְּדִבְרֵי תַלמוּד תּוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ לְעוֹלָם וָעֶד.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הֵם חַיֵּֽינוּ וְאֹֽרֶךְ יָמֵֽינוּ וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְאַהֲבָתְ֒ךָ אַל תָּסִיר מִמֶּֽנּוּ לְעוֹלָמִים.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "אוֹהֵב עַמּוֹ יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ with sync_playwright() as api:
         phone = width < 600
         page, errors = open_reader(browser,width,3000,'about:blank',is_mobile=phone,has_touch=phone)
         page.on('request',lambda r:errors.append(r.url) if not r.url.startswith(('file:','data:')) else None)
-        page.goto(reader.as_uri())
+        page.goto(reader.as_uri()+'#shacharit')
         page.evaluate('document.fonts.ready.then(()=>true)')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.click('.displayBtn',timeout=3000)

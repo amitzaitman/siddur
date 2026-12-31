@@ -67,25 +67,8 @@ with sync_playwright() as api:
         page.mouse.click(width / 2, 600)
         assert not menu.is_visible()
 
-        # The bookmark is saved at the heading, moved with an undo, and removed.
-        mark = "JSON.parse(localStorage.getItem('siddur-bookmark-v1'))?.id"
-        for id, action, result in (('s8_39', 'שמירת סימנייה כאן', 's8_39'), ('s0_1', 'העברת הסימנייה לכאן', 's0_1')):
-            page.evaluate("id=>document.getElementById(id).scrollIntoView()", id)
-            page.click('#' + id + ' button')
-            menu.get_by_role('button', name=action).click()
-            assert page.evaluate(mark) == result and 'הסימנייה נשמרה' in notice.inner_text()
-        notice.get_by_role('button', name='ביטול').click()
-        assert page.evaluate(mark) == 's8_39'
-        page.click('header button[aria-controls=order]')
-        page.click('.resume')
-        assert abs(page.evaluate(top, 's8_39') - 102) < 3
-        page.click('#s8_39 button')
-        menu.get_by_role('button', name='מחיקת הסימנייה מכאן').click()
-        assert page.evaluate(mark) is None
-        # Opening another heading replaces the notice.
-        page.click('#s8_39 button')
-        assert not notice.is_visible()
-        page.keyboard.press('Escape')
+        # The menu of a heading only hides. There is no reading bookmark.
+        assert menu.count() == 0 and not page.locator('.bookmark').count()
 
         page.evaluate("document.getElementById('s5_14').scrollIntoView()")
         y = page.evaluate(top, 's5_14')

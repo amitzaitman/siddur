@@ -224,17 +224,9 @@ if(typeof document.getElementById('options').showModal==='function'){
  document.documentElement.classList.add('interactive');
  document.querySelectorAll('.basic').forEach(el=>el.remove())
 }
-setupToday();setupVisibility();
+setupToday();setupVisibility();setupHome();
 Promise.allSettled([initFace(),textFonts()]).then(()=>{
- const target=document.getElementById(location.hash.slice(1));
- // At the top of the book, the first blocks are enough to fill the screen.
- if(!target&&CSS.supports('content-visibility','auto')){
-  waiting=pieces.filter(e=>!e.matches('.omitted,.userHidden')).slice(12);
-  for(const e of waiting)e.classList.add('later');
-  document.documentElement.classList.add('settling')
- }
  document.documentElement.classList.remove('loading');
- (target||document.getElementById('todayBox')).scrollIntoView();active();
- if(waiting.length)stepTimer=setTimeout(step,50)
+ route()
 });
 onscroll=()=>{active();tuck()};

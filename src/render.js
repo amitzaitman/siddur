@@ -73,8 +73,12 @@ function relayout(change,ready){
 }
 addEventListener('scroll',()=>{if(Math.abs(scrollY-ownScroll)>1)lastScroll=performance.now()},{passive:true});
 document.addEventListener('click',e=>{if(e.target.closest?.('a[href^="#"]'))settle()},true);
-addEventListener('hashchange',()=>{
- if(!waiting.length)return;
- settle();document.getElementById(location.hash.slice(1))?.scrollIntoView()
-});
+// At the top of a service, the first blocks are enough to fill the screen.
+function postpone(){
+ if(!CSS.supports('content-visibility','auto'))return;
+ waiting=pieces.filter(e=>!e.matches('.omitted,.userHidden')).slice(12);
+ for(const e of waiting)e.classList.add('later');
+ document.documentElement.classList.add('settling');
+ stepTimer=setTimeout(step,50)
+}
 addEventListener('beforeprint',settle);

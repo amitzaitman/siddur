@@ -20,6 +20,38 @@
       "text": "בצלע הראשונה ה׳ הוא הפותח את השפתיים. בשנייה הפה עצמו מגיד את התהילה."
     },
     {
+      "type": "markup",
+      "html": "<article>",
+      "service": "mincha",
+      "repeat": false
+    },
+    {
+      "type": "paragraph",
+      "service": "mincha",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "כִּי שֵׁם <span class=\"name\">יְהֹוָה</span> אֶקְרָא",
+      "indent": 0,
+      "part": "praise",
+      "service": "mincha",
+      "repeat": false
+    },
+    {
+      "type": "line",
+      "text": "הָבוּ גֹֽדֶל לֵאלֹהֵֽינוּ:",
+      "indent": 1,
+      "service": "mincha",
+      "repeat": false
+    },
+    {
+      "type": "markup",
+      "html": "</article>",
+      "service": "mincha",
+      "repeat": false
+    },
+    {
       "type": "layout",
       "mode": "deep"
     },

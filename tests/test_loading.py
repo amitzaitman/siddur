@@ -9,7 +9,7 @@ LINE = """()=>{window.testLine=lineAt(102);return testLine.getBoundingClientRect
 with sync_playwright() as api:
     browser = launch(api)
     for width in (390, 1280):
-        page, errors = open_reader(browser, width, timeout=30000, url=book)
+        page, errors = open_reader(browser, width, timeout=30000, url=book + '#shacharit')
         page.wait_for_function(SHOWN)
         # The fonts are ready before the text is shown.
         assert page.evaluate("document.fonts.check('24px Shofar','אָ')")
@@ -65,7 +65,7 @@ with sync_playwright() as api:
     # The saved design and the color of the status bar are set before the page is painted.
     page = browser.new_page(viewport={'width': 390, 'height': 844})
     page.route(URL, lambda route: route.fulfill(path=reader))
-    page.goto(URL)
+    page.goto(URL + '#shacharit')
     BAR = "document.querySelector('meta[name=theme-color]').content"
     BACK = 'getComputedStyle(document.body).backgroundColor'
     assert page.evaluate(BAR) == '#fffdf8'

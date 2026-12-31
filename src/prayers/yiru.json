@@ -1,0 +1,231 @@
+{
+  "id": "yiru",
+  "title": "יראו את ה׳",
+  "leadWords": [
+    {
+      "root": "ח־ס־ר",
+      "forms": [
+        "מחסור",
+        "יחסרו"
+      ]
+    },
+    {
+      "root": "ב־ט־ח",
+      "forms": [
+        "יבטח",
+        "מבטחו"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "שרשרת פסוקים קצרים על מחסור ועל שפע. היא מסתיימת בברכת השלום."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְראוּ אֶת־<span class=\"name\">יְהֹוָה</span> קְדוֹשָׁיו,",
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵין מַחְסוֹר לִירֵאָיו:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּפִירִים רָשׁוּ וְרָעֵֽבוּ,",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְדוֹרְ֒שֵׁי <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "לֺא־יַחְסְ֒רוּ כָל־טוֹב:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הוֹדוּ לַיהוָֹה כִּי־טוֹב,",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "כִּי לְעוֹלָם חַסְדּוֹ:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "פּוֹתֵֽחַ אֶת־יָדֶֽךָ,",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ הַגֶּֽבֶר אֲשֶׁר יִבְטַח בַּיהוָֹה,",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְהָיָה <span class=\"name\">יְהֹוָה</span> מִבְטַחוֹ:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "נַֽעַר הָיִֽיתִי גַם־זָקַֽנְתִּי",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְלֺא־רָאִֽיתִי צַדִּיק נֶעֱזָב,",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְזַרְעוֹ מְבַקֶּשׁ־לָֽחֶם:",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> עוֹז לְעַמּוֹ יִתֵּן,",
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יְבָרֵךְ אֶת־עַמּוֹ בַּשָּׁלוֹם:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יְראוּ אֶת־<span class=\"name\">יְהֹוָה</span> קְדוֹשָׁיו, כִּי אֵין מַחְסוֹר לִירֵאָיו:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כְּפִירִים רָשׁוּ וְרָעֵֽבוּ, וְדוֹרְ֒שֵׁי <span class=\"name\">יְהֹוָה</span> לֺא־יַחְסְ֒רוּ כָל־טוֹב:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הוֹדוּ לַיהוָֹה כִּי־טוֹב, כִּי לְעוֹלָם חַסְדּוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "פּוֹתֵֽחַ אֶת־יָדֶֽךָ, וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ הַגֶּֽבֶר אֲשֶׁר יִבְטַח בַּיהוָֹה, וְהָיָה <span class=\"name\">יְהֹוָה</span> מִבְטַחוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "נַֽעַר הָיִֽיתִי גַם־זָקַֽנְתִּי וְלֺא־רָאִֽיתִי צַדִּיק נֶעֱזָב,",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וְזַרְעוֹ מְבַקֶּשׁ־לָֽחֶם:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> עוֹז לְעַמּוֹ יִתֵּן, <span class=\"name\">יְהֹוָה</span> יְבָרֵךְ אֶת־עַמּוֹ בַּשָּׁלוֹם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

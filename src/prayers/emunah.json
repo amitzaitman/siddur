@@ -1,0 +1,602 @@
+{
+  "id": "emunah",
+  "title": "אמת ואמונה",
+  "leadWords": [
+    {
+      "root": "א־מ־ן",
+      "forms": [
+        "אמת",
+        "ואמונה"
+      ]
+    },
+    {
+      "root": "ג־א־ל",
+      "forms": [
+        "הגואלנו",
+        "וגאלו",
+        "גאל"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אֱ֯מֶת",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "note",
+      "text": "שליח ציבור:"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> אֱלֹהֵיכֶם֯ אֱ֯מֶת:",
+      "indent": 0,
+      "aloud": true
+    },
+    {
+      "type": "markup",
+      "html": "</article>"
+    },
+    {
+      "type": "explain",
+      "summary": "אמת ואמונה אינה פותחת בברוך דהויא סמוכה…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "אמת ואמונה אינה פותחת בברוך דהויא סמוכה לחבירתה דק\"ש לא הוי הפסק (טור או\"ח רלו)"
+        }
+      ]
+    },
+    {
+      "type": "aside",
+      "study": true,
+      "text": "שורת פעלים בהווה, ״הפודנו״, ״הגואלנו״, ״העשה״ ו״המעביר״. גאולת מצרים נאמרת בלילה כדבר שנמשך."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וֶאֱמוּנָה כָּל זֹאת",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְקַיָּם עָלֵֽינוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "כִּי הוּא <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאֵין זוּלָתוֹ",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ:",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַפּוֹדֵֽנוּ מִיַּד מְלָכִים",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מִכַּף כָּל הֶעָרִיצִים:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְהַמְ֒שַׁלֵּם גְּמוּל",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "לְכָל אֹיְ֒בֵי נַפְשֵֽׁנוּ:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָעֹשֶׂה גְדוֹלוֹת עַד אֵין חֵֽקֶר",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "נִסִּים וְנִפְלָאוֹת עַד אֵין מִסְפָּר:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא נָתַן לַמּוֹט רַגְלֵֽנוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְ֒בֵֽינוּ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וַיָּֽרֶם קַרְנֵֽנוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "עַל כָּל שׂוֹנְ֒אֵֽינוּ:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "אוֹתוֹת וּמוֹפְ֒תִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּאַדְמַת בְּנֵי חָם:",
+      "indent": 2
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּכֶּה בְעֶבְרָתוֹ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "כָּל בְּכוֹרֵי מִצְרָֽיִם",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "וַיּוֹצֵא אֶת עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "לְחֵרוּת עוֹלָם:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּעֲבִיר בָּנָיו",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "בֵּין גִּזְרֵי יַם סוּף",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "אֶת רוֹדְ֒פֵיהֶם וְאֶת שׂוֹנְ֒אֵיהֶם",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "בִּתְהוֹמוֹת טִבַּע:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְרָאוּ בָנָיו גְּבוּרָתוֹ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שִׁבְּ֒חוּ וְהוֹדוּ לִשְׁמוֹ.",
+      "indent": 1,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּמַלְכוּתוֹ בְרָצוֹן",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "קִבְּ֒לוּ עֲלֵיהֶם",
+      "indent": 2,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "משֶׁה וּבְנֵי יִשְׂרָאֵל",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "לְךָ עָנוּ שִׁירָה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "בְּשִׂמְחָה רַבָּה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "וְאָמְ֒רוּ כֻלָּם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וֶאֱמוּנָה כָּל זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל הֶעָרִיצִים:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְ֒שַׁלֵּם גְּמוּל לְכָל אֹיְ֒בֵי נַפְשֵֽׁנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָעֹשֶׂה גְדוֹלוֹת עַד אֵין חֵֽקֶר נִסִּים וְנִפְלָאוֹת עַד אֵין מִסְפָּר:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְ֒בֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל שׂוֹנְ֒אֵֽינוּ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְ֒תִים בְּאַדְמַת בְּנֵי חָם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת רוֹדְ֒פֵיהֶם וְאֶת שׂוֹנְ֒אֵיהֶם בִּתְהוֹמוֹת טִבַּע:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּ֒חוּ וְהוֹדוּ לִשְׁמוֹ.",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "וּמַלְכוּתוֹ בְרָצוֹן קִבְּ֒לוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְ֒רוּ כֻלָּם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִי כָמֹֽכָה בָּאֵלִם <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "מִי כָּמֹֽכָה",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "נֶאְדָּר בַּקֹּֽדֶשׁ",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "נוֹרָא תְהִלֹּת",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "עֹֽשֵׂה פֶלֶא:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מַלְכוּתְךָ רָאוּ בָנֶֽיךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "בּוֹקֵֽעַ יָם לִפְנֵי משֶׁה",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "זֶה אֵלִי עָנוּ וְאָמְ֒רוּ:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מִי כָמֹֽכָה בָּאֵלִם <span class=\"name\">יְהֹוָה</span> מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ נוֹרָא תְהִלֹּת עֹֽשֵׂה פֶלֶא:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "מַלְכוּתְךָ רָאוּ בָנֶֽיךָ בּוֹקֵֽעַ יָם לִפְנֵי משֶׁה זֶה אֵלִי עָנוּ וְאָמְ֒רוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם וָעֶד:",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְנֶאֱמַר כִּי פָדָה <span class=\"name\">יְהֹוָה</span> אֶת יַעֲקֹב",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וּגְאָלוֹ מִיַּד חָזָק מִמֶּֽנּוּ.",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "גָּאַל יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִמְלֹךְ לְעֹלָם וָעֶד:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְנֶאֱמַר כִּי פָדָה <span class=\"name\">יְהֹוָה</span> אֶת יַעֲקֹב וּגְאָלוֹ מִיַּד חָזָק מִמֶּֽנּוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "גָּאַל יִשְׂרָאֵל:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

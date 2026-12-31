@@ -312,22 +312,6 @@ main>:is(.deep,.old,article){contain-intrinsic-size:auto 400px}
 main>.later{content-visibility:auto}
 .settling{overflow-anchor:none}
 
-/* Personal reading bookmark in the order dialog. */
-.searching .bookmark{display:none}
-.bookmark{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;margin-top:10px;border-radius:12px;background:var(--hint);color:var(--accent)}
-.bookmark button{font:15px/1.35 Arial,sans-serif;min-height:44px;border-radius:10px}
-.bookmark button:disabled{cursor:default;color:var(--caption)}
-.bookmark .resume{min-width:0;padding:9px 12px;text-align:start}
-.bookmark .editMark{padding-inline:12px;text-decoration:underline}
-.bookmark [role=status],.markActions{grid-column:1/-1}
-.resume bdi{font-weight:bold}
-.resume span:not(:empty){display:block;color:var(--caption)}
-.resume:enabled span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:18px/1.35 prayer,serif}
-.bookmark [role=status]:not(:empty){padding:6px 12px;color:var(--caption);font:14px/1.4 Arial}
-.markActions,.saveMark{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px}
-.markActions button{flex:auto}
-.markActions .clearMark{color:var(--caption);font-size:14px}
-
 /* Keep short responses close to their repeated invocation. */
 body.show-structure:not(.classic) main .l.part-opening+.l.part-start.d1{margin-top:0}
 body:not(.classic) main .litany .par-first:not(:first-of-type){margin-top:.45em}
@@ -345,3 +329,25 @@ body>header nav #chazan{justify-self:end;gap:0;min-height:34px;padding:0 10px;ma
 body>header nav #chazan span{font:inherit;white-space:pre}
 body>header nav #chazan[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 @media(max-width:600px){body>header nav #chazan span{display:none}}
+
+/* The home screen: the day and four services. The script in the head marks whether it is open. */
+html.home :is(body>header,main),html.reading #home{display:none}
+#home{max-width:460px;margin:auto;padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 28px max(20px,env(safe-area-inset-left));color:var(--ink);font:16px/1.45 Arial,sans-serif}
+html.home #home{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+html.home body{background:var(--paper)}
+.homeTitle{display:flex;align-items:center;gap:10px;color:var(--caption);font-size:15px}
+.homeTitle svg{width:32px;height:28px;stroke:var(--accent)}
+.homeTitle b{font:700 21px SiddurHeading,Arial;color:var(--ink)}
+#homeDate{font:700 23px/1.35 var(--head),sans-serif;margin:26px 0 4px;text-wrap:balance}
+#homeDate:empty,#homeNote:empty{display:none}
+#homeNote{color:var(--caption);margin-bottom:4px}
+.services{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:12px;width:100%;margin:20px 0;padding:0}
+.services a{display:flex;flex-direction:column;justify-content:center;min-height:84px;padding:12px 20px;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink)}
+.services a:hover{background:var(--hint)}
+.services b{font:700 25px/1.25 SiddurHeading,Arial}
+.services span{font-size:15px;color:var(--caption)}
+.services span:empty{display:none}
+.services a.now{background:var(--mark);color:var(--markText);border-color:var(--rule);box-shadow:inset 0 0 0 1px var(--rule)}
+.homeDisplay{margin-top:auto;align-self:center;min-height:44px;color:var(--caption);font:15px Arial}
+#home :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1.basic{font:700 28px SiddurHeading,Arial;margin:2em 0 .5em}

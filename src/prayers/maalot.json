@@ -1,0 +1,245 @@
+{
+  "id": "maalot",
+  "title": "שיר למעלות",
+  "leadWords": [
+    {
+      "root": "ש־מ־ר",
+      "forms": [
+        "שמרך",
+        "שומר",
+        "ישמרך",
+        "ישמר"
+      ]
+    },
+    {
+      "root": "עזר",
+      "forms": [
+        "עזרי"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "note",
+      "text": "בתפילת ערבית בארץ ישראל יש נוהגים לומר כאן שיר למעלות:"
+    },
+    {
+      "type": "aside",
+      "study": true,
+      "text": "שש פעמים חוזר השורש שמ״ר. השמירה מתרחבת מן הרגל אל הנפש ואל כל דרך."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁיר לַמַּעֲלוֹת",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "אֶשָּׂא עֵינַי אֶל הֶהָרִים",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵאַיִן יָבֹא עֶזְרִי:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֶזְרִי מֵעִם <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "part": "praise"
+    },
+    {
+      "type": "line",
+      "text": "עֹשֵׂה שָׁמַיִם וָאָרֶץ:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַל יִתֵּן לַמּוֹט רַגְלֶךָ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "אַל יָנוּם שֹׁמְרֶךָ:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר יִשְׂרָאֵל:",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> שֹׁמְרֶךָ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> צִלְּךָ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "עַל יַד יְמִינֶךָ:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יוֹמָם הַשֶּׁמֶשׁ לֹא יַכֶּכָּה",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "וְיָרֵחַ בַּלָּיְלָה:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִשְׁמָרְךָ מִכָּל רָע",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "יִשְׁמֹר אֶת נַפְשֶׁךָ:",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִשְׁמָר צֵאתְךָ וּבוֹאֶךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד עוֹלָם:",
+      "indent": 1
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "שִׁיר לַמַּעֲלוֹת אֶשָּׂא עֵינַי אֶל הֶהָרִים מֵאַיִן יָבֹא עֶזְרִי:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "עֶזְרִי מֵעִם <span class=\"name\">יְהֹוָה</span> עֹשֵׂה שָׁמַיִם וָאָרֶץ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "אַל יִתֵּן לַמּוֹט רַגְלֶךָ אַל יָנוּם שֹׁמְרֶךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> שֹׁמְרֶךָ <span class=\"name\">יְהֹוָה</span> צִלְּךָ עַל יַד יְמִינֶךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "יוֹמָם הַשֶּׁמֶשׁ לֹא יַכֶּכָּה וְיָרֵחַ בַּלָּיְלָה:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִשְׁמָרְךָ מִכָּל רָע יִשְׁמֹר אֶת נַפְשֶׁךָ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> יִשְׁמָר צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד עוֹלָם:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

@@ -107,13 +107,15 @@
       "type": "note",
       "text": "בתענית ציבור אומר כאן הש\"ץ עֲנֵֽנוּ:",
       "when": "fast && fullSiddur",
-      "repeat": "fast"
+      "repeat": "fast",
+      "service": "shacharit mincha"
     },
     {
       "type": "layout",
       "mode": "deep",
       "when": "fast && fullSiddur",
-      "repeat": "fast"
+      "repeat": "fast",
+      "service": "shacharit mincha"
     },
     {
       "type": "markup",
@@ -223,7 +225,8 @@
       "type": "layout",
       "mode": "old",
       "when": "fast && fullSiddur",
-      "repeat": "fast"
+      "repeat": "fast",
+      "service": "shacharit mincha"
     },
     {
       "type": "markup",

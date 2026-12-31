@@ -1,0 +1,251 @@
+{
+  "id": "hashkiveinu",
+  "title": "השכיבנו",
+  "leadWords": [
+    {
+      "root": "ש־מ־ר",
+      "forms": [
+        "שומרנו",
+        "ושמור",
+        "שומר"
+      ]
+    },
+    {
+      "root": "ש־ל־ם",
+      "forms": [
+        "לשלום",
+        "ולשלום",
+        "שלומך"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "explain",
+      "summary": "אומר השכיבנו וחותם שומר את עמו ישראל…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "אומר השכיבנו וחותם שומר את עמו ישראל לעד מפני שלילה צריכה שימור מן המזיקין. ואע\"ג דקי\"ל כרבי יוחנן דאמר שצריך לסמוך אף גאולה של ערבית לתפלת ערבית השכיבנו לא הוי הפסק דכיון דתקינו ליה רבנן כגאולה אריכתא (טור או\"ח רלו)"
+        }
+      ]
+    },
+    {
+      "type": "aside",
+      "study": true,
+      "text": "״השכיבנו״ מול ״והעמידנו״. הבקשה מקיפה את הלילה, מן השכיבה ועד הקימה, ו״שלום״ חוזר לכל אורכה."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">הַשְׁכִּיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ לְשָׁלוֹם",
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהַעֲמִידֵֽנוּ</span> מַלְכֵּֽנוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "לְחַיִּים טוֹבִים וּלְשָׁלוֹם",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּפְרוֹשׂ</span> עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ",
+      "indent": 0
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְתַקְּ֒נֵֽנוּ</span> בְּעֵצָה טוֹבָה מִלְּ֒פָנֶֽיךָ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהוֹשִׁיעֵֽנוּ</span> מְהֵרָה",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "לְמַֽעַן שְׁמֶֽךָ.",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהָגֵן</span> בַּעֲדֵֽנוּ",
+      "indent": 0,
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהָסֵר</span> מֵעָלֵֽינוּ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "אוֹיֵב דֶּֽבֶר וְחֶֽרֶב",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "וְרָעָב וְיָגוֹן",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהָסֵר</span> שָׂטָן",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "מִלְּ֒פָנֵֽינוּ וּמֵאַחֲרֵֽינוּ",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ.",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל שׁוֹמְ֒רֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה",
+      "indent": 0,
+      "part": "reason",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה.",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּשְׁמוֹר</span> צֵאתֵֽנוּ וּבוֹאֵֽנוּ",
+      "indent": 0,
+      "part": "request"
+    },
+    {
+      "type": "line",
+      "text": "לְחַיִּים וּלְשָׁלוֹם",
+      "indent": 1
+    },
+    {
+      "type": "line",
+      "text": "מֵעַתָּה וְעַד עוֹלָם.",
+      "indent": 1
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening",
+      "part": "seal"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר עַמּוֹ יִשְׂרָאֵל לָעַד:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">הַשְׁכִּיבֵֽנוּ</span> <span class=\"name\">יְהֹוָה</span> אֱלֹהֵֽינוּ לְשָׁלוֹם <span class=\"request\">וְהַעֲמִידֵֽנוּ</span> מַלְכֵּֽנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם <span class=\"request\">וּפְרוֹשׂ</span> עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ <span class=\"request\">וְתַקְּ֒נֵֽנוּ</span> בְּעֵצָה טוֹבָה מִלְּ֒פָנֶֽיךָ <span class=\"request\">וְהוֹשִׁיעֵֽנוּ</span> מְהֵרָה לְמַֽעַן שְׁמֶֽךָ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וְהָגֵן</span> בַּעֲדֵֽנוּ <span class=\"request\">וְהָסֵר</span> מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן <span class=\"request\">וְהָסֵר</span> שָׂטָן מִלְּ֒פָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "כִּי אֵל שׁוֹמְ֒רֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"request\">וּשְׁמוֹר</span> צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם.",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "בָּרוּךְ אַתָּה <span class=\"name\">יְהֹוָה</span>",
+      "indent": 0,
+      "role": "opening"
+    },
+    {
+      "type": "line",
+      "text": "שׁוֹמֵר עַמּוֹ יִשְׂרָאֵל לָעַד:",
+      "indent": 1,
+      "role": "closing"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

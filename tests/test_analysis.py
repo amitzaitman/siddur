@@ -10,10 +10,11 @@ import build
 
 plain = build.plain
 sections = build.load_sections()
+assert len({s['id'] for s in sections}) == len(sections)
 analysed = [s for s in sections if any(b['type']=='line' for b in s['blocks'])]
 # The repetition of the Amidah is built from the silent one. The daily psalm chooser is a menu. Each of its six psalms has its own analysis.
-assert {s['id'] for s in sections if s not in analysed} == {'s15_0','repeat'}
-assert {s['id'] for s in analysed if not s.get('leadWords')} == {'s8_0'}
+assert {s['id'] for s in sections if s not in analysed} == {'s15_0','repeat','m_repeat'}
+assert {s['id'] for s in analysed if not s.get('leadWords')} == {'s8_0','m_s8_0','a_s8_0'}
 readings = [b for s in sections for b in s['blocks'] if b['type']=='reading']
 assert len(readings)==56 and all(b.get('leadWords') for b in readings)
 for section in analysed:
@@ -23,7 +24,7 @@ for section in analysed:
     assert parts or section.get('leadWords') or any('parallel' in b for b in section['blocks']), section['id']
     if any(b.get('role')=='closing' for b in section['blocks']):
         assert 'seal' in parts, section['id']
-    if not section['id'].startswith('s8_'):
+    if 's8_' not in section['id']:
         assert any(b['type']=='aside' for b in section['blocks']), section['id']
     # Moving a line break must preserve even the vowels, cantillation and maqaf.
     mode = None
@@ -69,7 +70,7 @@ STYLE = """()=>{const css=(s,p,e)=>getComputedStyle(document.querySelector(s),e)
 with sync_playwright() as api:
     browser = launch(api)
     for width in (320,390,1280):
-        page, errors = open_reader(browser,width,3000,reader.as_uri())
+        page, errors = open_reader(browser,width,3000,reader.as_uri()+'#shacharit')
         text = page.evaluate("document.querySelector('main').textContent")
         off = page.evaluate(STYLE)
         assert off['bracket'] == 'none' and off['reason'] == off['plain'], off
@@ -89,7 +90,7 @@ with sync_playwright() as api:
             const reading=document.querySelector('#reading106').content;
             return first.querySelector('.part-seal') && first.querySelector('.par-next') &&
               first.querySelector('.lead2') && hymn.querySelectorAll('.par-first').length>=5 &&
-              document.querySelectorAll('.confession strong').length===24 &&
+              document.querySelectorAll('.confession strong').length===48 &&
               !!reading.querySelector('.par-next') && !!reading.querySelector('.lead1')
         }''')
         # Without the deep layout only the leading words can be shown.

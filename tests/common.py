@@ -5,6 +5,7 @@ import shutil
 
 reader = Path(__file__).resolve().parents[1] / 'Shacharit.html'
 URL = 'https://reader.test/'
+SHACHARIT = '#shacharit'  # The address of a service. Without it the home screen opens.
 SHOWN = "!document.documentElement.classList.contains('loading')"
 # The text is shown when its fonts are ready and is then laid out in steps. test_loading.py covers that time.
 LAID_OUT = SHOWN + '&&!waiting.length'
@@ -15,7 +16,7 @@ def launch(api):
     path = os.getenv('CHROME') or shutil.which('chromium') if engine == 'chromium' else os.getenv('WEBKIT')
     return getattr(api, engine).launch(executable_path=path)
 
-def open_reader(browser, width=390, timeout=4000, url=URL, **options):
+def open_reader(browser, width=390, timeout=4000, url=URL + SHACHARIT, **options):
     """Open the built page offline. Returns the page and a list that collects its script errors."""
     page = browser.new_page(viewport={'width': width, 'height': 844}, **{'offline': True, **options})
     page.set_default_timeout(timeout)

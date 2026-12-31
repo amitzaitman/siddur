@@ -124,7 +124,10 @@ with sync_playwright() as api:
     page = context.new_page()
     page.goto(reader.as_uri())
     page.wait_for_timeout(200)
-    for selector in ('#chazan', '#repeat', '#r_s8_1', 'header a[href="#repeat"]'):
+    for selector in ('#chazan', '#repeat', '#r_s8_1', 'header a[href="#repeat"]', '#m_repeat', '#r_m_s8_1', 'header a[href="#m_repeat"]'):
         assert not page.locator(selector).is_visible(), selector
-    assert page.locator('#s9_0').is_visible() and page.locator('#s8_1').is_visible()
+    for id in ('s9_0', 's8_1', 'm_s8_1', 'm_s9_0', 'a_s8_1', 'zimun', 'home'):
+        assert page.locator('#' + id).is_visible(), id
+    page.click('.services a[data-open=maariv]')
+    assert 0 < page.locator('#vehu').bounding_box()['y'] < 200
     browser.close()

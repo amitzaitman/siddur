@@ -24,7 +24,7 @@ function setupVisibility(){
  let hidden=new Set(),stored=true;
  try{hidden=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>known.has(id)))}catch{}
  const box=document.createElement('div');box.className='visibilityHelp';
- box.innerHTML='<div>לחיצה על כותרת בתוך התפילה פותחת תפריט להסתרה ולסימנייה. מחזירים תפילה שהוסתרה בעין שלידה בתפריט הסדר.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
+ box.innerHTML='<div>לחיצה על כותרת בתוך התפילה פותחת תפריט להסתרת התפילה. מחזירים תפילה שהוסתרה בעין שלידה בתפריט הסדר.</div><div class="resetRow"><span role="status"></span><button type="button">ביטול כל ההסתרות</button></div>';
  document.querySelector('#shown').append(box);
  const count=box.querySelector('span'),reset=box.querySelector('button');
  const rows=[...main.children],bounds=new Map();
@@ -41,12 +41,11 @@ function setupVisibility(){
  }
  const shortcuts=[...document.querySelectorAll('header a[href^="#"],main a[href^="#"]')];
  const refreshSearch=setupPrayerSearch(menu,groups,x=>change([x],false));
- const bookmark=setupBookmark(menu,items);
  function render(){
   for(const x of items){
    const off=hidden.has(x.id);
    for(const n of x.nodes||[])n.classList.toggle('userHidden',off);
-   x.row.classList.toggle('muted',off);x.row.hidden=x.h.classList.contains('omitted')&&!off;
+   x.row.classList.toggle('muted',off);x.row.hidden=x.h.dataset.service!==service||x.h.classList.contains('omitted')&&!off;
    describe(x.b,x.title,off);
    if(off){x.a.setAttribute('aria-label','הצגה מחדש של '+x.title)}
    else{x.a.removeAttribute('aria-label')}
@@ -61,8 +60,8 @@ function setupVisibility(){
   for(const a of shortcuts)a.classList.toggle('userHidden',byId(a.hash.slice(1))?.classList.contains('userHidden')||false);
   count.textContent=(hidden.size?hidden.size===1?'הוסתר קטע אחד':'הוסתרו '+hidden.size+' קטעים':'אין הסתרות אישיות')+(stored?'':' · השמירה זמינה רק עד לרענון');
   reset.hidden=!hidden.size;
-  if(location.hash&&byId(location.hash.slice(1))?.classList.contains('userHidden'))history.replaceState(null,'',location.pathname+location.search);
-  refreshSearch();bookmark.refresh();
+  if(opened&&location.hash&&byId(location.hash.slice(1))?.classList.contains('userHidden'))history.replaceState(null,'','#'+service);
+  refreshSearch();
   active()
  }
  function change(list,off){
@@ -97,18 +96,11 @@ function setupVisibility(){
    scrollBy(0,x.h.getBoundingClientRect().top-y);x.h.firstChild.focus({preventScroll:true})
   }
  }
- function markHere(x){
-  const before=bookmark.mark,here=bookmark.isAt(x);
-  bookmark.store(here?null:bookmark.start(x));
-  announce((here?'הסימנייה נמחקה: ':'הסימנייה נשמרה: ')+x.title+(bookmark.temporary?' · עד לרענון בלבד':''));
-  undo.onclick=()=>{bookmark.store(before);dismiss();x.h.firstChild.focus({preventScroll:true})};
-  x.h.firstChild.focus({preventScroll:true})
- }
  // Tapping a heading opens a small menu, so that a stray touch changes nothing.
  const tools=document.createElement('div');tools.className='headingMenu';tools.id='headingMenu';
  tools.setAttribute('role','group');
- tools.innerHTML='<button type="button">הסתרת התפילה</button><button type="button"></button>';
- const [hide,keep]=tools.children;
+ tools.innerHTML='<button type="button">הסתרת התפילה</button>';
+ const hide=tools.firstChild;
  let opener;
  function closeTools(){
   if(!opener)return;
@@ -121,9 +113,7 @@ function setupVisibility(){
   dismiss();settle();
   opener=x.h.firstChild;opener.setAttribute('aria-expanded','true');
   tools.setAttribute('aria-label',x.title);
-  keep.textContent=bookmark.isAt(x)?'מחיקת הסימנייה מכאן':bookmark.mark?'העברת הסימנייה לכאן':'שמירת סימנייה כאן';
   hide.onclick=()=>{closeTools();hideHere(x,g)};
-  keep.onclick=()=>{closeTools();markHere(x)};
   // Keep the menu next to its heading in the reading order.
   x.h.after(tools);
   const r=opener.getBoundingClientRect(),w=tools.offsetWidth,h=tools.offsetHeight,wide=document.documentElement.clientWidth;
@@ -140,7 +130,7 @@ function setupVisibility(){
  addEventListener('resize',closeTools);
  for(const g of groups)for(const x of g.items){
   const b=document.createElement('button');b.type='button';b.className='headingButton';
-  b.setAttribute('aria-expanded','false');b.title='הסתרה וסימנייה';
+  b.setAttribute('aria-expanded','false');b.title='הסתרת התפילה';
   b.append(...x.h.childNodes);x.h.append(b);b.onclick=()=>openTools(x,g)
  }
  for(const d of document.querySelectorAll('dialog'))d.addEventListener('toggle',()=>{dismiss();closeTools()});

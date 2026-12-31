@@ -1,0 +1,121 @@
+{
+  "id": "vehu",
+  "title": "והוא רחום",
+  "leadWords": [
+    {
+      "root": "ש־ו־ב",
+      "forms": [
+        "להשיב"
+      ]
+    }
+  ],
+  "intro": [
+    {
+      "type": "explain",
+      "summary": "כשיגיע הלילה יתפלל תפלת ערבית. ואינה חובה…",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "כשיגיע הלילה יתפלל תפלת ערבית. ואינה חובה שלא נתקנה אלא כנגד איברים ופדרים של תמיד של בין הערבים שלא נתעכלו ביום שקרבין והולכין כל הלילה. ומ\"מ מצוה איכא ואין לבטלה. ורב אלפס כתב דהאידנא קבעוה חובה ואין לבטלה כלל (טור או\"ח רל\"ה)"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "aside",
+      "study": true,
+      "text": "לפני ערבית נאמרים שני פסוקים. הראשון על הרחמים המכפרים, והשני קורא למלך לענות."
+    },
+    {
+      "type": "layout",
+      "mode": "deep"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהוּא רַחוּם",
+      "indent": 0,
+      "part": "praise",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "line",
+      "text": "וְהִרְבָּה לְהָשִׁיב אַפּוֹ",
+      "indent": 0,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "וְלֹא־יָעִיר כָּל־חֲמָתוֹ:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> <span class=\"request\">הוֹשִׁיעָה</span>",
+      "indent": 0,
+      "part": "request",
+      "parallel": "first"
+    },
+    {
+      "type": "line",
+      "text": "הַמֶּֽלֶךְ יַעֲנֵֽנוּ",
+      "indent": 1,
+      "parallel": "next"
+    },
+    {
+      "type": "line",
+      "text": "בְיוֹם־קָרְאֵֽנוּ:",
+      "indent": 1,
+      "parallel": "inside"
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    },
+    {
+      "type": "layout",
+      "mode": "old"
+    },
+    {
+      "type": "markup",
+      "html": "<article>"
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "וְהוּא רַחוּם יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ:",
+      "indent": 0
+    },
+    {
+      "type": "paragraph"
+    },
+    {
+      "type": "line",
+      "text": "<span class=\"name\">יְהֹוָה</span> <span class=\"request\">הוֹשִׁיעָה</span> הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:",
+      "indent": 0
+    },
+    {
+      "type": "markup",
+      "html": "</article></div>"
+    }
+  ]
+}

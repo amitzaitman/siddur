@@ -60,7 +60,7 @@ WORDS = """id=>{
 
 with sync_playwright() as api:
     browser = launch(api)
-    page, errors = open_reader(browser,390,3000,reader.as_uri())
+    page, errors = open_reader(browser,390,3000,reader.as_uri()+'#shacharit')
 
     for date, want in DAYS.items():
         set_day(page,date)
@@ -149,11 +149,11 @@ with sync_playwright() as api:
 
     # The full siddur and Shabbat show everything.
     set_day(page,'2024-01-06')
-    assert not page.locator('main>h2.omitted').count() and choice.is_disabled()
+    assert not page.locator('main>h2[data-service=shacharit].omitted').count() and choice.is_disabled()
     set_day(page,'2024-01-11')
     page.click('header a[href="#todayBox"]')
     page.click('#dayMode')
-    assert not page.locator('main>h2.omitted').count() and choice.is_disabled()
+    assert not page.locator('main>h2[data-service=shacharit].omitted').count() and choice.is_disabled()
     assert 'בעשית' in words('s4_3')
     assert 'המלךהקדוש' in words('s8_33') and 'האלהקדוש' in words('s8_33')
     assert not errors, errors

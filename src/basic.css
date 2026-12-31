@@ -30,7 +30,8 @@ header nav>a.basic,#basicDisplay summary{
 .basicPanel small{margin-bottom:0}
 header:has(#basicSpace:checked)~main{--leading:1.3}
 /* Without scripts the ordinary prayer is shown, without the leader's repetition. */
-html:not(.interactive) :is(#chazan,a[href="#repeat"],.repeatChapter,#repeat,#repeat~:not(#s9_0,#s9_0~*)){display:none}
+html:not(.interactive) :is(#chazan,.homeDisplay,a[href$=repeat],.repeatChapter,#repeat,#repeat~:not(#s9_0,#s9_0~*),#m_repeat,#m_repeat~:not(#m_s9_0,#m_s9_0~*)){display:none}
+#order>b.basic{display:block;font:700 19px SiddurHeading,Arial;margin:16px 6px 4px}
 
 /* The controls set what the scripts otherwise set. build.py replaces a selector in double braces with the declarations of that rule in style.css. */
 header:has([name=textSize][value=small]:checked)~main{--size:18px}

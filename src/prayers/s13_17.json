@@ -25,7 +25,8 @@
           "text": "<span data-when=\"fullSiddur\">כל ימות השנה כשאין מוסף אומר הש\"ץ קדיש תתקבל אחר ובא לציון. אבל </span>כשיש מוסף אומר הש\"ץ רק חצי קדיש על סדר קדושה ומתפללין מוסף. <span data-when=\"roshChodesh\">ובר\"ח חולצין התפילין קודם תפלת מוסף.</span>"
         }
       ],
-      "when": "roshChodesh || cholHamoed"
+      "when": "roshChodesh || cholHamoed",
+      "service": "shacharit"
     }
   ],
   "blocks": [
@@ -33,7 +34,7 @@
       "type": "aside",
       "study": true,
       "text": "״תתקבל״ אוספת אל הקדיש את תפילות כל בית ישראל. בבקשת השלום שאחריה חוזר הצירוף ״עלינו ועל כל ישראל״.",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "layout",
@@ -304,7 +305,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
@@ -333,7 +334,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
@@ -355,7 +356,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
@@ -390,7 +391,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
@@ -412,7 +413,7 @@
     {
       "type": "layout",
       "mode": "deep",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
@@ -441,7 +442,7 @@
     {
       "type": "layout",
       "mode": "old",
-      "when": "!roshChodesh && !cholHamoed && leaderText"
+      "when": "!musaf && leaderText"
     },
     {
       "type": "markup",
