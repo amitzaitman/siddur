@@ -344,7 +344,7 @@ def main():
     css = re.sub(r'fonts/[\w-]+\.ttf',embed,style)
     basic = re.sub(r'\{\{([^{}]+)\}\}',lambda m:declarations(style,m[1]),read('basic.css'))
     scripts = ''.join('<script>'+read(name+'.js')+'\n</script>' for name in
-                      ('luach','conditions','render','calendar','bookmark','visibility','settings'))
+                      ('luach','conditions','render','calendar','bookmark','visibility','settings','next'))
     page = read('reader.html').replace('{{STYLE}}',css).replace('{{BASIC}}',basic).replace('{{ORDER}}',order(sections)).replace('{{PRAYERS}}',''.join(content)).replace('{{SCRIPTS}}',scripts)
     # The offline copy and the GitHub Pages homepage are the same document.
     document = page.encode('utf8')
