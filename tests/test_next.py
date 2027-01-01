@@ -2,7 +2,8 @@
 from playwright.sync_api import sync_playwright
 from common import launch, open_reader, ready, set_day
 
-SHOWN = "!document.querySelector('#next').hidden"
+SHOWN = "document.querySelector('#next').classList.contains('on')"
+OPACITY = "Number(getComputedStyle(document.querySelector('#next')).opacity)"
 NAME = "document.querySelector('#next b').textContent"
 MONDAY = ['ברכות השחר', 'הודו', 'ברוך שאמר', 'אשרי', 'ישתבח', 'ברכו', 'קריאת שמע', 'עמידה',
           'תחנון', 'קריאת התורה', 'אשרי ובא לציון', 'שיר של יום', 'קוה', 'עלינו']
@@ -81,7 +82,12 @@ with sync_playwright() as api:
         start('s5_0')
         flick()
         assert page.evaluate(SHOWN)
+        # It fades in and out, and cannot be pressed while it fades out.
+        page.wait_for_function(f"{OPACITY}===1")
         page.wait_for_function(f"!({SHOWN})")
+        page.wait_for_function(f"{OPACITY}>0&&{OPACITY}<1")
+        assert page.evaluate("getComputedStyle(document.querySelector('#next button:last-child')).pointerEvents") == 'none'
+        page.wait_for_function("getComputedStyle(document.querySelector('#next')).visibility==='hidden'")
 
         # Scrolling inside the Amidah does not offer anything, but a chain continues past it.
         start('s8_7')

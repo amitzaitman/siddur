@@ -14,7 +14,9 @@ function setupNext(){
  // Recent positions, and the last one at which the page moved slowly.
  let recent=[],slow=scrollY,last=scrollY;
 
- function hide(){clearTimeout(timer);box.hidden=true;origin=null;places=[];back.hidden=true}
+ // The box fades by itself. Its buttons stay as they are until it is shown again.
+ const offered=()=>box.classList.contains('on');
+ function hide(){clearTimeout(timer);box.classList.remove('on');origin=null;places=[]}
  function stay(ms){
   clearTimeout(timer);
   timer=setTimeout(()=>box.querySelector(':focus-visible')?stay(ms):hide(),ms)
@@ -29,7 +31,7 @@ function setupNext(){
  }
  function paint(after=around()[1]){
   next=after;
-  if(!next){go.hidden=true;if(!places.length)hide();return}
+  if(!next){if(places.length)go.hidden=true;else hide();return}
   go.hidden=false;label.textContent=next.name
  }
  // A place is a line and its distance from the top of the screen.
@@ -37,7 +39,7 @@ function setupNext(){
   const moved=scrollY-y,line=lineAt(102-moved);
   return line&&{line,top:line.getBoundingClientRect().top+moved}
  }
- function arrive(){recent=[];slow=last=scrollY;showBar();paint();if(!box.hidden)stay(8000)}
+ function arrive(){recent=[];slow=last=scrollY;showBar();paint();if(offered())stay(8000)}
  go.onclick=()=>{
   if(!next?.head.offsetHeight){hide();return}
   const from=places.length?place(scrollY):origin;
@@ -63,18 +65,18 @@ function setupNext(){
   while(now-recent[0].now>600)recent.shift();
   const travel=y-recent[0].y;
   if(Math.abs(travel)<innerHeight*.5)slow=recent[0].y;
-  if(!box.hidden&&travel<-40){hide();return}
+  if(offered()&&travel<-40){hide();return}
   // One ordinary swipe moves less than this.
   if(travel>=innerHeight*1.5){
-   if(box.hidden){
+   if(!offered()){
     const [current,after]=around();
     // The Amidah is not interrupted.
     if(!after||current&&['s8_0','repeat'].includes(current.head.id))return;
-    origin=place(slow);box.hidden=false
+    origin=place(slow);back.hidden=true;box.classList.add('on')
    }
    stay(3000)
   }
-  if(!box.hidden)paint()
+  if(offered())paint()
  },{passive:true})
 }
 setupNext();
