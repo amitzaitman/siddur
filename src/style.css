@@ -92,7 +92,6 @@ body .omitted,body [hidden]{display:none!important}
 #todayBox button,#todayBox input,#todayBox select{font:14px Arial;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);padding:9px 10px;max-width:100%}
 #todayBox button{color:var(--markText);background:var(--mark)}
 #dayPanel label{display:block;margin:4px 0}#todayBox .jump{margin:.3em 0;justify-content:flex-start}#todayBox small{margin:.4em 0;max-width:31em}
-#todayBox .jump a{padding:7px 10px}
 
 body .userHidden{display:none!important}
 .visibilityHelp{font:14px/1.5 Arial;padding:10px 12px;margin:10px 0;background:var(--hint);border-radius:9px;color:var(--caption)}
@@ -238,12 +237,6 @@ body>header section{padding-inline:max(14px,env(safe-area-inset-right),env(safe-
  #todayBox :is(select,input){width:60%;padding-inline:5px}
  #todayBox small{line-height:1.6;text-align:start}
  #todayDesc{color:var(--ink);line-height:1.55;text-wrap:balance}
- #todayBox>.jump{margin:12px 0 0;gap:8px}
- #todayBox>.jump a{
-  background:var(--paper);color:var(--ink);border:1px solid var(--line);
-  border-radius:22px;padding:0 14px;
- }
- #todayBox>.jump a:after{content:"";width:6px;height:6px;border:solid var(--accent);border-width:0 0 1.5px 1.5px;transform:rotate(45deg)}
  /* Headings and quick links */
  main .jump{gap:4px;margin:.25em auto .75em}
  main .jump a{

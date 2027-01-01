@@ -85,7 +85,6 @@ function setupToday(){
   document.querySelector('#order a[href="#s13_17"]').textContent=name;
   for(const n of document.querySelectorAll('.omitted'))n.classList.remove('omitted');
   hide.forEach(n=>n.classList.add('omitted'));
-  el('songLink').href=auto?'#day'+d:'#s15_0';
   for(const a of document.querySelectorAll('a[href^="#"]'))a.classList.toggle('omitted',hide.has(el(a.hash.slice(1))));
   field.value=auto&&r>0?String(r):'';field.onchange();
   const dayName=['','ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'][d];
@@ -105,7 +104,6 @@ function setupToday(){
    if(cal.event==='ט׳ באב')desc.textContent+=' · אין כאן סדר מלא לתשעה באב';
   }
   el('readHint').textContent=r<0&&auto?'הקריאה המיוחדת ליום זה אינה כלולה. אין להשתמש בקריאה השבועית הרגילה.':'בחירה ידנית זמינה לכל פרשה, לראש חודש ולתענית ציבור רגילה.';
-  el('readingLink').hidden=!!(auto&&(!context.torahReading||r<0));
   el('dayPanel').open=false;
   document.dispatchEvent(new Event('calendar-applied'));
   if(location.hash&&hide.has(el(location.hash.slice(1))))history.replaceState(null,'',location.pathname);

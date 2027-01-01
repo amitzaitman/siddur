@@ -64,7 +64,7 @@ with sync_playwright() as api:
 
     for date, want in DAYS.items():
         set_day(page,date)
-        assert page.locator('#songLink').is_visible(), date
+        assert page.locator('header section a[href="#s15_0"]').evaluate('a=>a.offsetWidth>0'), date
         s = page.evaluate(STATE)
         got = tuple(int(s[k]) for k in ('tachanun','varies','lamnatzeach','avinu','todah','long'))
         assert got == want, (date,got,want)
