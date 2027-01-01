@@ -200,7 +200,7 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 .notice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
 /* The next stop of the prayer, offered while scrolling fast. */
 #next{position:fixed;inset-inline:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;display:flex;justify-content:center;gap:8px;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
-#next.on{opacity:1;visibility:visible;transition-duration:.35s}
+#next.on{opacity:1;visibility:visible;transition-duration:.9s}
 #next.on button{pointer-events:auto}
 #next button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);font:17px/1.2 Arial;box-shadow:0 4px 18px #0004;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 #next button:first-child{background:var(--paper);color:var(--ink);border-color:var(--line);padding:0 16px;animation:appear .35s}
@@ -1533,13 +1533,13 @@ function setupNext(){
   const y=scrollY,now=performance.now(),d=y-last;last=y;
   // Moves made by the page itself, and moves of a whole screen, are not scrolling.
   if(Math.abs(y-ownScroll)<=1||Math.abs(d)>innerHeight*.8){recent=[];slow=y;return}
-  recent.push({y:y-d,now});
+  recent.push({y:y-d,d,now});
   while(now-recent[0].now>600)recent.shift();
-  const travel=y-recent[0].y;
-  if(Math.abs(travel)<innerHeight*.5)slow=recent[0].y;
+  if(Math.abs(y-recent[0].y)<innerHeight*.5)slow=recent[0].y;
+  const steps=recent.filter(r=>now-r.now<=200).map(r=>r.d),travel=steps.reduce((a,b)=>a+b);
   if(offered()&&travel<-40){hide();return}
-  // One ordinary swipe moves less than this.
-  if(travel>=innerHeight*1.5){
+  // A swipe passes this at its start, and a slow drag does not. One large step is a move by the page.
+  if(travel>=150&&travel-Math.max(...steps)>=75){
    if(!offered()){
     const [current,after]=around();
     // The Amidah is not interrupted.
@@ -1548,7 +1548,10 @@ function setupNext(){
    }
    stay(3000)
   }
-  if(offered())paint()
+  if(!offered())return;
+  paint();
+  // The faster the scrolling, the sooner the button is fully shown.
+  for(const fade of box.getAnimations())fade.playbackRate=Math.min(6,Math.max(1,travel/150))
  },{passive:true})
 }
 setupNext();

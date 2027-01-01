@@ -61,13 +61,13 @@ function setupNext(){
   const y=scrollY,now=performance.now(),d=y-last;last=y;
   // Moves made by the page itself, and moves of a whole screen, are not scrolling.
   if(Math.abs(y-ownScroll)<=1||Math.abs(d)>innerHeight*.8){recent=[];slow=y;return}
-  recent.push({y:y-d,now});
+  recent.push({y:y-d,d,now});
   while(now-recent[0].now>600)recent.shift();
-  const travel=y-recent[0].y;
-  if(Math.abs(travel)<innerHeight*.5)slow=recent[0].y;
+  if(Math.abs(y-recent[0].y)<innerHeight*.5)slow=recent[0].y;
+  const steps=recent.filter(r=>now-r.now<=200).map(r=>r.d),travel=steps.reduce((a,b)=>a+b);
   if(offered()&&travel<-40){hide();return}
-  // One ordinary swipe moves less than this.
-  if(travel>=innerHeight*1.5){
+  // A swipe passes this at its start, and a slow drag does not. One large step is a move by the page.
+  if(travel>=150&&travel-Math.max(...steps)>=75){
    if(!offered()){
     const [current,after]=around();
     // The Amidah is not interrupted.
@@ -76,7 +76,10 @@ function setupNext(){
    }
    stay(3000)
   }
-  if(offered())paint()
+  if(!offered())return;
+  paint();
+  // The faster the scrolling, the sooner the button is fully shown.
+  for(const fade of box.getAnimations())fade.playbackRate=Math.min(6,Math.max(1,travel/150))
  },{passive:true})
 }
 setupNext();

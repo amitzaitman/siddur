@@ -44,8 +44,15 @@ with sync_playwright() as api:
 
         # Ordinary reading, and a jump from the strip, do not offer anything.
         set_day(page, '2026-12-28')  # An ordinary Monday.
-        scroll(12, 40)
+        scroll(5, 40)
         assert not page.evaluate(SHOWN)
+        page.evaluate("scrollBy(0,400)")
+        page.wait_for_timeout(100)
+        assert not page.evaluate(SHOWN)
+        # A swipe offers the button at its start.
+        scroll(60, 6)
+        assert page.evaluate(SHOWN)
+        start('todayBox')
         page.evaluate("showBar()")
         page.locator('header section a[href="#s5_0"]').click()
         page.wait_for_timeout(100)
@@ -84,6 +91,20 @@ with sync_playwright() as api:
         assert page.evaluate(SHOWN)
         # It fades in and out, and cannot be pressed while it fades out.
         page.wait_for_function(f"{OPACITY}===1")
+        def appearance(step):
+            """Milliseconds from the offer to the full button, at a steady scroll."""
+            start('s2_1')
+            page.wait_for_function(f"{OPACITY}===0")
+            return page.evaluate("""step=>new Promise(done=>{
+                const box=document.querySelector('#next');let from=0;
+                const move=now=>{
+                    if(!from&&box.classList.contains('on'))from=now;
+                    if(getComputedStyle(box).opacity==='1')return done(now-from);
+                    scrollBy(0,step);requestAnimationFrame(move)};
+                requestAnimationFrame(move)})""", step)
+        gentle, strong = appearance(30), appearance(250)
+        assert strong * 1.5 < gentle < 1500, (gentle, strong)
+        flick()
         page.wait_for_function(f"!({SHOWN})")
         page.wait_for_function(f"{OPACITY}>0&&{OPACITY}<1")
         assert page.evaluate("getComputedStyle(document.querySelector('#next button:last-child')).pointerEvents") == 'none'
