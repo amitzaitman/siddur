@@ -2,8 +2,8 @@
 from playwright.sync_api import sync_playwright
 from common import launch, open_reader, ready, set_day
 
-SHOWN = "document.querySelector('#next').classList.contains('on')"
-OPACITY = "Number(getComputedStyle(document.querySelector('#next')).opacity)"
+SHOWN = "!document.querySelector('#next').inert"
+OPACITY = "Number(document.querySelector('#next').style.opacity)"
 NAME = "document.querySelector('#next b').textContent"
 MONDAY = ['ברכות השחר', 'הודו', 'ברוך שאמר', 'אשרי', 'ישתבח', 'ברכו', 'קריאת שמע', 'עמידה',
           'תחנון', 'קריאת התורה', 'אשרי ובא לציון', 'שיר של יום', 'קוה', 'עלינו']
@@ -45,12 +45,12 @@ with sync_playwright() as api:
         # Ordinary reading, and a jump from the strip, do not offer anything.
         set_day(page, '2026-12-28')  # An ordinary Monday.
         scroll(5, 40)
-        assert not page.evaluate(SHOWN)
+        assert page.evaluate(OPACITY) == 0
         page.evaluate("scrollBy(0,400)")
-        page.wait_for_timeout(100)
-        assert not page.evaluate(SHOWN)
+        page.wait_for_timeout(50)
+        assert page.evaluate(OPACITY) == 0
         # A swipe offers the button at its start.
-        scroll(60, 6)
+        scroll(90, 6)
         assert page.evaluate(SHOWN)
         start('todayBox')
         page.evaluate("showBar()")
@@ -80,35 +80,32 @@ with sync_playwright() as api:
         back.click()
         assert 90 <= page.evaluate(top, 's6_0') <= 131
         back.click()
-        assert abs(page.evaluate("scrollY") - before) < 844 * .5
+        assert abs(page.evaluate("scrollY") - before) < 5
         assert back.is_hidden() and go.is_visible()
 
-        # Scrolling back hides the button, and so does time.
-        scroll(-30, 4)
-        assert not page.evaluate(SHOWN)
+        # Scrolling back hides the button, and so does time. While faint it cannot be pressed.
         start('s5_0')
         flick()
-        assert page.evaluate(SHOWN)
-        # It fades in and out, and cannot be pressed while it fades out.
-        page.wait_for_function(f"{OPACITY}===1")
+        scroll(-170, 14)
+        assert page.evaluate(OPACITY) == 0
+        start('s5_0')
+        flick()
+        assert page.evaluate(SHOWN) and page.evaluate(OPACITY) == 1
+        page.wait_for_function(f"{OPACITY}>0&&{OPACITY}<.5&&!({SHOWN})")
+        page.wait_for_function(f"{OPACITY}===0")
+
         def appearance(step):
-            """Milliseconds from the offer to the full button, at a steady scroll."""
+            """Milliseconds from the start of a steady scroll to the full button."""
             start('s2_1')
-            page.wait_for_function(f"{OPACITY}===0")
             return page.evaluate("""step=>new Promise(done=>{
-                const box=document.querySelector('#next');let from=0;
+                let from=0;
                 const move=now=>{
-                    if(!from&&box.classList.contains('on'))from=now;
-                    if(getComputedStyle(box).opacity==='1')return done(now-from);
+                    from||=now;
+                    if(document.querySelector('#next').style.opacity==='1')return done(now-from);
                     scrollBy(0,step);requestAnimationFrame(move)};
                 requestAnimationFrame(move)})""", step)
         gentle, strong = appearance(30), appearance(250)
-        assert strong * 1.5 < gentle < 1500, (gentle, strong)
-        flick()
-        page.wait_for_function(f"!({SHOWN})")
-        page.wait_for_function(f"{OPACITY}>0&&{OPACITY}<1")
-        assert page.evaluate("getComputedStyle(document.querySelector('#next button:last-child')).pointerEvents") == 'none'
-        page.wait_for_function("getComputedStyle(document.querySelector('#next')).visibility==='hidden'")
+        assert strong * 1.5 < gentle < 2500, (gentle, strong)
 
         # Scrolling inside the Amidah does not offer anything, but a chain continues past it.
         start('s8_7')

@@ -198,10 +198,8 @@ body.show-leads main .lead2{box-shadow:0 2px 0 var(--rule)}
 .notice div{display:flex;gap:18px}
 .notice button{font:700 15px Arial;color:inherit;background:none;border:0;min-height:44px;padding:0 2px;text-decoration:underline;text-underline-offset:4px}
 /* The next stop of the prayer, offered while scrolling fast. */
-#next{position:fixed;inset-inline:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;display:flex;justify-content:center;gap:8px;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
-#next.on{opacity:1;visibility:visible;transition-duration:.9s}
-#next.on button{pointer-events:auto}
-#next button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);font:17px/1.2 Arial;box-shadow:0 4px 18px #0004;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#next{position:fixed;inset-inline:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;display:flex;justify-content:center;gap:8px;pointer-events:none;opacity:0}
+#next button{pointer-events:auto;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);font:17px/1.2 Arial;box-shadow:0 4px 18px #0004;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 #next button:first-child{background:var(--paper);color:var(--ink);border-color:var(--line);padding:0 16px;animation:appear .35s}
 @keyframes appear{from{opacity:0}}
 @media print{.headingMenu,.notice,#next{display:none}}
